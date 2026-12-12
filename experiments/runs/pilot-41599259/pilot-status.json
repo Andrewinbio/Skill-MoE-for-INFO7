@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "qwen",
+    "exit_code": 0,
+    "seconds": 143.2873816844076
+  },
+  {
+    "stage": "biodecision",
+    "exit_code": 0,
+    "seconds": 214.4171195719391
+  },
+  {
+    "stage": "coder",
+    "exit_code": 0,
+    "seconds": 200.03692694753408
+  },
+  {
+    "stage": "aggregate",
+    "exit_code": 0,
+    "seconds": 54.48703046888113
+  }
+]

@@ -47,7 +47,7 @@ if __name__ == "__main__":
     model_id = agent_map.get(agent)
     seed_everything(0)
     print(f"Annotating keywords on {args.task} using this model: {model_id}")
-    llm = LLM(model = model_id, download_dir="/nas-ssd2/cychen/saved_models", tensor_parallel_size=args.gpus)
+    llm = LLM(model = model_id, download_dir=os.environ.get("SKILL_MOE_MODEL_CACHE"), tensor_parallel_size=args.gpus)
     tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True)
     
     evaluator = SkillEvaluator(llm, tokenizer, task=args.task, agent_name=agent)

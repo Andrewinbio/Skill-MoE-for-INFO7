@@ -2,3 +2,8 @@
 __pycache__/
 *.py[cod]
 smoke-runs/**/model-cache/
+experiments/model-cache/
+# Local scratch copies from the manual fixture runner
+smoke-runs/medmcqa-step03/run/*.py
+smoke-runs/medmcqa-step03/run/skills/
+smoke-runs/medmcqa-step03/run/test_data/

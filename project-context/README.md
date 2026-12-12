@@ -5,11 +5,9 @@ current proposal with the professor's feedback and rubric. The professor's
 feedback takes precedence over conflicting proposal language, including the
 earlier amendment dropping router-confidence comparisons.
 
-The current task stopped after Step 01. Actual router confidence and the
-router-only/disagreement-only/combined comparisons are required in the plan;
-router instrumentation and the restored primary experiment have not been
-implemented. Expert checkpoints, matched profiles and other methodological
-decisions remain open as listed in that protocol.
+The routed primary collection and held-out replay are complete. See the
+[results and reproduction commands](../analysis/README.md#reproduce-the-completed-primary-run)
+and [Cheaha implementation notes](../experiments/README.md#routed-collection-on-cheaha).
 
 `primary-protocol-final.md` and `analysis/primary-study.json` (at the repository
 root) describe the **superseded same-model-only plan**. Its validator checks

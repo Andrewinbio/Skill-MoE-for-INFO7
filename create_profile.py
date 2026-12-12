@@ -45,7 +45,7 @@ if __name__ == "__main__":
     print(f"creating memory bank for this model: {model_id}")
     
     llm = LLM(model = model_id,
-              download_dir="/nas-ssd2/cychen/saved_models",
+              download_dir=os.environ.get("SKILL_MOE_MODEL_CACHE"),
               tensor_parallel_size=args.gpus,
               trust_remote_code=True)
     tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True)

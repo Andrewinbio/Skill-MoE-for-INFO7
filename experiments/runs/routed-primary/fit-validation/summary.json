@@ -1,0 +1,107 @@
+{
+  "collection_sha256": "2cf3bf2f326d402c5f69c0848d1ac30165113f81817d2cee47d6ecdd577a2e64",
+  "split_manifest_sha256": "082fa4d5e7d6004f7289059a7d50642e7e193b87fc1df839314490fe037df472",
+  "reference_sha256": "1c7a0851b37f37c60bbb70af289bf95b52158c74a4bb2d81750085c211481807",
+  "held_out_scored": false,
+  "splits": {
+    "fit": {
+      "questions": 2507,
+      "paired_questions": 2507,
+      "incomplete_questions": 0,
+      "paired_coverage": 1.0,
+      "repeated_expert_questions": 2234,
+      "unique_expert_counts": {
+        "3": 273,
+        "2": 1471,
+        "1": 763
+      },
+      "draw_level": {
+        "ties": 158,
+        "all_invalid": 1,
+        "disagreement_counts": {
+          "0.0": 1473,
+          "0.6666666666666667": 147,
+          "0.33333333333333337": 875,
+          "0.5": 11,
+          "None": 1
+        },
+        "paired_outcomes": {
+          "vote_1_aggregate_1": 1571,
+          "vote_0_aggregate_0": 758,
+          "vote_1_aggregate_0": 82,
+          "vote_0_aggregate_1": 96
+        },
+        "vote_accuracy": 0.6593538093338652,
+        "aggregator_accuracy": 0.6649381731152773
+      },
+      "distinct_expert": {
+        "ties": 574,
+        "all_invalid": 9,
+        "disagreement_counts": {
+          "0.0": 1817,
+          "0.5": 556,
+          "0.33333333333333337": 107,
+          "0.6666666666666667": 18,
+          "None": 9
+        },
+        "paired_outcomes": {
+          "vote_1_aggregate_1": 1457,
+          "vote_0_aggregate_0": 705,
+          "vote_1_aggregate_0": 135,
+          "vote_0_aggregate_1": 210
+        },
+        "vote_accuracy": 0.6350219385719984,
+        "aggregator_accuracy": 0.6649381731152773
+      }
+    },
+    "validation": {
+      "questions": 831,
+      "paired_questions": 831,
+      "incomplete_questions": 0,
+      "paired_coverage": 1.0,
+      "repeated_expert_questions": 714,
+      "unique_expert_counts": {
+        "2": 452,
+        "1": 262,
+        "3": 117
+      },
+      "draw_level": {
+        "ties": 54,
+        "all_invalid": 0,
+        "disagreement_counts": {
+          "0.33333333333333337": 283,
+          "0.0": 494,
+          "0.6666666666666667": 50,
+          "0.5": 4
+        },
+        "paired_outcomes": {
+          "vote_1_aggregate_1": 527,
+          "vote_0_aggregate_0": 244,
+          "vote_0_aggregate_1": 39,
+          "vote_1_aggregate_0": 21
+        },
+        "vote_accuracy": 0.6594464500601684,
+        "aggregator_accuracy": 0.681107099879663
+      },
+      "distinct_expert": {
+        "ties": 166,
+        "all_invalid": 4,
+        "disagreement_counts": {
+          "0.5": 159,
+          "0.0": 609,
+          "0.33333333333333337": 52,
+          "None": 4,
+          "0.6666666666666667": 7
+        },
+        "paired_outcomes": {
+          "vote_0_aggregate_1": 69,
+          "vote_1_aggregate_1": 497,
+          "vote_0_aggregate_0": 224,
+          "vote_1_aggregate_0": 41
+        },
+        "vote_accuracy": 0.6474127557160048,
+        "aggregator_accuracy": 0.681107099879663
+      }
+    }
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "collection_sha256": "2cf3bf2f326d402c5f69c0848d1ac30165113f81817d2cee47d6ecdd577a2e64",
+  "frozen_policy_sha256": "be984d993e32b53c88d4645257fb9b2e42867e39f764ae7c66da80b1717c0468",
+  "thresholds": {
+    "draw": {
+      "raw": 0.5,
+      "calibrated": 0.31779125029886973
+    },
+    "distinct": {
+      "raw": 0.33333333333333337,
+      "calibrated": 0.24627903850940208
+    }
+  },
+  "cross_split_groups": {
+    "stem_and_choices": [
+      {
+        "stem": "mean and standard deviation can be worked out only if data is on",
+        "members": [
+          {
+            "split": "held_out",
+            "source_index": 2340,
+            "keyed_answer_text": "interval ratio scale"
+          },
+          {
+            "split": "validation",
+            "source_index": 2342,
+            "keyed_answer_text": "interval ratio scale"
+          }
+        ],
+        "different_keyed_text": false
+      },
+      {
+        "stem": "subantimicrobial dose of doxycycline is",
+        "members": [
+          {
+            "split": "fit",
+            "source_index": 455,
+            "keyed_answer_text": "20 mg doxycycline"
+          },
+          {
+            "split": "validation",
+            "source_index": 2966,
+            "keyed_answer_text": "60 mg doxycycline"
+          }
+        ],
+        "different_keyed_text": true
+      },
+      {
+        "stem": "the cribriform plate connects",
+        "members": [
+          {
+            "split": "validation",
+            "source_index": 2754,
+            "keyed_answer_text": "nasal cavity and anterior cranial fossa"
+          },
+          {
+            "split": "fit",
+            "source_index": 3331,
+            "keyed_answer_text": "nasal cavity and anterior cranial fossa"
+          }
+        ],
+        "different_keyed_text": false
+      },
+      {
+        "stem": "the reverse bevel incision is made to",
+        "members": [
+          {
+            "split": "validation",
+            "source_index": 925,
+            "keyed_answer_text": "remove the infected tissue in the sulcus"
+          },
+          {
+            "split": "fit",
+            "source_index": 3212,
+            "keyed_answer_text": "remove the infected tissue in the sulcus"
+          }
+        ],
+        "different_keyed_text": false
+      }
+    ],
+    "stem_only": [
+      {
+        "stem": "acetazolamide is given to a patient of angle closure glaucoma it is a non competitive inhibitor of carbonic anhydrase enzyme which of the following should be the effect of this drug",
+        "members": [
+          {
+            "split": "fit",
+            "source_index": 217,
+            "keyed_answer_text": "decrease in vmax"
+          },
+          {
+            "split": "held_out",
+            "source_index": 316,
+            "keyed_answer_text": "decrease in vmax"
+          }
+        ],
+        "different_keyed_text": false
+      },
+      {
+        "stem": "gnas 1 gene mutation is associated with",
+        "members": [
+          {
+            "split": "held_out",
+            "source_index": 1601,
+            "keyed_answer_text": "fibrous dysplasia"
+          },
+          {
+            "split": "fit",
+            "source_index": 3473,
+            "keyed_answer_text": "fibrous dysplasia"
+          }
+        ],
+        "different_keyed_text": false
+      },
+      {
+        "stem": "major mechanism of action of nitrates in acute attack of angina is",
+        "members": [
+          {
+            "split": "fit",
+            "source_index": 1395,
+            "keyed_answer_text": "decrease in preload"
+          },
+          {
+            "split": "validation",
+            "source_index": 1827,
+            "keyed_answer_text": "decreases in preload"
+          }
+        ],
+        "different_keyed_text": true
+      },
+      {
+        "stem": "mean and standard deviation can be worked out only if data is on",
+        "members": [
+          {
+            "split": "held_out",
+            "source_index": 2340,
+            "keyed_answer_text": "interval ratio scale"
+          },
+          {
+            "split": "validation",
+            "source_index": 2342,
+            "keyed_answer_text": "interval ratio scale"
+          }
+        ],
+        "different_keyed_text": false
+      },
+      {
+        "stem": "subantimicrobial dose of doxycycline is",
+        "members": [
+          {
+            "split": "fit",
+            "source_index": 455,
+            "keyed_answer_text": "20 mg doxycycline"
+          },
+          {
+            "split": "validation",
+            "source_index": 2966,
+            "keyed_answer_text": "60 mg doxycycline"
+          }
+        ],
+        "different_keyed_text": true
+      },
+      {
+        "stem": "the cribriform plate connects",
+        "members": [
+          {
+            "split": "validation",
+            "source_index": 2754,
+            "keyed_answer_text": "nasal cavity and anterior cranial fossa"
+          },
+          {
+            "split": "fit",
+            "source_index": 3331,
+            "keyed_answer_text": "nasal cavity and anterior cranial fossa"
+          }
+        ],
+        "different_keyed_text": false
+      },
+      {
+        "stem": "the reverse bevel incision is made to",
+        "members": [
+          {
+            "split": "validation",
+            "source_index": 925,
+            "keyed_answer_text": "remove the infected tissue in the sulcus"
+          },
+          {
+            "split": "fit",
+            "source_index": 3212,
+            "keyed_answer_text": "remove the infected tissue in the sulcus"
+          }
+        ],
+        "different_keyed_text": false
+      }
+    ]
+  },
+  "post_hoc_sensitivity": {
+    "stem_and_choices": {
+      "validation": {
+        "original_paired": 831,
+        "retained_paired": 828,
+        "excluded_source_indices": [
+          925,
+          2754,
+          2966
+        ],
+        "policies": {
+          "draw": {
+            "always_aggregate": {
+              "accuracy": 0.6823671497584541,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 828,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.6606280193236715,
+              "accuracy_difference": -0.021739130434782608,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 39,
+              "harmful_aggregation_skipped": 21,
+              "paired_bootstrap_95_ci": [
+                -0.03985507246376811,
+                -0.0036231884057971015
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6739130434782609,
+              "accuracy_difference": -0.008454106280193236,
+              "aggregator_calls": 50,
+              "skip_rate": 0.9396135265700483,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 23,
+              "harmful_aggregation_skipped": 16,
+              "paired_bootstrap_95_ci": [
+                -0.022946859903381644,
+                0.006038647342995169
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6630434782608695,
+              "accuracy_difference": -0.01932367149758454,
+              "aggregator_calls": 5,
+              "skip_rate": 0.9939613526570048,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 37,
+              "harmful_aggregation_skipped": 21,
+              "paired_bootstrap_95_ci": [
+                -0.03743961352657005,
+                -0.0012077294685990338
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6608695652173918,
+              "accuracy_difference": -0.021497584541062844,
+              "aggregator_calls": 5,
+              "skip_rate": 0.9939613526570048,
+              "fraction_meeting_tolerance": 0.05,
+              "accuracy_range": [
+                0.6594202898550725,
+                0.6630434782608695
+              ]
+            }
+          },
+          "distinct": {
+            "always_aggregate": {
+              "accuracy": 0.6823671497584541,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 828,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.6485507246376812,
+              "accuracy_difference": -0.033816425120772944,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 69,
+              "harmful_aggregation_skipped": 41,
+              "paired_bootstrap_95_ci": [
+                -0.057971014492753624,
+                -0.00966183574879227
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6714975845410628,
+              "accuracy_difference": -0.010869565217391304,
+              "aggregator_calls": 170,
+              "skip_rate": 0.7946859903381642,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 25,
+              "harmful_aggregation_skipped": 16,
+              "paired_bootstrap_95_ci": [
+                -0.026570048309178744,
+                0.0036231884057971015
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6630434782608695,
+              "accuracy_difference": -0.01932367149758454,
+              "aggregator_calls": 91,
+              "skip_rate": 0.8900966183574879,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 42,
+              "harmful_aggregation_skipped": 26,
+              "paired_bootstrap_95_ci": [
+                -0.03864734299516908,
+                0.0
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6551932367149762,
+              "accuracy_difference": -0.02717391304347825,
+              "aggregator_calls": 91,
+              "skip_rate": 0.8900966183574879,
+              "fraction_meeting_tolerance": 0.03,
+              "accuracy_range": [
+                0.643719806763285,
+                0.6642512077294686
+              ]
+            }
+          }
+        }
+      },
+      "held_out": {
+        "original_paired": 840,
+        "retained_paired": 839,
+        "excluded_source_indices": [
+          2340
+        ],
+        "policies": {
+          "draw": {
+            "always_aggregate": {
+              "accuracy": 0.6460071513706794,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 839,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.6376638855780691,
+              "accuracy_difference": -0.00834326579261025,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 38,
+              "harmful_aggregation_skipped": 31,
+              "paired_bootstrap_95_ci": [
+                -0.027413587604290822,
+                0.010727056019070322
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6424314660309892,
+              "accuracy_difference": -0.003575685339690107,
+              "aggregator_calls": 62,
+              "skip_rate": 0.9261025029797377,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 23,
+              "harmful_aggregation_skipped": 20,
+              "paired_bootstrap_95_ci": [
+                -0.01907032181168057,
+                0.011918951132300357
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6412395709177592,
+              "accuracy_difference": -0.004767580452920143,
+              "aggregator_calls": 7,
+              "skip_rate": 0.9916567342073898,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 35,
+              "harmful_aggregation_skipped": 31,
+              "paired_bootstrap_95_ci": [
+                -0.023837902264600714,
+                0.014302741358760428
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6377949940405252,
+              "accuracy_difference": -0.008212157330154941,
+              "aggregator_calls": 7,
+              "skip_rate": 0.9916567342073898,
+              "fraction_meeting_tolerance": 1.0,
+              "accuracy_range": [
+                0.635280095351609,
+                0.6412395709177592
+              ]
+            }
+          },
+          "distinct": {
+            "always_aggregate": {
+              "accuracy": 0.6460071513706794,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 839,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.6197854588796186,
+              "accuracy_difference": -0.026221692491060787,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 68,
+              "harmful_aggregation_skipped": 46,
+              "paired_bootstrap_95_ci": [
+                -0.05125148986889154,
+                -0.0011918951132300357
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6209773539928486,
+              "accuracy_difference": -0.025029797377830752,
+              "aggregator_calls": 180,
+              "skip_rate": 0.7854588796185935,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 39,
+              "harmful_aggregation_skipped": 18,
+              "paired_bootstrap_95_ci": [
+                -0.04290822407628129,
+                -0.007151370679380214
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6221692491060786,
+              "accuracy_difference": -0.023837902264600714,
+              "aggregator_calls": 97,
+              "skip_rate": 0.8843861740166865,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 49,
+              "harmful_aggregation_skipped": 29,
+              "paired_bootstrap_95_ci": [
+                -0.04410011918951132,
+                -0.003575685339690107
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6241358760429088,
+              "accuracy_difference": -0.02187127532777117,
+              "aggregator_calls": 97,
+              "skip_rate": 0.8843861740166865,
+              "fraction_meeting_tolerance": 0.23,
+              "accuracy_range": [
+                0.6138259833134684,
+                0.635280095351609
+              ]
+            }
+          }
+        }
+      }
+    },
+    "stem_only": {
+      "validation": {
+        "original_paired": 831,
+        "retained_paired": 827,
+        "excluded_source_indices": [
+          925,
+          1827,
+          2754,
+          2966
+        ],
+        "policies": {
+          "draw": {
+            "always_aggregate": {
+              "accuracy": 0.6819830713422007,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 827,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.660217654171705,
+              "accuracy_difference": -0.02176541717049577,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 39,
+              "harmful_aggregation_skipped": 21,
+              "paired_bootstrap_95_ci": [
+                -0.03990326481257558,
+                -0.0036275695284159614
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6735187424425635,
+              "accuracy_difference": -0.008464328899637243,
+              "aggregator_calls": 50,
+              "skip_rate": 0.939540507859734,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 23,
+              "harmful_aggregation_skipped": 16,
+              "paired_bootstrap_95_ci": [
+                -0.022974607013301087,
+                0.006045949214026602
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6626360338573156,
+              "accuracy_difference": -0.019347037484885126,
+              "aggregator_calls": 5,
+              "skip_rate": 0.9939540507859734,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 37,
+              "harmful_aggregation_skipped": 21,
+              "paired_bootstrap_95_ci": [
+                -0.037484885126964934,
+                -0.0012091898428053204
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6603869407496968,
+              "accuracy_difference": -0.021596130592503014,
+              "aggregator_calls": 5,
+              "skip_rate": 0.9939540507859734,
+              "fraction_meeting_tolerance": 0.03,
+              "accuracy_range": [
+                0.6590084643288996,
+                0.6626360338573156
+              ]
+            }
+          },
+          "distinct": {
+            "always_aggregate": {
+              "accuracy": 0.6819830713422007,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 827,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.6481257557436517,
+              "accuracy_difference": -0.03385731559854897,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 69,
+              "harmful_aggregation_skipped": 41,
+              "paired_bootstrap_95_ci": [
+                -0.05804111245465538,
+                -0.009673518742442563
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6711003627569528,
+              "accuracy_difference": -0.010882708585247884,
+              "aggregator_calls": 170,
+              "skip_rate": 0.7944377267230955,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 25,
+              "harmful_aggregation_skipped": 16,
+              "paired_bootstrap_95_ci": [
+                -0.026602176541717048,
+                0.0036275695284159614
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6626360338573156,
+              "accuracy_difference": -0.019347037484885126,
+              "aggregator_calls": 91,
+              "skip_rate": 0.8899637243047158,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 42,
+              "harmful_aggregation_skipped": 26,
+              "paired_bootstrap_95_ci": [
+                -0.03869407496977025,
+                0.0
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6553325272067716,
+              "accuracy_difference": -0.02665054413542928,
+              "aggregator_calls": 91,
+              "skip_rate": 0.8899637243047158,
+              "fraction_meeting_tolerance": 0.03,
+              "accuracy_range": [
+                0.6444981862152358,
+                0.6686819830713422
+              ]
+            }
+          }
+        }
+      },
+      "held_out": {
+        "original_paired": 840,
+        "retained_paired": 837,
+        "excluded_source_indices": [
+          316,
+          1601,
+          2340
+        ],
+        "policies": {
+          "draw": {
+            "always_aggregate": {
+              "accuracy": 0.6451612903225806,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 837,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.6367980884109916,
+              "accuracy_difference": -0.008363201911589008,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 38,
+              "harmful_aggregation_skipped": 31,
+              "paired_bootstrap_95_ci": [
+                -0.027479091995221028,
+                0.010752688172043012
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6415770609318996,
+              "accuracy_difference": -0.0035842293906810036,
+              "aggregator_calls": 62,
+              "skip_rate": 0.9259259259259259,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 23,
+              "harmful_aggregation_skipped": 20,
+              "paired_bootstrap_95_ci": [
+                -0.019115890083632018,
+                0.011947431302270013
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6403823178016727,
+              "accuracy_difference": -0.0047789725209080045,
+              "aggregator_calls": 7,
+              "skip_rate": 0.991636798088411,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 35,
+              "harmful_aggregation_skipped": 31,
+              "paired_bootstrap_95_ci": [
+                -0.023894862604540025,
+                0.014336917562724014
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6369056152927117,
+              "accuracy_difference": -0.008255675029868579,
+              "aggregator_calls": 7,
+              "skip_rate": 0.991636798088411,
+              "fraction_meeting_tolerance": 1.0,
+              "accuracy_range": [
+                0.6344086021505376,
+                0.6391875746714456
+              ]
+            }
+          },
+          "distinct": {
+            "always_aggregate": {
+              "accuracy": 0.6451612903225806,
+              "accuracy_difference": 0.0,
+              "aggregator_calls": 837,
+              "skip_rate": 0.0,
+              "meets_tolerance": true,
+              "helpful_aggregation_skipped": 0,
+              "harmful_aggregation_skipped": 0,
+              "paired_bootstrap_95_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "always_vote": {
+              "accuracy": 0.6188769414575866,
+              "accuracy_difference": -0.026284348864994027,
+              "aggregator_calls": 0,
+              "skip_rate": 1.0,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 68,
+              "harmful_aggregation_skipped": 46,
+              "paired_bootstrap_95_ci": [
+                -0.05137395459976105,
+                -0.0011947431302270011
+              ]
+            },
+            "raw_disagreement": {
+              "accuracy": 0.6200716845878136,
+              "accuracy_difference": -0.025089605734767026,
+              "aggregator_calls": 179,
+              "skip_rate": 0.7861409796893668,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 39,
+              "harmful_aggregation_skipped": 18,
+              "paired_bootstrap_95_ci": [
+                -0.043010752688172046,
+                -0.007168458781362007
+              ]
+            },
+            "calibrated": {
+              "accuracy": 0.6212664277180406,
+              "accuracy_difference": -0.023894862604540025,
+              "aggregator_calls": 97,
+              "skip_rate": 0.8841099163679809,
+              "meets_tolerance": false,
+              "helpful_aggregation_skipped": 49,
+              "harmful_aggregation_skipped": 29,
+              "paired_bootstrap_95_ci": [
+                -0.04420549581839905,
+                -0.0035842293906810036
+              ]
+            },
+            "matched_random": {
+              "accuracy": 0.6243488649940268,
+              "accuracy_difference": -0.020812425328554367,
+              "aggregator_calls": 97,
+              "skip_rate": 0.8841099163679809,
+              "fraction_meeting_tolerance": 0.4,
+              "accuracy_range": [
+                0.6164874551971327,
+                0.6332138590203107
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "measured_costs": {
+    "full_collection": {
+      "questions": 4178,
+      "experts": {
+        "responses": 12534,
+        "prompt_tokens": 1672479,
+        "output_tokens": 1673981,
+        "batches": 393,
+        "generation_seconds": 1198.4504765160382
+      },
+      "aggregator": {
+        "responses": 4178,
+        "prompt_tokens": 2346585,
+        "output_tokens": 572077,
+        "batches": 131,
+        "generation_seconds": 504.5689024608582
+      }
+    },
+    "held_out": {
+      "questions": 840,
+      "experts": {
+        "responses": 2520,
+        "prompt_tokens": 335462,
+        "output_tokens": 337826
+      },
+      "aggregator": {
+        "responses": 840,
+        "prompt_tokens": 472672,
+        "output_tokens": 114263
+      }
+    }
+  }
+}

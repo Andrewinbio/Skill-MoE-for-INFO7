@@ -1,0 +1,106 @@
+{
+  "seed": 0,
+  "models": {
+    "qwen": [
+      "Qwen/Qwen3-8B",
+      "b968826d9c46dd6066d109eabc6255188de91218"
+    ],
+    "biodecision": [
+      "lighteternal/biodecision-v2-4b",
+      "181a2148dd6e8b815f220b2a090c27b6f69b4b9c"
+    ],
+    "medgemma": [
+      "unsloth/medgemma-27b-text-it",
+      "b780610baf99c087ba3719a77cf0dacec7261a65"
+    ]
+  },
+  "train_sha256": "dcc23c9d819d0dfe8d92dc7f146e201c43a102afa51e98c3acabd31c5d6b61b0",
+  "test_sha256": "1c7a0851b37f37c60bbb70af289bf95b52158c74a4bb2d81750085c211481807",
+  "script_sha256": "1bf737854cc45517e069f6b5495aea13b875bff662e6993c93e80f23c8ea40c0",
+  "training_indices": [
+    20,
+    132,
+    197,
+    207,
+    215,
+    248,
+    261,
+    388,
+    432,
+    455,
+    470,
+    494
+  ],
+  "training_timing": [
+    {
+      "id": "train:20",
+      "question": "Tec 6 vaporizer is used with......... The options are: (A) Halothane (B) Desflurane (C) Isoflurane (D) Trielene"
+    },
+    {
+      "id": "train:132",
+      "question": "Supine hypotension is characteristic of : The options are: (A) 1st trimester (B) 2nd trimester (C) 3rd trimester (D) Twin pregnancy"
+    },
+    {
+      "id": "train:197",
+      "question": "Small intestinal peristalsis is controlled by : The options are: (A) Myentric plexus (B) Meissners plexus (C) Vagus nerve (D) Para sympathetic system"
+    },
+    {
+      "id": "train:207",
+      "question": "Most impoant from of carbon-dioxide transpo in the blood The options are: (A) It is mostly transpoed as carboxy hemoglobin (B) As dissolved CO2 (C) As bicarbonates (D) Due to CO2 molecules attached to hemoglobin"
+    },
+    {
+      "id": "train:215",
+      "question": "'V' Wave in JVP is due to- The options are: (A) Right atrial contraction (B) Right atrial relaxation (C) Closure of tricuspid valve (D) Isovolumetric relaxation"
+    },
+    {
+      "id": "train:248",
+      "question": "Manic-depressive illness.Which is the the most appropriate pharmacotherapeutic agent? The options are: (A) Triazolam (B) Tranylcypromine (C) Methylphenidate (D) Lithium carbonate"
+    },
+    {
+      "id": "train:261",
+      "question": "A 14 year old boy stas cleaning his room regularly because he wants to avoid the scolding of mother. This is called as- The options are: (A) Positive reinforcement (B) Negative reinforcement (C) Punishment (D) Extinction"
+    },
+    {
+      "id": "train:388",
+      "question": "Four film survey (series) for children consists of maxillary and mandibular occlusals along with: The options are: (A) Two maxillary posterior periapicals (B) Two mandibular posterior periapicals (C) Two posterior bitewings (D) One panoramic and one lateral jaw views"
+    },
+    {
+      "id": "train:432",
+      "question": "The following property of saliva affect denture retention? The options are: (A) Quality & Quantity of serous & mucous saliva (B) Quantity of mixed saliva (C) Quantity of only serous saliva (D) None of the above"
+    },
+    {
+      "id": "train:455",
+      "question": "The type of anchorage in which two groups of teeth move in equal and opposite direction is called as The options are: (A) Stationary (B) Reciprocal (C) Simple (D) Compound"
+    },
+    {
+      "id": "train:470",
+      "question": "The site of lesion in unilateral past pointing nystagmus is- The options are: (A) Posterior semicircular canal (B) Superior semicircular canal (C) Flocculonodular node (D) Cerebellar hemisphere"
+    },
+    {
+      "id": "train:494",
+      "question": "A 3 year old female child presented with skin papules. Which of the following is a marker of Langerhan's cell histiocytosis? The options are: (A) CD 1a (B) CD 3 (C) CD 68 (D) CD 57"
+    }
+  ],
+  "development": [
+    {
+      "id": "development:0",
+      "question": "Which of the following is not true for myelinated nerve fibers: The options are: (A) Impulse through myelinated fibers is slower than non-myelinated fibers (B) Membrane currents are generated at nodes of Ranvier (C) Saltatory conduction of impulses is seen (D) Local anesthesia is effective only when the nerve is not covered by myelin sheath"
+    },
+    {
+      "id": "development:1",
+      "question": "Which of the following is not true about glomerular capillaries') The options are: (A) The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it (B) Glucose concentration in the capillaries is the same as that in glomerular filtrate (C) Constriction of afferent aeriole decreases the blood flow to the glomerulas (D) Hematocrit of the fluid leaving the capillaries is less than that of the fluid entering it"
+    },
+    {
+      "id": "development:2",
+      "question": "A 29 yrs old woman with a pregnancy of 17 week has a 10 years old boy with down syndrome. She does not want another down syndrome kid; best advice to her is The options are: (A) No test is required now as her age is below 35 years (B) Ultra sound at this point of time will definitely tell her that next baby will be down syndromic or not (C) Amniotic fluid samples plus chromosomal analysis will definitely tell her that next baby will be down syndromic or not (D) blood screening at this point of time will clear the exact picture"
+    },
+    {
+      "id": "development:3",
+      "question": "Axonal transport is: The options are: (A) Antegrade (B) Retrograde (C) Antegrade and retrograde (D) None"
+    },
+    {
+      "id": "development:4",
+      "question": "Low insulin to glucagon ratio is seen in all of these except: The options are: (A) Glycogen synthesis (B) Glycogen breakdown (C) Gluconeogenesis (D) Ketogenesis"
+    }
+  ]
+}

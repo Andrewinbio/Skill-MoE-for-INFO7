@@ -69,21 +69,21 @@ def score_row(row, gold):
     return predictors, outcomes
 
 
-def build_tables(records_path):
+def build_tables(records_path, split_counts=FIT_VALIDATION_COUNTS):
     for path, expected in ((REFERENCE, REFERENCE_HASH), (MANIFEST, MANIFEST_HASH)):
         if digest(path) != expected:
             raise ValueError(f"Pinned input changed: {path}")
     splits = json.loads(MANIFEST.read_text())
     expected = {
         entry["question_id"]: (index, entry["split"])
-        for entry in splits if entry["split"] in FIT_VALIDATION_COUNTS
+        for entry in splits if entry["split"] in split_counts
         for index in entry["source_indices"]
     }
     reference = json.loads(REFERENCE.read_text())
     seen = set()
     predictors, outcomes = [], []
     for row in json.loads(records_path.read_text()):
-        if row["split"] not in FIT_VALIDATION_COUNTS:
+        if row["split"] not in split_counts:
             continue
         qid, index = row["question_id"], row["source_index"]
         if qid in seen or expected.get(qid) != (index, row["split"]):
@@ -99,14 +99,14 @@ def build_tables(records_path):
         seen.add(qid)
         predictors.append(feature_row)
         outcomes.append(outcome_row)
-    if seen != set(expected) or Counter(r["split"] for r in predictors) != FIT_VALIDATION_COUNTS:
-        raise ValueError("Fit and validation coverage differs from the frozen split")
+    if seen != set(expected) or Counter(r["split"] for r in predictors) != split_counts:
+        raise ValueError("Requested split coverage differs from the frozen split")
     return predictors, outcomes
 
 
-def summarize(predictors, outcomes):
+def summarize(predictors, outcomes, split_counts=FIT_VALIDATION_COUNTS):
     summary = {}
-    for split, total in FIT_VALIDATION_COUNTS.items():
+    for split, total in split_counts.items():
         rows = [r for r in predictors if r["split"] == split]
         pairs = [r for r in outcomes if r["split"] == split and r["paired_eligible"]]
         report = {

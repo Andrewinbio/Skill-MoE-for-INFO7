@@ -1,0 +1,198 @@
+{
+  "job_id": "41597961",
+  "allocated_seconds_charged": 1068.0,
+  "gpu_hour_cap": 8,
+  "gpu_hours_used": 0.2966666666666667,
+  "gpu_hours_remaining": 7.703333333333333,
+  "models": {
+    "qwen": {
+      "model": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "status": "completed",
+      "load_seconds": 67.77583422511816,
+      "worker_seconds": 122.84182411804795,
+      "gpu_memory": {
+        "device_uuid": "57a09ff6-45c3-c563-68b2-70b410a55139",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": null,
+        "peak_device_memory_mib": null,
+        "samples": 0,
+        "errors": [
+          "Command '['nvidia-smi', '-i', '57a09ff6-45c3-c563-68b2-70b410a55139', '--query-gpu=memory.used', '--format=csv,noheader,nounits']' returned non-zero exit status 6."
+        ],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "development",
+          "requests": 5,
+          "seconds": 12.548419842962176,
+          "seconds_per_response": 2.509683968592435,
+          "parseable_answers": 4,
+          "finish_counts": {
+            "stop": 5
+          },
+          "output_tokens": 2130
+        },
+        {
+          "name": "training_timing",
+          "requests": 12,
+          "seconds": 19.578136082738638,
+          "seconds_per_response": 1.6315113402282198,
+          "parseable_answers": 12,
+          "finish_counts": {
+            "stop": 12
+          },
+          "output_tokens": 4966
+        },
+        {
+          "name": "keyword_timing",
+          "requests": 60,
+          "seconds": 3.9800434932112694,
+          "seconds_per_response": 0.06633405822018783,
+          "parseable_answers": 0,
+          "finish_counts": {
+            "stop": 60
+          },
+          "output_tokens": 1230
+        }
+      ]
+    },
+    "biodecision": {
+      "model": "lighteternal/biodecision-v2-4b",
+      "revision": "181a2148dd6e8b815f220b2a090c27b6f69b4b9c",
+      "status": "completed",
+      "load_seconds": 136.0868830010295,
+      "worker_seconds": 333.173281787429,
+      "gpu_memory": {
+        "device_uuid": "57a09ff6-45c3-c563-68b2-70b410a55139",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": null,
+        "peak_device_memory_mib": null,
+        "samples": 0,
+        "errors": [
+          "Command '['nvidia-smi', '-i', '57a09ff6-45c3-c563-68b2-70b410a55139', '--query-gpu=memory.used', '--format=csv,noheader,nounits']' returned non-zero exit status 6."
+        ],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "development",
+          "requests": 5,
+          "seconds": 155.55615196423605,
+          "seconds_per_response": 31.11123039284721,
+          "parseable_answers": 3,
+          "finish_counts": {
+            "length": 1,
+            "stop": 4
+          },
+          "output_tokens": 8348
+        },
+        {
+          "name": "training_timing",
+          "requests": 12,
+          "seconds": 31.115088146645576,
+          "seconds_per_response": 2.5929240122204646,
+          "parseable_answers": 10,
+          "finish_counts": {
+            "stop": 12
+          },
+          "output_tokens": 3731
+        }
+      ]
+    },
+    "medgemma": {
+      "model": "unsloth/medgemma-27b-text-it",
+      "revision": "b780610baf99c087ba3719a77cf0dacec7261a65",
+      "status": "completed",
+      "load_seconds": 93.49498615693301,
+      "worker_seconds": 514.5021330448799,
+      "gpu_memory": {
+        "device_uuid": "57a09ff6-45c3-c563-68b2-70b410a55139",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": null,
+        "peak_device_memory_mib": null,
+        "samples": 0,
+        "errors": [
+          "Command '['nvidia-smi', '-i', '57a09ff6-45c3-c563-68b2-70b410a55139', '--query-gpu=memory.used', '--format=csv,noheader,nounits']' returned non-zero exit status 6."
+        ],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "development",
+          "requests": 5,
+          "seconds": 137.71427620993927,
+          "seconds_per_response": 27.542855241987855,
+          "parseable_answers": 5,
+          "finish_counts": {
+            "stop": 5
+          },
+          "output_tokens": 6464
+        },
+        {
+          "name": "training_timing",
+          "requests": 12,
+          "seconds": 272.9090162049979,
+          "seconds_per_response": 22.742418017083157,
+          "parseable_answers": 12,
+          "finish_counts": {
+            "stop": 12
+          },
+          "output_tokens": 15723
+        }
+      ]
+    },
+    "aggregate": {
+      "model": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "status": "completed",
+      "load_seconds": 41.11054459307343,
+      "worker_seconds": 70.81727415695786,
+      "gpu_memory": {
+        "device_uuid": "57a09ff6-45c3-c563-68b2-70b410a55139",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": null,
+        "peak_device_memory_mib": null,
+        "samples": 0,
+        "errors": [
+          "Command '['nvidia-smi', '-i', '57a09ff6-45c3-c563-68b2-70b410a55139', '--query-gpu=memory.used', '--format=csv,noheader,nounits']' returned non-zero exit status 6."
+        ],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "aggregation",
+          "requests": 5,
+          "seconds": 17.62010330427438,
+          "seconds_per_response": 3.524020660854876,
+          "parseable_answers": 4,
+          "finish_counts": {
+            "stop": 5
+          },
+          "output_tokens": 2926
+        }
+      ]
+    }
+  },
+  "method": "Elapsed generation time divided by requests in each measured batch; all figures are conditional estimates, not measured full-run times.",
+  "estimates_gpu_hours": {
+    "profile_all_models_504_rows": 3.7753594717344576,
+    "five_keyword_draws_training_and_evaluation": 0.4313556397040547,
+    "evaluation_experts_equal_expected_draw_share": 31.296531493862233,
+    "evaluation_experts_all_draws_fastest_observed_model": 5.680378649561252,
+    "evaluation_experts_all_draws_slowest_observed_model": 79.18151872947786,
+    "evaluation_aggregation": 4.089821755847686,
+    "one_future_load_per_stage": 0.09401895777115392,
+    "balanced_total_including_pilot": 39.983753985586254,
+    "fastest_case_evaluation_and_aggregation_only": 9.77020040540894
+  },
+  "limitations": [
+    "12 seeded training questions and five previously exposed development questions are small throughput samples.",
+    "Router draw shares are unknown until matching profiles exist; equal share is only a scenario.",
+    "Generation rate depends on output length, batch size, warmup, eager mode and sequence limits.",
+    "No allowance is included for routing preprocessing, later reloads, failures or additional pilots; estimates need headroom.",
+    "Original GPU memory sampling failed; vLLM model-load memory is not peak GPU memory."
+  ],
+  "decision": "Do not start full profiling or evaluation. Pilot a smaller replacement and/or a faster batch configuration; re-estimate before freezing a training subset."
+}

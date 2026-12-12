@@ -1,0 +1,4 @@
+{"stage": "qwen", "exit_code": 0, "seconds": 127.09985755383968}
+{"stage": "biodecision", "exit_code": 0, "seconds": 338.0642941459082}
+{"stage": "medgemma", "exit_code": 0, "seconds": 518.9161648666486}
+{"stage": "aggregate", "exit_code": 0, "seconds": 75.02324352785945}

@@ -1,0 +1,348 @@
+{
+  "stage": "coder",
+  "model": "QuantTrio/Qwen3-Coder-30B-A3B-Instruct-AWQ",
+  "revision": "c58857a7f41c0920f73d1b56678640f9c02017d7",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "gpu_total_memory_bytes": 84974239744,
+  "versions": {
+    "torch": "2.13.0+cu129",
+    "vllm": "0.28.0+cu129",
+    "transformers": "5.15.1"
+  },
+  "settings": {
+    "seed": 0,
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "max_model_len": 8192,
+    "max_num_seqs": 32,
+    "enforce_eager": false,
+    "enable_thinking": false,
+    "concise_prompt": true
+  },
+  "batches": [
+    {
+      "name": "development",
+      "seconds": 1.4097504913806915,
+      "count": 5,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "development:0",
+          "raw_output": "The answer is (A)\n\nMyelinated nerve fibers actually conduct impulses faster than non-myelinated fibers due to saltatory conduction. In saltatory conduction, action potentials \"jump\" from one node of Ranvier to the next, bypassing the myelinated segments. This allows for much faster signal transmission. Membrane currents do indeed generate at nodes of Ranvier, where the axonal membrane is exposed. Saltatory conduction is the hallmark feature of myelinated fibers. Local anesthesia works by blocking sodium channels, which is most effective at nodes of Ranvier where the membrane is directly exposed to the anesthetic. The myelin sheath acts as an insulator, preventing the anesthetic from reaching the underlying axonal membrane.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 153,
+          "output_tokens": 157
+        },
+        {
+          "id": "development:1",
+          "raw_output": "Looking at each option:\n\n(A) True - Oncotic pressure decreases as fluid leaves capillaries due to protein loss\n(B) True - Glucose is freely filtered and appears in filtrate at same concentration\n(C) True - Afferent arteriole constriction reduces glomerular hydrostatic pressure\n(D) True - Hematocrit decreases as fluid leaves capillaries due to plasma filtration\n\nWait, let me reconsider option (A). The oncotic pressure actually increases as fluid leaves capillaries because proteins remain in the capillary space, creating a higher osmotic pressure. The fluid leaving has higher oncotic pressure than the fluid entering.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 183,
+          "output_tokens": 140
+        },
+        {
+          "id": "development:2",
+          "raw_output": "The answer is (C)\n\nFor a woman with a previous child with Down syndrome, chromosomal analysis of amniotic fluid is the definitive diagnostic test. While maternal age is a risk factor, the presence of a previous affected child indicates a higher risk regardless of her current age (29 years). Ultrasound cannot definitively predict Down syndrome at 17 weeks. Blood screening provides risk assessment but not definitive diagnosis. Amniocentesis with karyotyping is the gold standard for confirming chromosomal abnormalities in a developing fetus. This test can identify if the current pregnancy has the same chromosomal abnormality as her previous child.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 203,
+          "output_tokens": 134
+        },
+        {
+          "id": "development:3",
+          "raw_output": "Axonal transport refers to the movement of materials within neurons along their axons. This process occurs in two main directions: antegrade transport, which moves materials from the cell body toward the axon terminals, and retrograde transport, which moves materials from the axon terminals back to the cell body. Both directions are essential for neuronal function, with antegrade transport carrying organelles, neurotransmitters, and proteins to the axon terminals, while retrograde transport brings waste products and signals from the periphery back to the cell body. This bidirectional transport system ensures proper neuronal maintenance and communication.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 128
+        },
+        {
+          "id": "development:4",
+          "raw_output": "A low insulin to glucagon ratio is seen in catabolic states where glucagon dominates, promoting glucose production and ketogenesis. During glycogen breakdown (glycogenolysis), glucose is released, which is a catabolic process requiring low insulin/glucagon ratio. Similarly, gluconeogenesis and ketogenesis are also catabolic processes that occur when insulin is low and glucagon is high. However, glycogen synthesis is an anabolic process that requires insulin to facilitate glucose uptake and storage. This process occurs when insulin levels are high relative to glucagon. Therefore, glycogen synthesis is the exception where a high insulin to glucagon ratio is needed.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 118,
+          "output_tokens": 141
+        }
+      ]
+    },
+    {
+      "name": "training_timing",
+      "seconds": 2.183712588623166,
+      "count": 32,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "train:20",
+          "raw_output": "The Tec 6 vaporizer is specifically designed for use with **Desflurane**. The Tec 6 is a modern, digital vaporizer that was developed specifically for desflurane, which has unique properties including a very low boiling point (63\u00b0C) and low vapor pressure. This requires specialized vaporizer design to ensure proper vaporization and delivery. The Tec 6 features a heated vaporizer chamber and digital control system optimized for desflurane's specific characteristics. While some vaporizers can handle multiple agents, the Tec 6 is specifically engineered for desflurane use. The other agents (halothane, isoflurane, and trielene) are typically used with different vaporizer systems.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 113,
+          "output_tokens": 156
+        },
+        {
+          "id": "train:48",
+          "raw_output": "RNA polymerase does not need a primer to begin transcription. It can initiate synthesis directly at promoter sequences without requiring a pre-existing primer strand. DNA polymerases (I, II, and III) all require primers to begin DNA synthesis, as they can only add nucleotides to existing 3'-OH groups, not create new strands de novo. RNA polymerase works differently by recognizing specific promoter sequences and can initiate transcription without a primer.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 115,
+          "output_tokens": 96
+        },
+        {
+          "id": "train:71",
+          "raw_output": "Cellulose is a polymer of glucose units linked primarily by \u03b2-1,4-glycosidic bonds. These \u03b2-1,4 bonds create a linear, crystalline structure that is highly resistant to enzymatic digestion by human digestive enzymes. The \u03b2-1,4 linkage is the key structural feature that makes cellulose indigestible to mammals - including humans - because our digestive enzymes (like amylase) cannot break \u03b2-1,4 bonds, only \u03b1-1,4 bonds. The \u03b2-1,4 configuration creates a rigid, parallel chain structure that is very stable and resistant to hydrolysis by mammalian enzymes. This is why cellulose serves as dietary fiber and cannot be broken down for energy by human digestion.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 118,
+          "output_tokens": 159
+        },
+        {
+          "id": "train:111",
+          "raw_output": "The pathognomonic finding in miliary TB is miliary mottling in chest X-Ray. This distinctive pattern appears as numerous small, uniform nodules (typically 1-3 mm) distributed throughout both lungs in a \"miliary\" or \"salt-and-pepper\" appearance. This finding is pathognomonic because it is so characteristic of disseminated miliary tuberculosis that its presence is virtually diagnostic of the condition. The nodules represent widespread hematogenous spread of Mycobacterium tuberculosis throughout the pulmonary circulation.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 131,
+          "output_tokens": 113
+        },
+        {
+          "id": "train:128",
+          "raw_output": "Single pelvic ala is a characteristic feature of Robert's pelvis. This condition involves the fusion of the iliac crest and the sacrum, creating a single, continuous bony structure rather than the normal separate pelvic ala. The fusion typically occurs due to chronic inflammation or infection, often seen in conditions like tuberculosis of the spine or pelvis. The single pelvic ala results in a distinctive radiological appearance where the normal anatomy of the pelvis is altered, showing a continuous bony mass instead of the usual separate iliac wings.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 120,
+          "output_tokens": 115
+        },
+        {
+          "id": "train:132",
+          "raw_output": "Supine hypotension is characteristic of the **3rd trimester**.\n\nThis condition occurs when the enlarged uterus compresses the inferior vena cava when the pregnant woman lies on her back, leading to decreased venous return and hypotension. The risk is highest in the third trimester when the uterus is largest and the anatomical compression is most significant. This is why pregnant women are typically positioned on their left side during this period to prevent this complication.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 116,
+          "output_tokens": 101
+        },
+        {
+          "id": "train:144",
+          "raw_output": "Haemobilia is a condition characterized by bleeding into the biliary system, typically from trauma or iatrogenic injury. The classic presentation includes melaena (black, tarry stools) due to blood in the biliary tree, jaundice from biliary obstruction, and fever from potential infection or inflammation. However, biliary colic is not typically associated with haemobilia. Biliary colic results from gallstone obstruction causing biliary spasm and pain, but in haemobilia, the bleeding is usually from vascular injury rather than stone-related obstruction. The bleeding occurs in the biliary tree, not from the gallbladder, so biliary colic is not a characteristic feature.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 111,
+          "output_tokens": 152
+        },
+        {
+          "id": "train:155",
+          "raw_output": "The Glasgow Coma Scale (GCS) evaluates consciousness through three components: Eye opening, Verbal response, and Motor response. Each component has specific scoring criteria.\n\nFor eye opening:\n- Spontaneous eye opening = 4 points\n- Eye opening to pain = 3 points\n- Eye opening to verbal stimulus = 2 points\n- No eye opening = 1 point\n\nFor verbal response:\n- Oriented conversation = 5 points\n- Incomprehensible sounds = 2 points\n- Inappropriate words = 3 points\n- Inappropriate sounds = 4 points\n- No verbal response = 1 point\n\nFor motor response:\n- Obeys commands = 6 points\n- Localizes pain = 5 points\n- Withdrawal to pain = 4 points\n- Decorticate posturing = 3 points\n- Decerebrate posturing = 2 points\n- No motor response = 1 point\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 119,
+          "output_tokens": 200
+        },
+        {
+          "id": "train:183",
+          "raw_output": "Neural crest cells are multipotent stem cells that migrate extensively during embryonic development and give rise to diverse cell types. The neural crest derivatives include neurons and glia of the peripheral nervous system, melanocytes, craniofacial bones and cartilage, and some endocrine cells.\n\nLet me analyze each option:\n- Odontoblasts: These are derived from neural crest cells\n- Sympathetic ganglia: These are neural crest derivatives\n- Iris muscles: These are derived from neural crest cells\n- C cells of thyroid gland: These are derived from the endoderm (specifically the thyroid diverticulum), not neural crest\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 115,
+          "output_tokens": 139
+        },
+        {
+          "id": "train:197",
+          "raw_output": "Small intestinal peristalsis is primarily controlled by the myenteric plexus, also known as Auerbach's plexus. This neural network is located between the inner circular and outer longitudinal smooth muscle layers of the intestinal wall. The myenteric plexus controls the rhythmic contractions and relaxations that drive peristalsis, the wave-like movements that propel food through the digestive tract. While the vagus nerve (option C) and parasympathetic system (option D) provide overall nervous control of digestion, and Meissner's plexus (option B) controls mucosal blood flow and secretion, it is specifically the myenteric plexus that directly controls the smooth muscle contractions responsible for peristalsis.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 117,
+          "output_tokens": 163
+        },
+        {
+          "id": "train:207",
+          "raw_output": "The most important form of carbon-dioxide transport in blood is as bicarbonates. While CO2 does dissolve directly in plasma and binds to hemoglobin, the majority (about 70-80%) is transported as bicarbonate ions. This process occurs when CO2 enters red blood cells and reacts with water to form carbonic acid, which then dissociates into bicarbonate and hydrogen ions. The bicarbonate ions are then transported out of the cells into the plasma, while chloride ions move in to maintain electrical neutrality. This mechanism is crucial for efficient CO2 transport and helps regulate blood pH. The bicarbonate transport system is the most significant pathway for CO2 removal from tissues to the lungs.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 133,
+          "output_tokens": 147
+        },
+        {
+          "id": "train:215",
+          "raw_output": "The 'V' wave in jugular venous pulse (JVP) occurs during ventricular systole when the tricuspid valve is closed but the right atrium continues to fill with blood from the systemic circulation. This creates an upward bulge in the JVP waveform. The V wave represents the simultaneous contraction of the right atrium and ventricle, with the tricuspid valve remaining closed during ventricular systole, causing blood to back up into the atrium and produce the visible 'V' wave.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 120,
+          "output_tokens": 112
+        },
+        {
+          "id": "train:244",
+          "raw_output": "Delirium is an acute confusional state characterized by impaired attention, consciousness, and cognition. Key features include confusion, disorientation, and altered mental status. Hyperactivity is indeed a feature of delirium, particularly in the hyperactive subtype, which presents with restlessness, agitation, and increased motor activity.\n\nHowever, loss of memory is not a primary feature of delirium. While patients may experience impaired memory due to the overall cognitive dysfunction, memory loss is more characteristic of dementia or other neurocognitive disorders. In delirium, the memory impairment is typically secondary to the attention and consciousness disturbances rather than being a defining feature. The condition is primarily marked by acute onset confusion, disorientation, and fluctuating mental status.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 108,
+          "output_tokens": 156
+        },
+        {
+          "id": "train:248",
+          "raw_output": "Manic-depressive illness, now called bipolar disorder, requires mood-stabilizing medications. Among the options provided, lithium carbonate is the gold standard pharmacotherapeutic agent for bipolar disorder. It effectively treats both manic and depressive episodes while providing long-term mood stabilization. Lithium works by modulating neurotransmitter systems and neuronal signaling pathways, particularly affecting serotonin, dopamine, and GABA. While other options like tranylcypromine (a monoamine oxidase inhibitor) can treat depression, it's not first-line for bipolar disorder and has significant dietary restrictions. Triazolam (a benzodiazepine) and methylphenidate (a stimulant) are inappropriate for bipolar disorder treatment.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 125,
+          "output_tokens": 148
+        },
+        {
+          "id": "train:258",
+          "raw_output": "Cluster A personality disorders are characterized by odd or eccentric behavior and include Paranoid, Schizoid, and Schizotypal disorders. Borderline personality disorder belongs to Cluster B, which is characterized by dramatic, emotional, or unpredictable behavior. Borderline is marked by unstable relationships, self-image, and emotions, along with fear of abandonment and impulsive behavior - all distinct from the odd/eccentric patterns of Cluster A.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 109,
+          "output_tokens": 92
+        },
+        {
+          "id": "train:261",
+          "raw_output": "This is an example of negative reinforcement. In negative reinforcement, a behavior is strengthened by the removal or avoidance of an unpleasant stimulus. Here, the boy cleans his room to avoid his mother's scolding, which is the unpleasant stimulus. By cleaning, he removes or prevents the aversive consequence (scolding), which increases the likelihood he will clean again in the future to avoid the same unpleasant experience. The key is that the behavior is strengthened by the avoidance of something negative, not by the presentation of a reward.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 127,
+          "output_tokens": 110
+        },
+        {
+          "id": "train:272",
+          "raw_output": "Salmonella is associated with **Taenia solium** (pork tapeworm) infection. When humans ingest undercooked pork containing Taenia solium cysticerci, the larvae develop into adult tapeworms in the intestine. This can lead to mechanical intestinal damage and secondary bacterial infections, including Salmonella enterica. The compromised intestinal lining from the parasitic infection creates an environment conducive to bacterial overgrowth and translocation. Additionally, the inflammatory response to the parasite can disrupt normal gut flora, further predisposing to bacterial infections like Salmonella.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 123,
+          "output_tokens": 120
+        },
+        {
+          "id": "train:298",
+          "raw_output": "The Standardized Mortality Ratio (SMR) is a measure used in epidemiology to compare observed mortality rates to expected mortality rates in a standardized population. It's typically expressed as a percentage rather than a rate per year, making option (A) incorrect. The SMR can indeed be adjusted for age (B), can be applied to other events beyond death (C), and is calculated as the ratio of observed to expected deaths (D). The SMR is commonly expressed as a percentage (e.g., 100% means observed equals expected), not as a rate per year. While rates per year are used in other epidemiological measures, the SMR is fundamentally a ratio comparing observed to expected events, typically expressed as a percentage.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 127,
+          "output_tokens": 157
+        },
+        {
+          "id": "train:316",
+          "raw_output": "The preferred sites for insulin administration are the abdomen, thighs, and upper arms. The abdomen is generally preferred because it has consistent absorption rates and is easily accessible. The thighs and upper arms are also suitable sites that provide reliable absorption.\n\nThe umbilical area is not recommended for insulin injection because the skin in this region is thin and sensitive, and the absorption rate can be unpredictable due to the skin's unique characteristics. Additionally, injecting around the umbilicus could cause irritation or discomfort to the patient. The buttocks, while acceptable, have the slowest and most variable absorption rates compared to other sites, making it less ideal for consistent blood glucose control.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 111,
+          "output_tokens": 138
+        },
+        {
+          "id": "train:386",
+          "raw_output": "For acoustic neuroma (vestibular schwannoma) investigation, MR with contrast is the preferred choice. While CT can detect bony changes and may show the tumor in later stages, MR provides superior soft tissue visualization and can demonstrate the characteristic findings of acoustic neuroma, including the \"target\" sign and internal auditory canal enlargement. Gadolinium contrast enhances the tumor's visibility, clearly delineating the lesion from surrounding structures. This is crucial for accurate diagnosis, staging, and surgical planning. MR without contrast may miss small lesions, while CT with contrast is less sensitive for soft tissue assessment. The combination of MR with contrast provides comprehensive evaluation of the tumor's extent and relationship to adjacent anatomy.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 110,
+          "output_tokens": 146
+        },
+        {
+          "id": "train:388",
+          "raw_output": "A four film survey for children typically includes maxillary and mandibular occlusals plus two posterior bitewings. This comprehensive series provides essential diagnostic information for evaluating dental caries, restorations, and periodontal conditions in children's posterior teeth. The bitewings are particularly important as they show the interproximal surfaces of teeth and help detect caries between teeth, which is crucial for pediatric patients. The occlusal views provide information about the occlusal surfaces and help identify caries, restorations, and developmental variations. Bitewing radiographs are ideal for this survey as they offer the best visualization of interproximal caries and are appropriate for pediatric patients, providing necessary diagnostic information while maintaining reasonable radiation exposure for children.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 139,
+          "output_tokens": 158
+        },
+        {
+          "id": "train:401",
+          "raw_output": "IMRT is most suitable for prostate cancer among the given options. Prostate cancer is an ideal candidate for IMRT because the prostate gland is a well-defined, localized target with critical surrounding organs that need protection (rectum, bladder, and femoral heads). IMRT allows precise dose conformity to the prostate while simultaneously minimizing radiation exposure to adjacent healthy tissues. The technique delivers highly conformal dose distributions using multiple beam angles and variable intensity, which is essential for treating the prostate's anatomy and sparing normal structures. This is particularly important for prostate cancer treatment, where dose escalation to the tumor while sparing organs at risk is crucial for optimal outcomes, reducing toxicity, and improving local control rates.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 119,
+          "output_tokens": 143
+        },
+        {
+          "id": "train:409",
+          "raw_output": "Burking is a historical term for a method of murder involving suffocation, specifically **overlaying**. This technique involved lying on or over the victim to block their airway and cause death. The term originates from William Burking, who in 1828 murdered several people in Edinburgh by lying on them until they suffocated. This method was used to obtain bodies for anatomical study, as the victims were typically poor and homeless. The overlaying technique was particularly effective as it was quiet and difficult to detect, making it a preferred method for the illegal body snatching trade that existed in the early 19th century. Other methods like choking or ligature were also used for suffocation, but overlaying was the specific technique associated with Burking's method.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 164
+        },
+        {
+          "id": "train:424",
+          "raw_output": "Rigor mortis begins in voluntary muscles, which are muscles under conscious control. After death, the body's ATP (adenosine triphosphate) stores are depleted, leading to the inability to maintain muscle relaxation. This causes muscles to become rigid and stiff. The process typically starts in the smaller muscles first, particularly those in the eyelids, jaw, and then progresses to larger muscle groups. The sequence follows a predictable pattern: eyelids and jaw muscles are usually affected first, followed by the muscles of the arms and legs. This is a predictable, sequential process that occurs in a specific order rather than randomly affecting organs or limbs.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 106,
+          "output_tokens": 135
+        },
+        {
+          "id": "train:432",
+          "raw_output": "Saliva plays a crucial role in denture retention through its physical properties and volume. The quality and quantity of both serous and mucous components of saliva are essential for optimal denture performance. Serous saliva provides lubrication and moisture, while mucous saliva contributes to viscosity and adhesion. Together, they create the proper environment for denture stability and comfort. The balance between these components affects how well dentures adhere to the oral tissues and maintain their position during speaking and eating. Mixed saliva composition is particularly important as it influences the overall effectiveness of the denture-saliva interface. Therefore, both the quality and quantity of the mixed saliva components are critical factors for denture retention.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 124,
+          "output_tokens": 145
+        },
+        {
+          "id": "train:455",
+          "raw_output": "The type of anchorage in which two groups of teeth move in equal and opposite directions is called **Reciprocal** anchorage.\n\nIn reciprocal anchorage, when one group of teeth moves in one direction, the opposing group moves in the exact opposite direction with equal force. This creates a balanced mechanical system where the movement of one tooth group directly counteracts the movement of another. This concept is commonly applied in orthodontic treatment where two teeth or groups of teeth move simultaneously in opposite directions, such as in certain types of tooth movement or in specific orthodontic appliances.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 117,
+          "output_tokens": 122
+        },
+        {
+          "id": "train:456",
+          "raw_output": "The imaging study of choice for para-nasal sinuses is **CT Scan**.\n\nCT (Computed Tomography) scan is the gold standard for evaluating para-nasal sinuses due to its excellent spatial resolution and ability to visualize bony detail, soft tissue, and air-fluid levels. It provides comprehensive assessment of sinus anatomy, including sinus ostial patency, mucosal thickening, polyps, and anatomical variations. CT can differentiate between various sinus pathologies like sinusitis, polyps, tumors, and structural abnormalities with high accuracy.\n\nWhile X-ray PNS is less detailed and USG has limited penetration, FDG PET scan is primarily used for metabolic imaging and not routine sinus evaluation. CT provides the optimal balance of detail, speed, and diagnostic accuracy for sinus pathology assessment.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 113,
+          "output_tokens": 167
+        },
+        {
+          "id": "train:464",
+          "raw_output": "The answer is (C)\n\nThe Lombard test is primarily used to assess speech perception in noise, not vestibular function. It measures how well a person can understand speech in the presence of competing sounds, particularly useful for evaluating auditory processing and speech discrimination in noisy environments.\n\nAll other options are vestibular function tests:\n- Fistula test detects vestibular fistulae by observing nystagmus during pressure changes\n- Galvanic test uses electrical stimulation to assess vestibular function\n- VEMP (Vestibular Evoked Myogenic Potential) measures vestibular function through muscle responses to sound stimuli\n\nThe Lombard test is an auditory/auditory-vestibular integration test focusing on speech perception, not vestibular assessment.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 109,
+          "output_tokens": 155
+        },
+        {
+          "id": "train:465",
+          "raw_output": "The stapedius muscle is supplied by the facial nerve (cranial nerve VII). This small intrinsic muscle of the middle ear is the smallest skeletal muscle in the human body. It originates from the medial wall of the tympanic cavity and inserts on the neck of the stapes bone. The stapedius muscle contracts in response to loud sounds, helping to dampen excessive vibrations of the stapes and protect the inner ear from damage - a mechanism known as the acoustic reflex. This protective reflex involves the stapedius muscle contracting to reduce sound transmission through the ossicular chain, thereby preventing potential hearing damage from excessive acoustic energy.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 114,
+          "output_tokens": 132
+        },
+        {
+          "id": "train:470",
+          "raw_output": "Unilateral past pointing nystagmus indicates a lesion in the cerebellar hemisphere, specifically the posterior fossa structures. This condition occurs due to cerebellar dysfunction affecting the vestibulo-cerebellar pathways. The nystagmus pattern shows gaze-evoked nystagmus with past pointing, where the fast phase beats away from the side of the lesion. This happens because the cerebellar hemisphere controls the vestibulo-ocular reflex and smooth pursuit, and damage to this area disrupts normal eye movement coordination.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 127,
+          "output_tokens": 113
+        },
+        {
+          "id": "train:494",
+          "raw_output": "Langerhans cell histiocytosis (LCH) is a disorder characterized by the proliferation of Langerhans cells, which are dendritic cells expressing specific markers. The key diagnostic marker for LCH is CD1a, which is expressed on the surface of Langerhans cells. While CD68 is a general histiocyte marker and CD57 is expressed on some T-cells and NK cells, CD1a is the most specific and sensitive marker for Langerhans cell pathology. CD3 is a T-cell marker and would not be expressed on Langerhans cells. CD1a is essential for the diagnosis of LCH, especially in pediatric cases like this 3-year-old presenting with skin papules.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 136,
+          "output_tokens": 159
+        },
+        {
+          "id": "train:495",
+          "raw_output": "Grossly pigmented liver is seen in Dubin-Johnson syndrome.\n\nDubin-Johnson syndrome is a hereditary disorder of bilirubin metabolism characterized by conjugated hyperbilirubinemia. In this condition, there's a defect in the transport of conjugated bilirubin from hepatocytes to bile canaliculi due to defective transport proteins (particularly MRP2/ABCC2). This leads to accumulation of bilirubin in liver cells, causing the characteristic dark pigmentation of the liver. The liver appears dark or \"pigmented\" due to the buildup of conjugated bilirubin in hepatocytes and bile ducts.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 115,
+          "output_tokens": 143
+        }
+      ]
+    }
+  ],
+  "load_seconds": 179.53406188823283,
+  "status": "completed",
+  "memory": {
+    "device_uuid": "GPU-300772ec-03e0-7b42-4973-e928ee460064",
+    "sampling_interval_seconds": 0.5,
+    "baseline_mib": 4.0,
+    "peak_device_memory_mib": 69251.0,
+    "samples": 353,
+    "errors": [],
+    "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+  },
+  "worker_seconds": 194.04963927529752
+}

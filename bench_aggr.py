@@ -47,19 +47,19 @@ if __name__ == "__main__":
     print(f"benchmarking aggregator's performance using this model: {model_id}")
     if args.agent in ["Phi", "Mistral"]:
         llm = LLM(model = model_id,
-                  download_dir = "/nas-ssd2/cychen/saved_models",
+                  download_dir = os.environ.get("SKILL_MOE_MODEL_CACHE"),
                   max_model_len = 16000,
                   tensor_parallel_size = args.gpus,
                   trust_remote_code = True)
     elif args.agent in ["DeepSeekMath"]:
         llm = LLM(model = model_id,
-                  download_dir = "/nas-ssd2/cychen/saved_models",
+                  download_dir = os.environ.get("SKILL_MOE_MODEL_CACHE"),
                   max_model_len = 4096,
                   tensor_parallel_size = args.gpus,
                   trust_remote_code = True)        
     else:
         llm = LLM(model = model_id,
-                  download_dir = "/nas-ssd2/cychen/saved_models",
+                  download_dir = os.environ.get("SKILL_MOE_MODEL_CACHE"),
                   tensor_parallel_size = args.gpus,
                   trust_remote_code = True)
         

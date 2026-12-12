@@ -73,10 +73,6 @@ if [[ -n "$MODEL_OVERRIDE" ]]; then
         "$RUN_DIR/agent.py"
 fi
 
-# Make only the isolated copies honor the configurable cache. The original
-# upstream files remain unchanged.
-perl -0pi -e 's#download_dir\s*=\s*"/nas-ssd2/cychen/saved_models"#download_dir=os.environ["SKILL_MOE_MODEL_CACHE"]#g' \
-    "$RUN_DIR/expert_inference.py" "$RUN_DIR/aggregate.py"
 export SKILL_MOE_MODEL_CACHE="$MODEL_CACHE"
 
 # Compatibility with vLLM V1; only isolated smoke copies are adapted.

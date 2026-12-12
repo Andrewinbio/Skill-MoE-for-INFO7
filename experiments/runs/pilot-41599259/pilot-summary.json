@@ -1,0 +1,203 @@
+{
+  "job_id": "41599259",
+  "allocated_seconds_charged": 643.0,
+  "prior_gpu_seconds": 1068.0,
+  "gpu_hour_cap": 8,
+  "gpu_hours_used": 0.4752777777777778,
+  "gpu_hours_remaining": 7.5247222222222225,
+  "models": {
+    "qwen": {
+      "model": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "status": "completed",
+      "load_seconds": 105.80597790330648,
+      "worker_seconds": 137.90255764313042,
+      "gpu_memory": {
+        "device_uuid": "GPU-300772ec-03e0-7b42-4973-e928ee460064",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": 4.0,
+        "peak_device_memory_mib": 68179.0,
+        "samples": 218,
+        "errors": [],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "development",
+          "requests": 5,
+          "seconds": 2.8304055761545897,
+          "seconds_per_response": 0.566081115230918,
+          "parseable_answers": 5,
+          "finish_counts": {
+            "stop": 5
+          },
+          "output_tokens": 731
+        },
+        {
+          "name": "training_timing",
+          "requests": 32,
+          "seconds": 2.616069208830595,
+          "seconds_per_response": 0.0817521627759561,
+          "parseable_answers": 32,
+          "finish_counts": {
+            "stop": 32
+          },
+          "output_tokens": 4384
+        },
+        {
+          "name": "keyword_timing",
+          "requests": 160,
+          "seconds": 1.6124869473278522,
+          "seconds_per_response": 0.010078043420799076,
+          "parseable_answers": 0,
+          "finish_counts": {
+            "stop": 160
+          },
+          "output_tokens": 3131
+        }
+      ]
+    },
+    "biodecision": {
+      "model": "lighteternal/biodecision-v2-4b",
+      "revision": "181a2148dd6e8b815f220b2a090c27b6f69b4b9c",
+      "status": "completed",
+      "load_seconds": 194.4118652679026,
+      "worker_seconds": 208.51991670578718,
+      "gpu_memory": {
+        "device_uuid": "GPU-300772ec-03e0-7b42-4973-e928ee460064",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": 4.0,
+        "peak_device_memory_mib": 68491.0,
+        "samples": 381,
+        "errors": [],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "development",
+          "requests": 5,
+          "seconds": 1.3838452473282814,
+          "seconds_per_response": 0.2767690494656563,
+          "parseable_answers": 4,
+          "finish_counts": {
+            "stop": 5
+          },
+          "output_tokens": 444
+        },
+        {
+          "name": "training_timing",
+          "requests": 32,
+          "seconds": 1.7882159892469645,
+          "seconds_per_response": 0.05588174966396764,
+          "parseable_answers": 32,
+          "finish_counts": {
+            "stop": 32
+          },
+          "output_tokens": 3692
+        }
+      ]
+    },
+    "coder": {
+      "model": "QuantTrio/Qwen3-Coder-30B-A3B-Instruct-AWQ",
+      "revision": "c58857a7f41c0920f73d1b56678640f9c02017d7",
+      "status": "completed",
+      "load_seconds": 179.53406188823283,
+      "worker_seconds": 194.04963927529752,
+      "gpu_memory": {
+        "device_uuid": "GPU-300772ec-03e0-7b42-4973-e928ee460064",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": 4.0,
+        "peak_device_memory_mib": 69251.0,
+        "samples": 353,
+        "errors": [],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "development",
+          "requests": 5,
+          "seconds": 1.4097504913806915,
+          "seconds_per_response": 0.2819500982761383,
+          "parseable_answers": 5,
+          "finish_counts": {
+            "stop": 5
+          },
+          "output_tokens": 700
+        },
+        {
+          "name": "training_timing",
+          "requests": 32,
+          "seconds": 2.183712588623166,
+          "seconds_per_response": 0.06824101839447394,
+          "parseable_answers": 32,
+          "finish_counts": {
+            "stop": 32
+          },
+          "output_tokens": 4456
+        }
+      ]
+    },
+    "aggregate": {
+      "model": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "status": "completed",
+      "load_seconds": 33.62364469654858,
+      "worker_seconds": 50.019438810646534,
+      "gpu_memory": {
+        "device_uuid": "GPU-300772ec-03e0-7b42-4973-e928ee460064",
+        "sampling_interval_seconds": 0.5,
+        "baseline_mib": 4.0,
+        "peak_device_memory_mib": 70049.0,
+        "samples": 74,
+        "errors": [],
+        "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+      },
+      "batches": [
+        {
+          "name": "aggregation",
+          "requests": 5,
+          "seconds": 1.8456979766488075,
+          "seconds_per_response": 0.3691395953297615,
+          "parseable_answers": 5,
+          "finish_counts": {
+            "stop": 5
+          },
+          "output_tokens": 640
+        },
+        {
+          "name": "aggregation_training_timing",
+          "requests": 32,
+          "seconds": 3.55274954251945,
+          "seconds_per_response": 0.11102342320373282,
+          "parseable_answers": 32,
+          "finish_counts": {
+            "stop": 32
+          },
+          "output_tokens": 4444
+        }
+      ]
+    }
+  },
+  "method": "Elapsed generation time divided by requests in each measured batch; all figures are conditional estimates, not measured full-run times.",
+  "estimates_gpu_hours": {
+    "profile_all_models_504_rows": 0.028822490316815674,
+    "five_keyword_draws_training_and_evaluation": 0.06553527680025177,
+    "evaluation_experts_equal_expected_draw_share": 0.23892929472947597,
+    "evaluation_experts_all_draws_fastest_observed_model": 0.19456162508004732,
+    "evaluation_experts_all_draws_slowest_observed_model": 0.2846337800649538,
+    "evaluation_aggregation": 0.1288488505958877,
+    "one_future_load_per_stage": 0.14260431937666404,
+    "balanced_total_including_pilot": 1.080018009596873,
+    "fastest_case_evaluation_and_aggregation_only": 0.323410475675935
+  },
+  "limitations": [
+    "Seeded training batches and five previously exposed development questions are small throughput samples.",
+    "Router draw shares are unknown until matching profiles exist; equal share is only a scenario.",
+    "Generation rate depends on output length, batch size, warmup, eager mode and sequence limits.",
+    "No allowance is included for routing preprocessing, later reloads, failures or additional pilots; estimates need headroom.",
+    "Check each model's memory record: null peak means sampling failed; vLLM model-load memory is not peak GPU memory."
+  ],
+  "balanced_total_with_25_percent_future_headroom": 1.2312030675516468,
+  "all_stages_completed": true,
+  "decision": "Potentially feasible under the balanced draw scenario; validate output quality and routing-share sensitivity before launching."
+}

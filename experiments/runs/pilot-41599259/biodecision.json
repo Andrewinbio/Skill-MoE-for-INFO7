@@ -1,0 +1,348 @@
+{
+  "stage": "biodecision",
+  "model": "lighteternal/biodecision-v2-4b",
+  "revision": "181a2148dd6e8b815f220b2a090c27b6f69b4b9c",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "gpu_total_memory_bytes": 84974239744,
+  "versions": {
+    "torch": "2.13.0+cu129",
+    "vllm": "0.28.0+cu129",
+    "transformers": "5.15.1"
+  },
+  "settings": {
+    "seed": 0,
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "max_model_len": 8192,
+    "max_num_seqs": 32,
+    "enforce_eager": false,
+    "enable_thinking": false,
+    "concise_prompt": true
+  },
+  "batches": [
+    {
+      "name": "development",
+      "seconds": 1.3838452473282814,
+      "count": 5,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "development:0",
+          "raw_output": "(A) Impulse through myelinated fibers is slower than non-myelinated fibers",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 158,
+          "output_tokens": 18
+        },
+        {
+          "id": "development:1",
+          "raw_output": "The statement that is not true is (A). The oncotic pressure of fluid leaving the glomerular capillaries is higher than that of fluid entering it because water is filtered out, concentrating the plasma proteins. Statement (B) is true as glucose freely crosses the filtration barrier. Statement (C) is true as constriction of the afferent arteriole reduces hydrostatic pressure and flow. Statement (D) is true because water removal increases the hematocrit of the remaining fluid.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 187,
+          "output_tokens": 107
+        },
+        {
+          "id": "development:2",
+          "raw_output": "Since the woman has a previous child with Down syndrome, she will have a significantly elevated risk of having another child with the same condition, regardless of her age. Prenatal screening tests and ultrasound cannot definitively predict the outcome. The only way to know for certain is through chromosomal analysis of the fetus. Therefore, the best advice is to perform an amniocentesis with fetal karyotyping to determine the chromosomal status of the upcoming pregnancy.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 208,
+          "output_tokens": 99
+        },
+        {
+          "id": "development:3",
+          "raw_output": "Axonal transport refers to the movement of materials along the axon of a neuron, encompassing both anterograde transport (moving from the cell body to the synaptic terminal) and retrograde transport (moving from the synaptic terminal back to the cell body). Anterograde transport carries substances like proteins, organelles, and neurotransmitters for use at the synapse, while retrograde transport is often involved in signaling processes, such as the return of growth factors or viral pathogens. Therefore, the correct description includes both directions of transport. The answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 112,
+          "output_tokens": 115
+        },
+        {
+          "id": "development:4",
+          "raw_output": "A low insulin to glucagon ratio indicates a fasting or stress state where the body needs to increase blood glucose. In this state, glycogen breakdown (B) and gluconeogenesis (C) are active, and ketogenesis (D) occurs as an alternative fuel source. However, glycogen synthesis (A) is inhibited under these conditions because it requires high insulin levels to activate the necessary enzymes. Therefore, glycogen synthesis does not occur with a low insulin to glucagon ratio.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 123,
+          "output_tokens": 105
+        }
+      ]
+    },
+    {
+      "name": "training_timing",
+      "seconds": 1.7882159892469645,
+      "count": 32,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "train:20",
+          "raw_output": "The Tec 6 vaporizer is specifically designed for use with Desflurane. It utilizes a unique high-pressure system to maintain the vaporizer at a constant temperature, which is crucial because Desflurane has a very low boiling point. The design ensures precise control over the concentration of this volatile anesthetic agent, preventing potential fluctuations due to temperature changes. Other options like Halothane, Isoflurane, and Triethyleneglycol are typically used with different types of vaporizers that operate at atmospheric pressure. The answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 118,
+          "output_tokens": 114
+        },
+        {
+          "id": "train:48",
+          "raw_output": "RNA Polymerase initiates transcription without requiring a primer. It can start synthesizing an RNA chain de novo from a DNA template. In contrast, all DNA-dependent DNA polymerases, including DNA Polymerase I, II, and III, require a short RNA primer to initiate DNA synthesis. This is because DNA polymerases lack the ability to form the first phosphodiester bond between nucleotides. Therefore, RNA Polymerase is the only enzyme among the options that does not need a primer.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 120,
+          "output_tokens": 106
+        },
+        {
+          "id": "train:71",
+          "raw_output": "Cellulose is a polysaccharide consisting of glucose units linked by beta-1,4-glycosidic bonds. This beta configuration results in a linear structure that forms strong, intermolecular hydrogen bonds, creating a highly resistant and crystalline material. Humans and many other animals lack the specific enzyme (cellulase) required to break these beta-1,4 bonds, making cellulose indigestible. This resistance is the primary reason cellulose acts as dietary fiber. The answer is (A).",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 123,
+          "output_tokens": 106
+        },
+        {
+          "id": "train:111",
+          "raw_output": "Miliary TB is characterized by the widespread dissemination of mycobacteria to multiple organs, particularly the lungs, liver, and spleen. While miliary mottling on a chest X-ray is a common radiological sign, it is not pathognomonic as other conditions can mimic this appearance. Bone marrow infiltrations can occur but are not exclusive to miliary TB. Choroid tubercles are a specific and highly characteristic finding in the eye, often referred to as choroid tubercles, which is considered pathognomonic for miliary tuberculosis when present. Therefore, among the given options, choroid tubercles are the most specific and indicative finding.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 135,
+          "output_tokens": 143
+        },
+        {
+          "id": "train:128",
+          "raw_output": "A single pelvic ala is a characteristic feature of Robert's pelvis, also known as a true false pelvis. In this condition, the ilium is severely shortened and rotated, causing the iliac wings to be fused or very close together. This results in only one functional part of the pelvic basin being present, making the name \"single pelvic ala\" applicable. This anomaly is a severe form of pelvis defect that significantly complicates childbirth. The other options like Naegele's or rickets pelvis do not typically present with this specific anatomical feature. The answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 123,
+          "output_tokens": 121
+        },
+        {
+          "id": "train:132",
+          "raw_output": "Supine hypotension is a common complication during pregnancy, particularly in the third trimester. It occurs when the gravid uterus compresses the inferior vena cava against the vertebral column, reducing venous return to the heart and causing a drop in blood pressure. This condition is less likely in the first and second trimesters due to the smaller size of the uterus. While it can occur in twin pregnancies, it is most characteristic of the third trimester when the uterus is fully developed and elevated.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 121,
+          "output_tokens": 109
+        },
+        {
+          "id": "train:144",
+          "raw_output": "Haemobilia is the presence of blood in the bile, typically causing a classic triad of upper gastrointestinal bleeding (manifesting as melaena), biliary colic, and jaundice due to obstruction of the common bile duct by clots. Fever is not a characteristic feature of haemobilia; it may occur only if there is an associated secondary infection, which is not typical. Therefore, fever is the exception among the listed symptoms.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 116,
+          "output_tokens": 100
+        },
+        {
+          "id": "train:155",
+          "raw_output": "The Glasgow Coma Scale (GCS) scores are categorized as E (Eyes), V (Verbal), and M (Motor). The score E3 indicates that the patient opens their eyes in response to speech or sound, not spontaneously. The score V4 indicates a confused conversation, which is more than incomprehensible responses but less than fully oriented. The score M5 indicates a partial withdrawal to pain. Therefore, the combination E3M4V5 corresponds to a specific state where eye opening is due to speech, motor response is flexion withdrawal, and verbal communication is confused.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 124,
+          "output_tokens": 127
+        },
+        {
+          "id": "train:183",
+          "raw_output": "Neural crest cells give rise to a diverse array of structures, including the peripheral nervous system (sympathetic ganglia), the endocrine cells of the thyroid (C cells), and the pigment cells of the iris (melanocytes). However, odontoblasts are derived from the dental lamina, an epithelial structure, not from neural crest cells. While neural crest cells contribute to the dental papilla which forms the pulp and dentin, the odontoblast layer itself is an epithelial differentiation. Therefore, odontoblasts are the exception among the choices.\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 120,
+          "output_tokens": 125
+        },
+        {
+          "id": "train:197",
+          "raw_output": "The intrinsic control of the small intestine's peristaltic reflex is mediated by two major plexuses within the gut wall. The Myenteric plexus (A) controls the longitudinal and circular muscle layers, coordinating the contraction and relaxation waves responsible for peristalsis. The Submucosal (Meissner's) plexus (B) primarily governs secretion and absorption but also plays a role in local reflexes. While the Vagus nerve (C) and Parasympathetic system (D) provide extrinsic regulation, the primary local control of the peristaltic wave itself is the Myenteric plexus.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 122,
+          "output_tokens": 142
+        },
+        {
+          "id": "train:207",
+          "raw_output": "The majority of carbon dioxide in the blood is transported as bicarbonate ions. This process occurs primarily in the red blood cells, where carbon dioxide reacts with water to form carbonic acid, which is then quickly converted into bicarbonate and hydrogen ions by the enzyme carbonic anhydrase. Bicarbonate ions are then released into the plasma, where they are carried back to the lungs. While some CO2 is transported as carbaminohemoglobin and dissolved in plasma, bicarbonate accounts for about 70% of transport, making it the most significant form. The answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 138,
+          "output_tokens": 119
+        },
+        {
+          "id": "train:215",
+          "raw_output": "The V wave in the jugular venous pulse occurs during right atrial diastole, specifically when the tricuspid valve is closed and blood is regurgitating from the right ventricle into the right atrium due to ventricular contraction. This passive filling wave leads to a rise in atrial pressure. The X wave corresponds to atrial relaxation and the fall in pressure, while the Y wave represents the rapid filling after tricuspid valve closure. Therefore, the V wave is directly caused by the tricuspid valve closure and subsequent regurgitation.\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 125,
+          "output_tokens": 122
+        },
+        {
+          "id": "train:244",
+          "raw_output": "Delirium is characterized by acute onset, fluctuating course, and disturbance in attention and awareness, often leading to confusion, disorientation, and impaired memory. However, 'hyperactivity' is not a universal feature; delirium can present with either hyperactive, hypoactive, or mixed states of activity. While confusion, disorientation, and memory impairment are common, hyperactivity is only one possible manifestation, not a defining characteristic present in all cases. Therefore, it is the exception here. The answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 113,
+          "output_tokens": 107
+        },
+        {
+          "id": "train:248",
+          "raw_output": "Manic-depressive illness, now commonly referred to as bipolar disorder, is best managed with mood stabilizers. Among the given options, Lithium carbonate is the classic and most effective mood stabilizer for both manic and depressive episodes, preventing relapse and reducing suicide risk. Tranylcypromine is an atypical antidepressant that can be used but is not the primary choice for bipolar disorder due to its narrow therapeutic window and side effects. Triazolam is an anxiolytic used for short-term anxiety or insomnia, not for the core symptoms of bipolar disorder. Methylphenidate is a stimulant used for ADHD and is not indicated for this condition. Therefore, Lithium carbonate is the most appropriate pharmacotherapeutic agent listed. The answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 129,
+          "output_tokens": 157
+        },
+        {
+          "id": "train:258",
+          "raw_output": "Cluster A personality disorders are characterized by odd, eccentric, or unusual thinking and behavior. The disorders in Cluster A include Paranoid (A), Schizoid (C), and Schizotypal (D). Borderline personality disorder (B) belongs to Cluster B, which is characterized by dramatic, emotional, or erratic behavior. Therefore, Borderline personality disorder is the exception.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 114,
+          "output_tokens": 84
+        },
+        {
+          "id": "train:261",
+          "raw_output": "Negative reinforcement occurs when a behavior is strengthened due to the removal or avoidance of an aversive stimulus. In this scenario, the boy cleans his room to avoid the scolding from his mother. The scolding is the aversive stimulus, and avoiding it reinforces the cleaning behavior. Therefore, this is an example of negative reinforcement, as the frequency or intensity of the cleaning behavior increases to prevent the unpleasant consequence.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 132,
+          "output_tokens": 89
+        },
+        {
+          "id": "train:272",
+          "raw_output": "Salmonella infections are often associated with the heavy parasitic burden of Dientamoeba fragilis in patients with inflammatory bowel disease. This parasite is frequently found in the stool of individuals infected with Salmonella typhi, and both infections can be present simultaneously. While the other options like Schistosoma, Paragonimus, and Taenia solium are distinct parasites, they do not have a well-established association with Salmonella infections in the same way.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 127,
+          "output_tokens": 99
+        },
+        {
+          "id": "train:298",
+          "raw_output": "Standardized mortality ratio (SMR) is calculated as the ratio of observed deaths to expected deaths in a specific population, making option D correct. It can be adjusted for age, sex, or other confounding factors, validating option B. SMRs are applicable to various health events beyond just mortality, supporting option C. However, SMR is typically a dimensionless ratio, not a rate per year, which makes option A the exception. The answer is (A).",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 132,
+          "output_tokens": 95
+        },
+        {
+          "id": "train:316",
+          "raw_output": "The preferred sites for insulin administration are typically areas with thicker subcutaneous fat to ensure consistent absorption and avoid intramuscular injection. The abdomen (around the umbilicus), thighs, and upper arms are all commonly recommended sites. However, the buttocks are generally not preferred as the primary site for insulin due to variable absorption rates and the risk of injecting too deeply into muscle tissue. Therefore, the buttocks are the exception among the given options.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 116,
+          "output_tokens": 98
+        },
+        {
+          "id": "train:386",
+          "raw_output": "Acoustic neuroma, also known as vestibular schwannoma, is most accurately visualized using MRI with contrast. The high resolution of MRI allows for detailed assessment of the vestibulocochlear nerve as it exits the internal auditory canal and courses through the cerebellopontine angle. Gadolinium contrast enhances the tumor, making it more distinct from surrounding structures like the cerebellopontine angle cistern. While CT with contrast can be used, MRI remains the investigation of choice due to its superior soft tissue contrast and ability to detect small tumors before they are visible on CT.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 115,
+          "output_tokens": 128
+        },
+        {
+          "id": "train:388",
+          "raw_output": "The four film series for children typically include maxillary and mandibular occlusals, maxillary and mandibular periapicals, and a panoramic view. However, the question asks what the series consists of in addition to the occlusals. The standard set often includes maxillary and mandibular periapicals, along with a panoramic view. The lateral jaw views are not typically part of a routine four-film series. Therefore, the most logical answer is that it includes the panoramic view, which is often the fourth film.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 144,
+          "output_tokens": 117
+        },
+        {
+          "id": "train:401",
+          "raw_output": "Intensity Modulated Radiotherapy (IMRT) is particularly suitable for prostate cancer (B) because it allows for highly conformal dose distribution to the prostate gland while minimizing radiation exposure to surrounding organs like the rectum and bladder. IMRT is less commonly the primary treatment for leukemias (C), which often require systemic therapy or whole-brain irradiation. While it is used in lung (A) and stomach (D) cancers, the prostate remains a classic and highly effective indication where IMRT's ability to spare adjacent healthy tissues provides a significant clinical advantage.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 124,
+          "output_tokens": 121
+        },
+        {
+          "id": "train:409",
+          "raw_output": "Burking refers to a method of artificial respiration used to revive someone who has stopped breathing, typically due to drowning, cardiac arrest, or other causes. It involves placing the rescuer's hands around the victim's jaw to seal the mouth and nose, then performing mouth-to-mouth ventilation to deliver oxygen. This technique was historically significant before the development of more effective methods like the use of bag-valve-mask devices. It is not related to choking, ligature, or traumatic asphyxia. The answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 109,
+          "output_tokens": 106
+        },
+        {
+          "id": "train:424",
+          "raw_output": "Rigor mortis typically begins in smaller, less active muscles such as those in the eyelids and jaw, before progressing to larger muscle groups. These muscles are often among the first to show stiffness due to their smaller size and lower metabolic activity, which allows ATP levels to deplete more quickly after death. It generally takes 20 to 30 minutes to start. The process then spreads through the rest of the body over several hours.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 111,
+          "output_tokens": 97
+        },
+        {
+          "id": "train:432",
+          "raw_output": "The property of saliva that affects denture retention is the quality and quantity of serous and mucous saliva. Specifically, the amount of mucin (from mucous glands) and the concentration of proteins (from serous glands) are crucial. Adequate quantities of these secretions help form a film that seals the denture to the mucobuccal shelf, creating a vacuum seal which is essential for retention. A deficiency in these components can lead to poor retention. Therefore, both the quality and quantity of mixed saliva are important factors. The answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 129,
+          "output_tokens": 115
+        },
+        {
+          "id": "train:455",
+          "raw_output": "This type of anchorage is known as reciprocal anchorage. It occurs when two groups of teeth are subjected to forces in equal and opposite directions, causing them to move equally but in opposite directions. This mechanism ensures that the amount of tooth movement in one group is balanced by the movement in the other, maintaining stability and efficiency in orthodontic treatment. Reciprocal anchorage is effective when the resistance offered by the teeth and surrounding periodontal tissues is similar for both groups. The answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 122,
+          "output_tokens": 103
+        },
+        {
+          "id": "train:456",
+          "raw_output": "The CT scan is the imaging study of choice for para nasal sinuses. It provides excellent detailed images of the bony structures and soft tissues within the sinus cavity, allowing for precise diagnosis of conditions such as sinusitis, polyps, or tumors. While Xray PNS offers a quick overview, it lacks the necessary detail. CT scans can be performed in coronal and axial planes to assess the extent of disease effectively.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 118,
+          "output_tokens": 92
+        },
+        {
+          "id": "train:464",
+          "raw_output": "The Galvanic test primarily assesses electrically induced muscle contraction in the face, specifically involving the orbicularis oculi muscle, and is not a test for vestibular function. While the fistula test, Lombard test, and VEMP are associated with evaluating vestibular or vestibular-related systems, the Galvanic test is the exception in this context as it is a neurological test for facial nerve function rather than vestibular assessment. The answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 114,
+          "output_tokens": 96
+        },
+        {
+          "id": "train:465",
+          "raw_output": "The stapedius muscle is a small muscle located in the middle ear, responsible for stabilizing the stapes bone and dampening loud sounds. It is innervated by the facial nerve, which is the seventh cranial nerve. The facial nerve branches near the stylomastoid foramen to supply the muscles of facial expression and also provides a branch, known as the nerve to the stapedius, which innervates this specific muscle. Therefore, the correct option is C.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 119,
+          "output_tokens": 106
+        },
+        {
+          "id": "train:470",
+          "raw_output": "Unilateral past pointing nystagmus, where the eyes deviate away from the side of the lesion during the corrective saccade, typically indicates a lesion in the cerebellar hemisphere. This type of nystagmus is a result of cerebellar dysfunction, where the cerebellum fails to properly coordinate eye movements and posture. In contrast, lesions in the posterior semicircular canal or superior semicircular canal affect the vestibular system, leading to different types of nystagmus patterns. The flocculonodular node is involved in balance and eye movements but does not typically cause the specific unilateral past pointing nystagmus associated with cerebellar hemisphere damage.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 130,
+          "output_tokens": 147
+        },
+        {
+          "id": "train:494",
+          "raw_output": "Langerhans cell histiocytosis is a rare disorder characterized by the proliferation of Langerhans cells, which are derived from dendritic cells. These cells typically express specific surface markers that distinguish them from other histiocytic lesions. CD1a is a highly characteristic and specific marker for Langerhans cells, expressed on the surface of these cells and used for diagnosis. CD1a expression can be detected using immunohistochemistry and is a key feature in identifying Langerhans cell histiocytosis. Markers like CD3 and CD68 are less specific, with CD3 being a T-cell marker and CD68 being a general macrophage marker. Therefore, CD1a is the most appropriate marker for Langerhans cell histiocytosis. The answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 141,
+          "output_tokens": 168
+        },
+        {
+          "id": "train:495",
+          "raw_output": "Dubin-Johnson syndrome is characterized by the accumulation of conjugated bilirubin within the liver cells, leading to a distinctively dark, blackish-green appearance of the liver tissue. This occurs due to a defect in the excretion of bilirubin into the bile canaliculi, causing it to accumulate in intracellular vesicles. The other options, such as Crigler-Najjar and Gilbert's syndrome, involve unconjugated hyperbilirubinemia but do not typically result in grossly pigmented liver tissue. Rotor's syndrome also involves conjugated hyperbilirubinemia but presents with normal-colored liver tissue.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 120,
+          "output_tokens": 133
+        }
+      ]
+    }
+  ],
+  "load_seconds": 194.4118652679026,
+  "status": "completed",
+  "memory": {
+    "device_uuid": "GPU-300772ec-03e0-7b42-4973-e928ee460064",
+    "sampling_interval_seconds": 0.5,
+    "baseline_mib": 4.0,
+    "peak_device_memory_mib": 68491.0,
+    "samples": 381,
+    "errors": [],
+    "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+  },
+  "worker_seconds": 208.51991670578718
+}

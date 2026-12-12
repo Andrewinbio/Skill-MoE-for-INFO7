@@ -1,11 +1,36 @@
 # INFO 762: Skill-MoE aggregation and calibration
 
-The active course-project plan is [Step 01: Scope and Evaluation](project-context/protocol-step01.md).
-It follows the [professor's feedback](project-context/professor-feedback.md),
-including router-confidence comparisons. See [project context](project-context/README.md)
-for the status of earlier plans and [analysis documentation](analysis/README.md)
-for the existing preparation tools. The Qwen3-only smoke runs are development
-evidence; the restored router-based primary experiment has not been implemented.
+The primary INFO 762 experiment is complete. It uses trained skill profiles
+to route MedMCQA questions to Qwen3-8B, BioDecision-v2-4B, and Qwen3-Coder-A3B-AWQ,
+with Qwen3-8B aggregation. See the [active protocol](project-context/protocol-step01.md),
+[Cheaha collection notes](experiments/README.md), and
+[CPU replay instructions and results](analysis/README.md#reproduce-the-completed-primary-run).
+
+On 840 held-out questions, the frozen calibrated policy skipped 833 calls
+(99.17%) at 64.17% accuracy versus 64.64% for always aggregating.
+Always voting also met the two-point tolerance on this held-out split.
+Counting only the first draw per distinct expert increased the loss to 2.38 points. The primary paired 95% interval (−2.38 to +1.43 points) crosses the two-point loss boundary.
+
+Four question pairs share a normalized stem and the same choices across splits. One fit/validation pair has conflicting answer keys. With the original policy fixed, removing the held-out match gave 64.12% versus 64.60% on 839 questions. A broader stem-only screen gave 64.04% versus 64.52% on 837. The policy used seven aggregator calls in each replay. [Overlap analysis and measured costs](analysis/README.md#cross-split-overlap-and-post-hoc-sensitivity)
+
+The original held-out expert draws generated 337,826 tokens and the aggregator generated 114,263. The 99.17% skip rate measures aggregator calls in replay. Deployment speedup remains unmeasured.
+
+## Reproduce the course project
+
+- **CPU replay.** From the grading source or branch `info762-experiments`, use the included MedMCQA reference and split manifest,
+  saved predictions from Cheaha job `41603829`, and
+  `analysis/requirements.txt`. The [replay instructions](analysis/README.md#reproduce-the-completed-primary-run)
+  regenerate the tables and figures without using a GPU.
+- **Cheaha setup and smoke test.** See the [collection commands](experiments/README.md#reproduce-on-cheaha)
+  for pinned models, the shared container and cache, the five-question smoke
+  run, and CPU-only validation of saved artifacts.
+- **Presentation.** [36 × 24 inch poster](output/pdf/skill-moe-poster.pdf) · [90-second walkthrough and Q&A](output/poster-walkthrough.md). Run `python output/build-poster.py` from the repository root to rebuild from the archived reports. Print at actual size, landscape.
+
+Andrew DePass adapted the collector for Cheaha, conducted the experiments, and
+developed the scoring, calibration, and policy evaluation. Course-project code
+commits include `49a28c6`, `065a91a`, and `fc02fb7`.
+
+The course pipeline uses the pinned Cheaha snapshots in the collection notes. The original upstream entry points below use the default model cache or the directory in `SKILL_MOE_MODEL_CACHE`.
 
 The original upstream project documentation follows.
 

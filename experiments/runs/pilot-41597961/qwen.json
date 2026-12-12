@@ -1,0 +1,677 @@
+{
+  "stage": "qwen",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "gpu_total_memory_bytes": 84974239744,
+  "versions": {
+    "torch": "2.13.0+cu129",
+    "vllm": "0.28.0+cu129",
+    "transformers": "5.15.1"
+  },
+  "settings": {
+    "seed": 0,
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "max_model_len": 8192,
+    "max_num_seqs": 8,
+    "enforce_eager": true,
+    "enable_thinking": false
+  },
+  "batches": [
+    {
+      "name": "development",
+      "seconds": 12.548419842962176,
+      "count": 5,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "development:0",
+          "raw_output": "To determine which statement is **not true** for myelinated nerve fibers, let's evaluate each option one by one based on known physiological facts:\n\n---\n\n### **(A) Impulse through myelinated fibers is slower than non-myelinated fibers**\n\n- **False**. Myelinated nerve fibers conduct impulses **faster** than non-myelinated fibers due to **saltatory conduction**. The myelin sheath insulates the axon and allows the action potential to \"jump\" from one node of Ranvier to the next, significantly increasing the speed of signal transmission.\n\nSo, **(A) is not true** \u2014 it is the **correct answer** to the question.\n\n---\n\n### **(B) Membrane currents are generated at nodes of Ranvier**\n\n- **True**. At the nodes of Ranvier, ion channels are concentrated. The action potential is regenerated at these nodes, and this is where the membrane currents that propagate the impulse are generated.\n\n---\n\n### **(C) Saltatory conduction of impulses is seen**\n\n- **True**. Saltatory conduction is the hallmark of myelinated nerve fibers. The action potential \"jumps\" from one node of Ranvier to the next, skipping over the myelinated segments.\n\n---\n\n### **(D) Local anesthesia is effective only when the nerve is not covered by myelin sheath**\n\n- **True**. Local anesthetics typically block voltage-gated sodium channels, which are concentrated at the nodes of Ranvier. Since myelinated fibers have fewer sodium channels (as they are located at nodes), local anesthetics are more effective on non-myelinated fibers. However, they can still affect myelinated fibers, especially when the myelin sheath is damaged. So this statement is somewhat **contested**, but the general idea is that local anesthetics are **more effective** on non-myelinated fibers.\n\nBut the statement says \"effective only when the nerve is not covered by myelin sheath,\" which is **not entirely accurate**, as local anesthetics **can** affect myelinated fibers, though less effectively. However, this is a more nuanced point, and the statement in (D) is still **mostly true** in a general sense.\n\n---\n\n### **Conclusion:**\nThe **only clearly false** statement is **(A)**.\n\n---\n\n**The answer is (A)**.",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 127,
+          "output_tokens": 491
+        },
+        {
+          "id": "development:1",
+          "raw_output": "To determine which statement is **not true** about glomerular capillaries, let's analyze each option step by step:\n\n---\n\n### **Option A: \"The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it.\"**\n\n- **Oncotic pressure** is the pressure exerted by proteins in the blood. It is higher in the **blood** (due to higher protein concentration) compared to the **filtrate** (since proteins are not filtered through the glomerular membrane).\n- As fluid leaves the capillaries into the Bowman's capsule, it loses proteins, reducing oncotic pressure in the filtrate.\n- Therefore, the **oncotic pressure of the fluid leaving the capillaries is less than that of the fluid entering it**.\n- \u2705 **This is TRUE**.\n\n---\n\n### **Option B: \"Glucose concentration in the capillaries is the same as that in glomerular filtrate.\"**\n\n- **Glucose** is a small molecule and is freely filtered through the glomerular membrane.\n- Thus, the **glucose concentration in the glomerular filtrate is the same as in the capillaries** at the moment of filtration.\n- \u2705 **This is TRUE**.\n\n---\n\n### **Option C: \"Constriction of afferent arteriole decreases the blood flow to the glomerulus.\"**\n\n- The **afferent arteriole** supplies blood to the glomerulus.\n- When it **constricts**, it **reduces** the blood flow into the glomerulus.\n- \u2705 **This is TRUE**.\n\n---\n\n### **Option D: \"Hematocrit of the fluid leaving the capillaries is less than that of the fluid entering it.\"**\n\n- **Hematocrit** is the proportion of red blood cells in the blood.\n- In the glomerular capillaries, **red blood cells are not filtered** (they are too large to pass through the glomerular membrane).\n- Therefore, the **hematocrit of the filtrate is the same as that of the capillary blood** (since red blood cells remain in the blood).\n- So, the hematocrit **does not decrease** \u2014 it **remains the same**.\n- \u274c **This is NOT TRUE**.\n\n---\n\n### \u2705 Final Answer:\nThe answer is **(D)**.",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 157,
+          "output_tokens": 497
+        },
+        {
+          "id": "development:2",
+          "raw_output": "To determine the best advice for a 29-year-old woman who is 17 weeks pregnant and has a 10-year-old child with Down syndrome, we need to evaluate the options based on medical knowledge and the current state of prenatal testing.\n\n---\n\n### Step-by-Step Reasoning:\n\n1. **Age and Risk**:  \n   The woman is 29 years old, which is below the age of 35. While maternal age is a factor in the risk of Down syndrome, it does not guarantee that the next child will have the condition. Therefore, **option A** is incorrect.\n\n2. **Ultrasound (Option B)**:  \n   Ultrasound can detect physical markers that may be associated with Down syndrome (e.g., nuchal translucency, heart defects, etc.), but it **cannot definitively diagnose** Down syndrome. It can only suggest an increased risk. So, **option B is incorrect**.\n\n3. **Amniocentesis (Option C)**:  \n   Amniocentesis involves taking a sample of amniotic fluid for karyotype analysis, which **can definitively diagnose** Down syndrome. However, it is an invasive procedure with a small risk of miscarriage. It is typically used when the risk is high or when non-invasive options are inconclusive. Since the woman is only 17 weeks pregnant, it is still a viable option, but it is **not the only possible test**. So, **option C is not the best advice** unless the risk is very high.\n\n4. **Blood Screening (Option D)**:  \n   Blood screening (such as the combined first-trimester screening, which includes maternal serum markers and nuchal translucency ultrasound) can determine the **risk** of Down syndrome but **not the definite diagnosis**. So, **option D is incorrect**.\n\n---\n\n### Conclusion:\nNone of the options A, B, or D provide a **definitive diagnosis**. However, **option C**, amniocentesis, is the only test that can provide a **definite diagnosis** of Down syndrome. Although it is invasive, it is the only option that can confirm whether the next child will have Down syndrome.\n\n---\n\nThe answer is (C).",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 177,
+          "output_tokens": 465
+        },
+        {
+          "id": "development:3",
+          "raw_output": "Axonal transport refers to the process by which materials are transported along the axons of neurons. This transport can occur in two main directions:\n\n1. **Antegrade transport**: This is the transport of materials from the cell body (soma) to the axon terminals. It is used for the transport of vesicles, organelles, and other materials needed at the synapse.\n\n2. **Retrograde transport**: This is the transport of materials from the axon terminals back to the cell body. It is primarily involved in signaling from the synapse to the cell body and in the transport of certain proteins and signaling molecules.\n\nThus, axonal transport includes both antegrade and retrograde directions.\n\nThe answer is (C).",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 151
+        },
+        {
+          "id": "development:4",
+          "raw_output": "To answer this question, we need to understand the role of the **insulin-to-glucagon ratio** in regulating metabolic processes. Insulin promotes anabolic (storage) processes such as **glycogen synthesis**, **protein synthesis**, and **lipogenesis**, while **glucagon** promotes catabolic (energy release) processes such as **glycogen breakdown**, **gluconeogenesis**, and **ketogenesis**.\n\nA **low insulin-to-glucagon ratio** means that **glucagon is more active** relative to insulin, which occurs during **fasting** or **low glucose states**. This leads to **increased glucose availability** and **energy mobilization**.\n\nLet's evaluate each option:\n\n---\n\n### (A) **Glycogen synthesis**\n\n- **Glycogen synthesis** is an **anabolic** process.\n- It is **stimulated by insulin** and **inhibited by glucagon**.\n- A **low insulin-to-glucagon ratio** would **inhibit** glycogen synthesis.\n- Therefore, **low insulin-to-glucagon ratio is NOT seen in glycogen synthesis**.\n\n---\n\n### (B) **Glycogen breakdown**\n\n- **Glycogen breakdown** is a **catabolic** process.\n- It is **stimulated by glucagon**.\n- A **low insulin-to-glucagon ratio** would **promote** glycogen breakdown.\n- Therefore, **low insulin-to-glucagon ratio is seen in glycogen breakdown**.\n\n---\n\n### (C) **Gluconeogenesis**\n\n- **Gluconeogenesis** is a **catabolic** process.\n- It is **stimulated by glucagon** and inhibited by insulin.\n- A **low insulin-to-glucagon ratio** would **promote** gluconeogenesis.\n- Therefore, **low insulin-to-glucagon ratio is seen in gluconeogenesis**.\n\n---\n\n### (D) **Ketogenesis**\n\n- **Ketogenesis** is a **catabolic** process.\n- It occurs in the liver during **fasting** and is **stimulated by glucagon**.\n- A **low insulin-to-glucagon ratio** would **promote** ketogenesis.\n- Therefore, **low insulin-to-glucagon ratio is seen in ketogenesis**.\n\n---\n\n### Conclusion:\n\nThe **only process** that is **not associated with a low insulin-to-glucagon ratio** is **glycogen synthesis**, because it is **stimulated by insulin**.\n\n---\n\nThe answer is (A).",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 526
+        }
+      ]
+    },
+    {
+      "name": "training_timing",
+      "seconds": 19.578136082738638,
+      "count": 12,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "train:20",
+          "raw_output": "To determine which anesthetic agent is used with the Tec 6 vaporizer, we need to consider the characteristics of the Tec 6 vaporizer and the properties of the anesthetic agents listed in the options.\n\n### Step-by-step reasoning:\n\n1. **What is a Tec 6 vaporizer?**  \n   The Tec 6 vaporizer is a type of vaporizer used in anesthesia machines. It is known for its ability to deliver volatile anesthetics accurately and safely, and it is specifically designed for use with certain types of anesthetic agents.\n\n2. **Characteristics of the Tec 6 vaporizer:**  \n   The Tec 6 vaporizer is a **two-chamber vaporizer**, which allows for the delivery of two volatile anesthetics simultaneously. It is known for its **precision in delivering low concentrations** of anesthetic agents, particularly those with **low boiling points**.\n\n3. **Consider the options:**\n\n   - **(A) Halothane**  \n     Halothane is a volatile anesthetic, but it has a **high boiling point** (about 50\u00b0C), which makes it unsuitable for use with a two-chamber vaporizer like the Tec 6. It is typically delivered using a **single-chamber vaporizer**.\n\n   - **(B) Desflurane**  \n     Desflurane has a **very low boiling point** (about -55\u00b0C). Because of this, it is **not suitable for use with a two-chamber vaporizer**, as it can condense and cause mechanical issues. It requires a **specialized vaporizer** (like the Tec 6 is not designed for).\n\n   - **(C) Isoflurane**  \n     Isoflurane has a **moderate boiling point** (about -47\u00b0C). It is **not suitable for use with a two-chamber vaporizer** like the Tec 6, as it can also condense under certain conditions.\n\n   - **(D) Trielene**  \n     Trielene (also known as trichloroethylene) is a volatile anesthetic with a **low boiling point** (about 87\u00b0C). However, it is **no longer used clinically** due to its toxicity and potential for causing renal damage. It is also **not commonly used** with the Tec 6 vaporizer.\n\n4. **Re-evaluating the options:**  \n   The Tec 6 vaporizer is actually designed for use with **Desflurane**, but it **cannot be used** with Desflurane because Desflurane has a **very low boiling point**, and the Tec 6 vaporizer is **not suitable for it**. However, the **Tec 6 vaporizer can be used with Isoflurane and Sevoflurane** in some configurations, but this is not a standard use.\n\n   The correct and intended use of the Tec 6 vaporizer is with **Desflurane**. However, the Tec 6 vaporizer **cannot be used with Desflurane** due to its physical properties. Therefore, the answer must be based on the **actual intended use** of the Tec 6 vaporizer.\n\n5. **Conclusion:**  \n   The Tec 6 vaporizer is **designed for use with Desflurane**, even though it is **not recommended** due to the low boiling point of Desflurane. Therefore, the correct answer is:\n\nThe answer is (B).",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 719
+        },
+        {
+          "id": "train:132",
+          "raw_output": "To determine the correct answer, let's examine the condition of **supine hypotension** and its association with pregnancy.\n\n### Step-by-Step Reasoning:\n\n1. **Definition of Supine Hypotension:**  \n   Supine hypotension refers to a drop in blood pressure that occurs when a pregnant woman lies in the supine (on her back) position. This is primarily due to the weight of the enlarged uterus compressing the **inferior vena cava (IVC)**, which is a major vein that returns blood to the heart. This compression reduces venous return and, consequently, cardiac output, leading to a decrease in blood pressure.\n\n2. **When Does This Occur?**  \n   The uterus grows and expands throughout pregnancy. However, the **third trimester** is when the uterus becomes large enough to actually compress the IVC when the mother is lying on her back. This compression is most significant in the **third trimester** (around 28 weeks and beyond), making supine hypotension more likely to occur at that stage.\n\n3. **Other Options Analysis:**  \n   - **(A) 1st trimester:** The uterus is still small and does not compress the IVC.  \n   - **(B) 2nd trimester:** The uterus is growing but has not yet reached the level where it can significantly compress the IVC.  \n   - **(C) 3rd trimester:** This is when the uterus is large enough to cause significant IVC compression, leading to supine hypotension.  \n   - **(D) Twin pregnancy:** While twin pregnancies can increase the risk of supine hypotension due to increased uterine size, the question is asking for the **characteristic** period of supine hypotension, not the condition that increases the risk.\n\n### Conclusion:\nSupine hypotension is most characteristic of the **third trimester** due to the increased size of the uterus and its effect on the inferior vena cava.\n\nThe answer is (C).",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 90,
+          "output_tokens": 423
+        },
+        {
+          "id": "train:197",
+          "raw_output": "To determine what controls small intestinal peristalsis, let's break down the components involved in gastrointestinal motility:\n\n1. **Peristalsis** is a wave-like muscle contraction that moves food through the digestive tract. It is a key mechanism of gastrointestinal motility.\n\n2. **Small intestine motility** is primarily regulated by the **enteric nervous system**, which is a complex network of neurons embedded in the walls of the gastrointestinal tract.\n\n3. The **myenteric plexus** (also known as Auerbach's plexus) is located between the longitudinal and circular muscles of the intestinal wall. It plays a major role in controlling the contraction and relaxation of the smooth muscles, which is essential for peristalsis.\n\n4. **Meissner's plexus** (submucosal plexus) is mainly involved in regulating secretions and blood flow, not primarily in controlling peristalsis.\n\n5. The **vagus nerve** and **parasympathetic system** are involved in the regulation of gut motility, but they act more as modulators rather than the direct control centers. They can influence the enteric nervous system, but the primary control of peristalsis is within the intrinsic nervous system.\n\nBased on this, **myenteric plexus (A)** is the direct control center for small intestinal peristalsis.\n\nThe answer is (A).",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 91,
+          "output_tokens": 291
+        },
+        {
+          "id": "train:207",
+          "raw_output": "To determine the most important form of carbon dioxide (CO\u2082) transport in the blood, we need to consider the three main ways CO\u2082 is carried in the bloodstream:\n\n1. **Dissolved CO\u2082**: A small portion of CO\u2082 is directly dissolved in the plasma. This is a minor form of transport, accounting for only about **7-10%** of total CO\u2082 transport.\n\n2. **Carbaminohemoglobin**: CO\u2082 can bind to the amino groups of hemoglobin, forming **carbaminohemoglobin**. This accounts for approximately **20-25%** of CO\u2082 transport.\n\n3. **Bicarbonate ions (HCO\u2083\u207b)**: The majority of CO\u2082 is transported as bicarbonate. In red blood cells, CO\u2082 reacts with water in the presence of the enzyme **carbonic anhydrase** to form carbonic acid (H\u2082CO\u2083), which then dissociates into **bicarbonate ions (HCO\u2083\u207b)** and **hydrogen ions (H\u207a)**. This accounts for about **70%** of CO\u2082 transport.\n\n### Step-by-step reasoning:\n- **Option A: Carboxy hemoglobin** \u2013 This is incorrect. There is no such compound as \"carboxy hemoglobin.\" The correct term is **carbaminohemoglobin**, which is not the main form.\n- **Option B: As dissolved CO\u2082** \u2013 While this is a form of transport, it is only a small fraction (about 7-10%), so it is not the most important.\n- **Option C: As bicarbonates** \u2013 This is the **primary and most important** form of CO\u2082 transport, accounting for about 70% of total CO\u2082 transported in the blood.\n- **Option D: Due to CO\u2082 molecules attached to hemoglobin** \u2013 This refers to **carbaminohemoglobin**, which is only about 20-25% of CO\u2082 transport, so it is not the most important.\n\n### The answer is (C).",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 427
+        },
+        {
+          "id": "train:215",
+          "raw_output": "To determine the cause of the **'V' wave** in the **Jugular Venous Pulse (JVP)**, we need to understand the normal physiology of the heart\u2019s filling and emptying phases, as well as how these events are reflected in the JVP waveform.\n\n---\n\n### Step-by-Step Reasoning:\n\n1. **Understanding the JVP waveform**:\n   - The JVP waveform consists of several components: **a wave**, **c wave**, and **v wave**, and the **x descent** and **y descent**.\n   - The **v wave** occurs during **right atrial contraction**.\n\n2. **What causes the 'v' wave**:\n   - The **v wave** is a **positive deflection** that occurs during **right atrial contraction**.\n   - This happens when the **right atrium contracts** (during late diastole) to push blood into the **right ventricle**.\n   - During this contraction, blood is forced back into the right ventricle, causing a temporary rise in pressure in the right atrium. This rise in pressure is transmitted to the jugular vein, creating the **v wave** in the JVP.\n\n3. **Eliminating other options**:\n   - **(B) Right atrial relaxation**: This is associated with the **x descent** in the JVP, not the **v wave**.\n   - **(C) Closure of tricuspid valve**: This causes the **a wave**, which is due to the **right ventricular contraction** and the closure of the tricuspid valve.\n   - **(D) Isovolumetric relaxation**: This occurs during the early phase of ventricular relaxation and is associated with the **y descent** in the JVP.\n\n---\n\n### Final Conclusion:\n\nThe **'v' wave in JVP** is caused by **right atrial contraction**.\n\n---\n\nThe answer is (A).",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 94,
+          "output_tokens": 398
+        },
+        {
+          "id": "train:248",
+          "raw_output": "To determine the most appropriate pharmacotherapeutic agent for **manic-depressive illness**, we must first understand what this condition entails.\n\n### Step 1: Identify the Condition\n**Manic-depressive illness** is another term for **bipolar disorder**, a mental health condition characterized by extreme mood swings that include emotional highs (mania or hypomania) and lows (depression).\n\n### Step 2: Review the Options\n\nLet\u2019s examine each option in the context of treating bipolar disorder:\n\n#### (A) **Triazolam**\n- This is a **benzodiazepine** used primarily for the short-term treatment of **anxiety** and **insomnia**.\n- It is **not used for bipolar disorder**, and in fact, it can **worsen mood instability**.\n- **Not appropriate**.\n\n#### (B) **Tranylcypromine**\n- This is a **monoamine oxidase inhibitor (MAOI)**, used in the treatment of **depression**.\n- MAOIs are **not typically used for bipolar disorder**, especially **not for manic episodes**, due to the risk of **serotonin syndrome** and **drug interactions**.\n- **Not appropriate** for bipolar disorder.\n\n#### (C) **Methylphenidate**\n- This is a **stimulant** used primarily for **attention-deficit/hyperactivity disorder (ADHD)**.\n- It can **exacerbate manic symptoms** in bipolar disorder.\n- **Not appropriate**.\n\n#### (D) **Lithium carbonate**\n- This is a **mood stabilizer** and is **widely used in the treatment of bipolar disorder**.\n- It is effective in **preventing both manic and depressive episodes**.\n- It is considered the **gold standard** for long-term management of bipolar disorder.\n- **Appropriate**.\n\n### Step 3: Conclusion\nAmong the options provided, **Lithium carbonate** is the only medication that is **specifically indicated** and **most effective** for the treatment of **manic-depressive illness** (bipolar disorder).\n\n---\n\nThe answer is (D).",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 99,
+          "output_tokens": 438
+        },
+        {
+          "id": "train:261",
+          "raw_output": "To determine the correct psychological concept, let's analyze the situation step by step:\n\n1. **Scenario Summary**: A 14-year-old boy starts cleaning his room regularly to avoid being scolded by his mother.\n\n2. **Definition of Key Concepts**:\n   - **Positive reinforcement**: Adding a pleasant stimulus to increase a behavior. For example, giving a treat for cleaning the room.\n   - **Negative reinforcement**: Removing an unpleasant stimulus to increase a behavior. For example, avoiding scolding by cleaning the room.\n   - **Punishment**: Introducing an unpleasant stimulus (positive punishment) or removing a pleasant stimulus (negative punishment) to decrease a behavior.\n   - **Extinction**: The process of reducing or eliminating a behavior by no longer reinforcing it.\n\n3. **Application to the Scenario**:\n   - The boy is **cleaning his room** (behavior).\n   - He is doing this to **avoid being scolded** (removal of an unpleasant stimulus).\n   - This is a case of **negative reinforcement**, because the behavior (cleaning) is increasing due to the removal of an unpleasant consequence (scolding).\n\n4. **Elimination of Other Options**:\n   - **Positive reinforcement** is not applicable here because there is no pleasant stimulus being added.\n   - **Punishment** is not applicable here because the behavior is increasing, not decreasing.\n   - **Extinction** is not applicable because the behavior is increasing, not decreasing due to lack of reinforcement.\n\n**Conclusion**: The boy is cleaning his room to avoid scolding, which is a form of **negative reinforcement**.\n\nThe answer is (B).",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 335
+        },
+        {
+          "id": "train:388",
+          "raw_output": "To determine the correct answer, let's break down the components of a **four-film survey** for children.\n\nA **four-film survey** is a standard dental radiographic technique used in pediatric dentistry to evaluate the dental structures and detect early signs of decay, trauma, or developmental issues. It typically includes the following films:\n\n1. **Maxillary occlusal** \u2013 This film captures the upper teeth and the maxilla, providing a view of the entire upper arch.\n2. **Mandibular occlusal** \u2013 This film captures the lower teeth and the mandible, providing a view of the entire lower arch.\n\nThese two films are included in the four-film survey. The remaining two films are typically:\n\n3. **Two posterior bitewing** \u2013 These films are used to assess the posterior (back) teeth for caries, and they also help in evaluating the alveolar bone levels and the height of the interdental papilla.\n\nPosterior bitewings are specifically useful in children because they allow for a clear view of the molars and premolars, which are more prone to decay in the primary and early permanent dentition.\n\nLet\u2019s now evaluate the options:\n\n- **(A) Two maxillary posterior periapicals** \u2013 This would be two films of the upper back teeth, but it would add more than the required two films.\n- **(B) Two mandibular posterior periapicals** \u2013 Similar to (A), this would add more than the required two films.\n- **(C) Two posterior bitewings** \u2013 This is the correct choice, as it completes the four-film survey (two occlusals + two bitewings).\n- **(D) One panoramic and one lateral jaw views** \u2013 These are more advanced and not typically included in a basic four-film survey for children.\n\nThus, the correct answer is:\n\nThe answer is (C).",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 113,
+          "output_tokens": 392
+        },
+        {
+          "id": "train:432",
+          "raw_output": "To determine which property of saliva affects denture retention, we need to understand the role of saliva in the context of denture use.\n\n### Step-by-step Reasoning:\n\n1. **Role of Saliva in Denture Retention**:  \n   Saliva plays a crucial role in the retention of dentures. It acts as a natural adhesive between the denture base and the underlying tissues. The **quantity and quality** of saliva can influence how well the denture adheres to the mucosa.\n\n2. **Types of Saliva**:  \n   Saliva can be classified into two main types:\n   - **Serous saliva**: Thin and watery, produced by the major salivary glands (parotid, submandibular).\n   - **Mucous saliva**: Thicker and more viscous, produced by the minor salivary glands.\n\n3. **Impact on Denture Retention**:\n   - **Quantity of saliva** is important because more saliva can provide better adhesion.\n   - **Quality (viscosity and composition)** also matters. A more viscous saliva (especially mucous) can enhance the seal between the denture and the oral tissues.\n   - Therefore, the **quality and quantity of both serous and mucous saliva** influence the retention of dentures.\n\n4. **Analysis of Options**:\n   - **(A) Quality & Quantity of serous & mucous saliva**: This option is correct because it considers both the quantity and quality of saliva types that are relevant to denture retention.\n   - **(B) Quantity of mixed saliva**: While quantity is important, this option does not specify the quality, which is a key factor.\n   - **(C) Quantity of only serous saliva**: This is incomplete, as it ignores mucous saliva, which is also important.\n   - **(D) None of the above**: Incorrect, since option (A) is valid.\n\n### Conclusion:\nThe **quality and quantity of both serous and mucous saliva** are important for denture retention.\n\nThe answer is (A).",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 98,
+          "output_tokens": 423
+        },
+        {
+          "id": "train:455",
+          "raw_output": "To determine the correct answer, let's analyze the question and the given options in the context of orthodontic anchorage.\n\n### Step-by-Step Reasoning:\n\n1. **Understanding Anchorage Types**:\n   - Anchorage refers to the system by which teeth are used to move other teeth.\n   - There are different types of anchorage systems based on how the teeth are used to provide force.\n\n2. **Definition of the Question**:\n   - The question asks: \"The type of anchorage in which two groups of teeth move in equal and opposite direction is called as...\"\n   - This describes a situation where two groups of teeth move in opposite directions, which is typically achieved through a mechanical system that applies equal and opposite forces.\n\n3. **Analyzing the Options**:\n\n   - **(A) Stationary**: This refers to a type of anchorage where the anchoring teeth do not move. It is not relevant to the question since it involves movement.\n\n   - **(B) Reciprocal**: This is a type of anchorage where two groups of teeth move in equal and opposite directions. This matches the description in the question.\n\n   - **(C) Simple**: This refers to anchorage where only one group of teeth is used as the anchor. It does not involve two groups moving in opposite directions.\n\n   - **(D) Compound**: This refers to anchorage where more than one group of teeth is used as an anchor, but not necessarily in equal and opposite directions.\n\n4. **Conclusion**:\n   - The correct term for anchorage where two groups of teeth move in equal and opposite directions is **Reciprocal Anchorage**.\n\n### The answer is (B).",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 91,
+          "output_tokens": 346
+        },
+        {
+          "id": "train:470",
+          "raw_output": "To determine the site of lesion in **unilateral past-pointing nystagmus**, we need to understand the pathophysiology of nystagmus and the role of specific brainstem and cerebellar structures in eye movement control.\n\n---\n\n### Step-by-step Reasoning:\n\n1. **Understanding Unilateral Past-Pointing Nystagmus**:\n   - **Past-pointing** refers to the eye overshooting the target and then returning to it, often seen in certain types of nystagmus.\n   - **Unilateral** indicates that the nystagmus is more prominent in one eye than the other.\n\n2. **Role of the Vestibulo-ocular reflex (VOR)**:\n   - The VOR is responsible for stabilizing gaze during head movements.\n   - It involves the **vestibular nuclei**, **cerebellum**, and **oculomotor nuclei**.\n\n3. **Lesions in the Cerebellum**:\n   - The **cerebellar hemispheres** are involved in coordinating smooth pursuit and saccadic eye movements.\n   - A lesion in the **cerebellar hemisphere** can lead to **unilateral past-pointing nystagmus**.\n   - This is because the cerebellum helps in the **calibration** of the VOR and the **integration** of visual and vestibular signals.\n\n4. **Other Options**:\n   - **(A) Posterior semicircular canal** and **(B) Superior semicircular canal**: These are parts of the inner ear involved in detecting angular acceleration. Lesions here typically cause **vestibular nystagmus** (not past-pointing), often with **directional precession**.\n   - **(C) Flocculonodular node**: This is part of the cerebellum and is involved in the VOR. Lesions here may cause **vestibular-type nystagmus**, but **past-pointing** is more commonly associated with **cerebellar hemisphere** lesions.\n\n---\n\n### Conclusion:\nThe most likely site of lesion in **unilateral past-pointing nystagmus** is the **cerebellar hemisphere**.\n\n---\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 461
+        },
+        {
+          "id": "train:494",
+          "raw_output": "To determine the correct marker for Langerhans cell histiocytosis (LCH), we need to understand the immunophenotype of the disease.\n\n**Step-by-step reasoning:**\n\n1. **Langerhans cell histiocytosis (LCH)** is a rare disorder characterized by the abnormal proliferation of Langerhans cells, which are a type of dendritic cell.\n\n2. **Langerhans cells** typically express certain surface markers that help in their identification. These include:\n   - **CD1a** \u2013 A marker commonly expressed by Langerhans cells.\n   - **S-100 protein** \u2013 Also expressed by Langerhans cells.\n   - **CD207 (langerin)** \u2013 A specific marker for Langerhans cells.\n\n3. **CD1a** is one of the most characteristic markers of Langerhans cells. It is frequently used in the diagnosis of LCH.\n\n4. **CD3** is a marker for T-cells, not Langerhans cells.\n5. **CD68** is a marker for macrophages and histiocytes, but not specific for Langerhans cells.\n6. **CD57** is a marker for natural killer (NK) cells and some T-cells, not Langerhans cells.\n\n**Conclusion:** Among the given options, **CD1a** is the most specific marker for Langerhans cell histiocytosis.\n\nThe answer is (A).",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 110,
+          "output_tokens": 313
+        }
+      ]
+    },
+    {
+      "name": "keyword_timing",
+      "seconds": 3.9800434932112694,
+      "count": 60,
+      "max_tokens": 128,
+      "records": [
+        {
+          "id": "train:20:annotation-0",
+          "raw_output": "Keywords: Anesthetic agents, Vaporization, Inhalation anesthesia, Gas delivery, Vaporizer function",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:132:annotation-0",
+          "raw_output": "Keywords: pregnancy, hypotension, supine position, third trimester, cardiovascular changes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:197:annotation-0",
+          "raw_output": "Keywords: gastrointestinal anatomy, autonomic nervous system, enteric nervous system, peristalsis, smooth muscle contractions",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:207:annotation-0",
+          "raw_output": "Keywords: carbon dioxide transport, bicarbonate buffer system, hemoglobin, physiological chemistry, blood gas transport",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:215:annotation-0",
+          "raw_output": "Keywords: JVP, atrial contraction, tricuspid valve, cardiac cycle, venous pressure",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:248:annotation-0",
+          "raw_output": "Keywords: mood stabilization, bipolar disorder, lithium, psychopharmacology, treatment guidelines",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:261:annotation-0",
+          "raw_output": "Keywords: reinforcement, negative, behavior, avoidance, punishment",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:388:annotation-0",
+          "raw_output": "Keywords: dental radiography, pediatric dentistry, occlusal radiographs, periapical radiographs, bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:432:annotation-0",
+          "raw_output": "Keywords: saliva, denture, retention, mucous, serous",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:455:annotation-0",
+          "raw_output": "Keywords: anchorage, reciprocal, teeth movement, orthodontics, force system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:470:annotation-0",
+          "raw_output": "Keywords: Nystagmus, Vestibular system, Cerebellum, Lesion localization, Semi-circular canals",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:494:annotation-0",
+          "raw_output": "Keywords: Langerhans cells, histiocytosis, CD1a, immunohistochemistry, dermatopathology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:20:annotation-1",
+          "raw_output": "Keywords: Anesthetic agents, Vaporization, Inhalation anesthesia, MAC, Volatility",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:132:annotation-1",
+          "raw_output": "Keywords: Hypotension, Pregnancy, Physiology, Obstetrics, Third Trimester",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:197:annotation-1",
+          "raw_output": "Keywords: Enteric nervous system, Autonomic nervous system, Peristalsis, Smooth muscle, Nervous control",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:207:annotation-1",
+          "raw_output": "Keywords: carbon dioxide transport, bicarbonate, hemoglobin, blood chemistry, acid-base balance",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:215:annotation-1",
+          "raw_output": "Keywords: JVP, cardiac cycle, atrial contraction, tricuspid valve, venous return",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:248:annotation-1",
+          "raw_output": "Keywords: bipolar disorder, mood stabilizers, lithium, psychopharmacology, treatment options",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:261:annotation-1",
+          "raw_output": "Keywords: reinforcement, negative, behavior, punishment, extinction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:388:annotation-1",
+          "raw_output": "Keywords: dental radiography, pediatric dentistry, occlusal radiographs, periapical radiographs, bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:432:annotation-1",
+          "raw_output": "Keywords: saliva composition, denture retention, oral mucosa, saliva viscosity, salivary flow rate",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:455:annotation-1",
+          "raw_output": "Keywords: orthodontics, anchorage, reciprocal, tooth movement, force systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:470:annotation-1",
+          "raw_output": "Keywords: Nystagmus, Vestibular system, Cerebellum, Vestibulo-ocular reflex, Lesion localization",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 28
+        },
+        {
+          "id": "train:494:annotation-1",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, pediatric dermatology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:20:annotation-2",
+          "raw_output": "Keywords: Anesthetic agents, Vaporizers, Inhalation anesthesia, Desflurane, Vaporization process",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:132:annotation-2",
+          "raw_output": "Keywords: hypotension, pregnancy, supine position, placenta, vena cava",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:197:annotation-2",
+          "raw_output": "Keywords: enteric nervous system, peristalsis, autonomic nervous system, gastrointestinal motility, intrinsic neurons",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:207:annotation-2",
+          "raw_output": "Keywords: carbon dioxide transport, hemoglobin, bicarbonate, blood chemistry, physiological processes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:215:annotation-2",
+          "raw_output": "Keywords: JVP, V wave, atrial contraction, tricuspid valve, cardiac cycle",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:248:annotation-2",
+          "raw_output": "Keywords: bipolar disorder, mood stabilizers, lithium, pharmacotherapy, psychiatric medications",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-2",
+          "raw_output": "Keywords: reinforcement, behavior, avoidance, punishment, extinction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:388:annotation-2",
+          "raw_output": "Keywords: dental radiography, pediatric dentistry, film surveys, periapical, bitewing",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:432:annotation-2",
+          "raw_output": "Keywords: saliva, denture, retention, mucous, serous",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:455:annotation-2",
+          "raw_output": "Keywords: orthodontic mechanics, anchorage, reciprocal, tooth movement, force systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:470:annotation-2",
+          "raw_output": "Keywords: nystagmus, cerebellum, semicircular canals, vestibular system, vestibulo-ocular reflex",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:494:annotation-2",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, pediatric dermatology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:20:annotation-3",
+          "raw_output": "Keywords: Anesthetic agents, vaporization, volatile anesthetics, delivery systems, MAC",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:132:annotation-3",
+          "raw_output": "Keywords: pregnancy, hypotension, supine, third trimester, cardiovascular changes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:197:annotation-3",
+          "raw_output": "Keywords: gastrointestinal anatomy, autonomic nervous system, enteric nervous system, peristalsis, muscularis externa",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:207:annotation-3",
+          "raw_output": "Keywords: carbon dioxide transport, hemoglobin, bicarbonate, blood chemistry, physiological processes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:215:annotation-3",
+          "raw_output": "Keywords: Jugular Venous Pulse, Right Atrial Systole, Cardiac Cycle, Valvular Function, Hemodynamics",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:248:annotation-3",
+          "raw_output": "Keywords: bipolar disorder, mood stabilizers, lithium, pharmacotherapy, psychiatric medications",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-3",
+          "raw_output": "Keywords: reinforcement, behavior, punishment, avoidance, conditioning",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:388:annotation-3",
+          "raw_output": "Keywords: Dental imaging, Pediatric dentistry, Occlusal radiographs, Periapical radiographs, Bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:432:annotation-3",
+          "raw_output": "Keywords: saliva, denture, retention, mucous, serous",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:455:annotation-3",
+          "raw_output": "Keywords: orthodontic mechanics, anchorage, reciprocal, tooth movement, force systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:470:annotation-3",
+          "raw_output": "Keywords: Nystagmus, Vestibular system, Cerebellum, Lesion localization, Vestibulo-ocular reflex",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 28
+        },
+        {
+          "id": "train:494:annotation-3",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, pediatric dermatology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:20:annotation-4",
+          "raw_output": "Keywords: Anesthesia, Volatile Anesthetics, Vaporization, Delivery Systems, Gas Anesthetics",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:132:annotation-4",
+          "raw_output": "Keywords: hypotension, pregnancy, physiology, trimester, gravidity",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 16
+        },
+        {
+          "id": "train:197:annotation-4",
+          "raw_output": "Keywords: gastrointestinal anatomy, autonomic nervous system, enteric nervous system, peristalsis, smooth muscle control",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:207:annotation-4",
+          "raw_output": "Keywords: carbon dioxide transport, hemoglobin, bicarbonate, blood chemistry, acid-base balance",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:215:annotation-4",
+          "raw_output": "Keywords: JVP, V-wave, atrial contraction, cardiac cycle, venous return",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:248:annotation-4",
+          "raw_output": "Keywords: bipolar disorder, mood stabilizers, lithium, pharmacotherapy, psychiatric medications",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-4",
+          "raw_output": "Keywords: reinforcement, negative, behavior, punishment, extinction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:388:annotation-4",
+          "raw_output": "Keywords: pediatric dentistry, radiographic techniques, occlusal radiographs, periapical radiographs, bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:432:annotation-4",
+          "raw_output": "Keywords: saliva, denture, retention, mucous, serous",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:455:annotation-4",
+          "raw_output": "Keywords: orthodontic mechanics, anchorage, reciprocal, tooth movement, force systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:470:annotation-4",
+          "raw_output": "Keywords: Nystagmus, Vestibular system, Cerebellum, Vestibulo-ocular reflex, Lesion localization",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 28
+        },
+        {
+          "id": "train:494:annotation-4",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, skin lesions",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 25
+        }
+      ]
+    }
+  ],
+  "load_seconds": 67.77583422511816,
+  "status": "completed",
+  "memory": {
+    "device_uuid": "57a09ff6-45c3-c563-68b2-70b410a55139",
+    "sampling_interval_seconds": 0.5,
+    "baseline_mib": null,
+    "peak_device_memory_mib": null,
+    "samples": 0,
+    "errors": [
+      "Command '['nvidia-smi', '-i', '57a09ff6-45c3-c563-68b2-70b410a55139', '--query-gpu=memory.used', '--format=csv,noheader,nounits']' returned non-zero exit status 6."
+    ],
+    "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+  },
+  "worker_seconds": 122.84182411804795
+}

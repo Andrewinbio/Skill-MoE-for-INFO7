@@ -1,0 +1,1636 @@
+{
+  "stage": "qwen",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "gpu_total_memory_bytes": 84974239744,
+  "versions": {
+    "torch": "2.13.0+cu129",
+    "vllm": "0.28.0+cu129",
+    "transformers": "5.15.1"
+  },
+  "settings": {
+    "seed": 0,
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "max_model_len": 8192,
+    "max_num_seqs": 32,
+    "enforce_eager": false,
+    "enable_thinking": false,
+    "concise_prompt": true
+  },
+  "batches": [
+    {
+      "name": "development",
+      "seconds": 2.8304055761545897,
+      "count": 5,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "development:0",
+          "raw_output": "Myelinated nerve fibers allow for faster signal transmission due to saltatory conduction, where the impulse jumps between nodes of Ranvier. This makes option (A) false because impulses through myelinated fibers are actually faster than non-myelinated ones. Option (B) is true as action potentials are regenerated at the nodes of Ranvier. Option (C) is also true, as saltatory conduction is a defining feature of myelinated fibers. Option (D) is true because local anesthetics block sodium channels, and myelinated fibers are less affected compared to non-myelinated ones. \n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 157,
+          "output_tokens": 131
+        },
+        {
+          "id": "development:1",
+          "raw_output": "Glomerular capillaries are part of the nephron and play a key role in filtration. Let's evaluate the options:\n\n(A) The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it. This is true because oncotic pressure increases as proteins remain in the blood, creating a gradient that opposes filtration.\n\n(B) Glucose concentration in the capillaries is the same as that in glomerular filtrate. This is **not true**. Glucose is freely filtered but is reabsorbed in the proximal tubule, so the filtrate has less glucose than the capillaries.\n\n(C) Constriction of afferent arteriole decreases the blood flow to the glomerulus. This is true because the afferent arteriole supplies blood to the glomerulus.\n\n(D) Hematocrit of the fluid leaving the capillaries is less than that of the fluid entering it. This is true because red blood cells are filtered out and not reabsorbed.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 187,
+          "output_tokens": 219
+        },
+        {
+          "id": "development:2",
+          "raw_output": "At 17 weeks of gestation, non-invasive prenatal testing (NIPT) or combined first-trimester screening may be considered, but definitive diagnosis requires invasive procedures such as amniocentesis or chorionic villus sampling (CVS). Blood screening alone cannot confirm Down syndrome. Ultrasound can detect physical markers but does not definitively diagnose Down syndrome. Since the woman has a family history of Down syndrome, the risk is higher than average, and she may benefit from karyotype analysis of the previous child. However, for the current pregnancy, the best option is to perform amniocentesis or CVS for a definitive chromosomal analysis. Therefore, the best advice is to obtain amniotic fluid samples plus chromosomal analysis.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 207,
+          "output_tokens": 159
+        },
+        {
+          "id": "development:3",
+          "raw_output": "Axonal transport is the process by which materials are transported along the axon of a neuron. This transport occurs in two directions: antegrade, which is from the cell body to the axon terminal, and retrograde, which is from the axon terminal back to the cell body. Both types of transport are essential for neuronal function, including the delivery of vesicles, organelles, and neurotransmitters, as well as the removal of waste materials. Therefore, axonal transport encompasses both antegrade and retrograde mechanisms.  \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 111,
+          "output_tokens": 116
+        },
+        {
+          "id": "development:4",
+          "raw_output": "A low insulin-to-glucagon ratio indicates a state of increased glucagon and decreased insulin, which promotes catabolic processes. Glycogen synthesis (A) requires insulin to occur, as insulin stimulates the enzyme glycogen synthase. In contrast, glycogen breakdown (B), gluconeogenesis (C), and ketogenesis (D) are all stimulated by glucagon and inhibited by insulin. Therefore, a low insulin-to-glucagon ratio is not seen in glycogen synthesis.  \n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 122,
+          "output_tokens": 106
+        }
+      ]
+    },
+    {
+      "name": "training_timing",
+      "seconds": 2.616069208830595,
+      "count": 32,
+      "max_tokens": 4096,
+      "records": [
+        {
+          "id": "train:20",
+          "raw_output": "The Tec 6 vaporizer is specifically designed for use with desflurane. It features a unique design that allows for precise control of desflurane concentration and ensures safe and efficient vaporization. The vaporizer's design accommodates the physical and chemical properties of desflurane, such as its low boiling point and high vapor pressure. Other volatile anesthetics like halothane, isoflurane, and trielene are not compatible with the Tec 6 vaporizer due to differences in their physical characteristics and vaporization requirements. Therefore, the Tec 6 vaporizer is used exclusively with desflurane.  \n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 117,
+          "output_tokens": 137
+        },
+        {
+          "id": "train:48",
+          "raw_output": "RNA Polymerase does not require a primer. Unlike DNA polymerases, which need a primer to initiate DNA synthesis, RNA Polymerase can start transcription from a DNA template without a primer. It directly binds to the promoter region of a gene and begins synthesizing RNA. DNA polymerases, on the other hand, require a short RNA or DNA primer to provide a free 3'-OH group for the addition of nucleotides. This is true for DNA Polymerase I, II, and III, which are all involved in DNA replication and repair. RNA Polymerase is responsible for transcribing DNA into RNA and does not depend on a primer for initiation.  \n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 119,
+          "output_tokens": 139
+        },
+        {
+          "id": "train:71",
+          "raw_output": "Cellulose is a polysaccharide composed of glucose units linked by \u03b2-1,4-glycosidic bonds. These bonds are resistant to digestion by most animals, including humans, because the necessary enzymes (such as cellulase) are not present in the digestive systems of these organisms. In contrast, starch and other digestible carbohydrates have \u03b1-1,4-glycosidic bonds, which can be broken down by enzymes like amylase. The \u03b2-1,4 configuration in cellulose makes it structurally robust and indigestible.  \n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 122,
+          "output_tokens": 123
+        },
+        {
+          "id": "train:111",
+          "raw_output": "The pathognomonic finding in miliary tuberculosis is characterized by the presence of small, discrete miliary nodules throughout the lungs. This appearance is best visualized on a chest X-ray, where it presents as a \"miliary mottling\" due to the widespread distribution of tuberculous granulomas. This radiographic finding is highly specific for miliary TB and is a key diagnostic clue. While other options such as bone marrow infiltrations, choroid tubercles, or histological findings in a liver biopsy may be associated with TB, they are not considered pathognomonic for miliary TB. \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 135,
+          "output_tokens": 133
+        },
+        {
+          "id": "train:128",
+          "raw_output": "A single pelvic ala is a characteristic feature of Robert's pelvis. This type of pelvis is associated with rachitic changes, where the iliac wings are broad and the sacrum is short and broad. Robert's pelvis is typically seen in cases of rickets, a condition caused by vitamin D deficiency. However, the presence of a single pelvic ala is more specifically linked to Robert's pelvis rather than other conditions like Naegele's pelvis, osteomalacia, or rickets pelvis. Naegele's pelvis is a normal variation, while osteomalacia and rickets pelvis are related to different pathological conditions. Therefore, the presence of a single pelvic ala is most accurately associated with Robert's pelvis.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 124,
+          "output_tokens": 162
+        },
+        {
+          "id": "train:132",
+          "raw_output": "Supine hypotension syndrome occurs when a pregnant woman lies in the supine position, causing compression of the inferior vena cava by the uterus. This leads to reduced venous return to the heart, resulting in hypotension. This condition is most commonly observed in the third trimester due to the increased size of the uterus and the increased blood volume. The compression is more significant in the third trimester as the uterus is larger and the fetus is heavier. While it can occur in earlier trimesters, it is most characteristic in the third trimester. Twin pregnancies may also be affected, but the question specifically asks for the most characteristic trimester.\n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 120,
+          "output_tokens": 139
+        },
+        {
+          "id": "train:144",
+          "raw_output": "Haemobilia refers to the presence of blood in the biliary tract, typically due to trauma, tumors, or vascular malformations. It is often associated with symptoms such as jaundice (A) due to obstruction or hemolysis, fever (D) as a result of infection or inflammation, and melaena (C) from gastrointestinal bleeding. Biliary colic (B), however, is a symptom of biliary tract obstruction, usually caused by gallstones, and is not directly associated with haemobilia. Therefore, the correct answer is (B).  \n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 115,
+          "output_tokens": 126
+        },
+        {
+          "id": "train:155",
+          "raw_output": "The Glasgow Coma Scale (GCS) assesses a patient's level of consciousness through three components: eye opening (E), motor response (M), and verbal response (V). Each component is scored from 1 to 4, 1 to 6, and 1 to 5 respectively. In the given score E3M4V5:  \n- E3 indicates \"eye opening to speech,\" meaning the patient opens their eyes in response to spoken words.  \n- M4 indicates \"motor response to verbal command,\" meaning the patient follows simple commands.  \n- V5 indicates \"oriented conversation,\" meaning the patient speaks coherently and is oriented to time, place, and person.  \nThus, the verbal component V5 corresponds to \"oriented conversation.\"  \n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 123,
+          "output_tokens": 164
+        },
+        {
+          "id": "train:183",
+          "raw_output": "Neural crest cells give rise to a variety of structures, including neurons and glia of the peripheral nervous system, melanocytes, smooth muscle cells of the heart and blood vessels, and certain endocrine cells. Odontoblasts, which are responsible for dentin formation, originate from the mesoderm, not the neural crest. Sympathetic ganglia, iris muscles, and C cells of the thyroid gland are all derived from neural crest cells. \n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 119,
+          "output_tokens": 101
+        },
+        {
+          "id": "train:197",
+          "raw_output": "Small intestinal peristalsis is primarily controlled by the myenteric plexus, also known as Auerbach's plexus. This network of neurons is located between the longitudinal and circular muscle layers of the gastrointestinal tract and is responsible for coordinating the rhythmic contractions that propel food through the intestines. While the vagus nerve and the parasympathetic system play roles in stimulating digestion, they do not directly control the peristaltic movements. Meissner's plexus, which is part of the enteric nervous system, is more involved in regulating secretion and blood flow rather than peristalsis. Therefore, the primary control of small intestinal peristalsis lies with the myenteric plexus.\n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 121,
+          "output_tokens": 158
+        },
+        {
+          "id": "train:207",
+          "raw_output": "Carbon dioxide is primarily transported in the blood in the form of bicarbonate ions. When CO\u2082 enters red blood cells, it reacts with water to form carbonic acid, which then dissociates into bicarbonate (HCO\u2083\u207b) and a hydrogen ion (H\u207a). This process is catalyzed by the enzyme carbonic anhydrase. Approximately 70% of CO\u2082 is transported as bicarbonate, making it the most significant form. While some CO\u2082 is dissolved directly in plasma and a small portion binds to hemoglobin, these are less major compared to bicarbonate transport.  \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 137,
+          "output_tokens": 128
+        },
+        {
+          "id": "train:215",
+          "raw_output": "The 'V' wave in the jugular venous pulse (JVP) is caused by the filling of the right atrium during the isovolumetric contraction phase of the right ventricle. During this phase, both the mitral and tricuspid valves are closed, preventing blood from flowing back into the atria. As the right ventricle contracts, it creates pressure that pushes blood into the right atrium, resulting in the 'V' wave. This occurs before the tricuspid valve opens during ventricular relaxation. Therefore, the 'V' wave is not due to right atrial contraction, relaxation, or closure of the tricuspid valve, but rather due to the isovolumetric contraction of the right ventricle.  \n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 124,
+          "output_tokens": 161
+        },
+        {
+          "id": "train:244",
+          "raw_output": "Delirium is characterized by an acute change in mental status, typically involving confusion, disorientation, and impaired attention. It can present with either hyperactivity or hypoactivity. Loss of memory is a common feature, as delirium often affects cognitive functions including memory. However, hyperactivity is not a defining feature of delirium; rather, it is one of the two possible behavioral presentations (the other being hypoactivity). Therefore, hyperactivity is not a universal feature of delirium.  \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 112,
+          "output_tokens": 108
+        },
+        {
+          "id": "train:248",
+          "raw_output": "Manic-depressive illness, also known as bipolar disorder, requires treatment that stabilizes mood swings. Among the options provided, lithium carbonate (D) is the most appropriate pharmacotherapeutic agent. It is a mood stabilizer specifically used for bipolar disorder, helping to prevent both manic and depressive episodes. Triazolam (A) is a benzodiazepine used for insomnia, not suitable for bipolar disorder. Tranylcypromine (B) is a monoamine oxidase inhibitor (MAOI) used for depression, but not typically for bipolar disorder due to its side effects and interactions. Methylphenidate (C) is a stimulant used for ADHD, not appropriate for bipolar disorder. Lithium carbonate is the gold standard for long-term management of bipolar disorder.  \n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 129,
+          "output_tokens": 167
+        },
+        {
+          "id": "train:258",
+          "raw_output": "Cluster A personality disorders are characterized by odd or eccentric thinking and behavior. They include Paranoid, Schizoid, and Schizotypal personality disorders. Borderline personality disorder, however, is classified under Cluster B, which involves dramatic, emotional, or erratic behavior. Therefore, the exception is Borderline personality disorder.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 113,
+          "output_tokens": 71
+        },
+        {
+          "id": "train:261",
+          "raw_output": "The boy is cleaning his room to avoid being scolded by his mother. This behavior is reinforced because the unpleasant stimulus (scolding) is removed, which increases the likelihood of the behavior occurring again. This is an example of **negative reinforcement**, where an aversive stimulus is removed following a behavior, thereby increasing that behavior. \n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 131,
+          "output_tokens": 74
+        },
+        {
+          "id": "train:272",
+          "raw_output": "Salmonella is a bacterium, not a parasite, and is associated with bacterial infections rather than parasitic infections. Among the options provided, all are parasitic infections caused by helminths. Salmonella is not linked to any of the listed parasitic infections. It is commonly associated with foodborne illnesses and can cause gastroenteritis. None of the listed parasites are known to be associated with Salmonella. Therefore, none of the options are correct in the context of parasitic infection associated with Salmonella. However, since the question asks to choose one option, it is likely a trick question. \n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 127,
+          "output_tokens": 129
+        },
+        {
+          "id": "train:298",
+          "raw_output": "The standardized mortality ratio (SMR) is a measure used to compare the mortality rate of a specific group to that of a standard population. It is calculated as the ratio of observed deaths to expected deaths, making option (D) correct. The SMR can be adjusted for age to account for differences in age distribution between populations, so (B) is also correct. It is typically expressed as a rate per year, making (A) accurate. However, the SMR specifically measures mortality and is not used for events other than death, making option (C) incorrect. \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 131,
+          "output_tokens": 123
+        },
+        {
+          "id": "train:316",
+          "raw_output": "Insulin is typically administered in areas with good blood supply and minimal subcutaneous fat to ensure consistent absorption. The preferred sites include the thigh, upper arm, and buttocks. The area around the umbilicus (abdomen) is also a common site, though it may have variable absorption due to gastrointestinal activity. However, the abdomen is not generally considered a preferred site for insulin administration due to potential fluctuations in absorption and the risk of hypoglycemia if the insulin is absorbed too quickly. Therefore, the area around the umbilicus is the exception.  \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 115,
+          "output_tokens": 123
+        },
+        {
+          "id": "train:386",
+          "raw_output": "The investigation of choice for acoustic neuroma is magnetic resonance imaging (MRI) due to its superior soft tissue contrast and ability to detect small tumors. While both contrast-enhanced and non-contrast MRI can be used, contrast (gadolinium) is typically administered to enhance the visualization of the tumor and differentiate it from surrounding structures. However, acoustic neuromas are often hyperintense on T2-weighted images without contrast, making contrast not always necessary. In clinical practice, MRI with contrast is preferred for better delineation of the tumor margins and assessment of enhancement. Therefore, the most appropriate option is:  \n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 114,
+          "output_tokens": 131
+        },
+        {
+          "id": "train:388",
+          "raw_output": "A four-film survey for children typically includes maxillary and mandibular occlusal films to visualize the dental arches and detect early caries or developmental issues. In addition to these, the survey often includes posterior bitewing radiographs. Posterior bitewings are used to evaluate the posterior teeth for caries and assess the alveolar bone level. Two posterior bitewings are usually taken\u2014one on each side\u2014to provide a comprehensive view of the posterior regions. The other options do not align with the standard four-film survey for children. Maxillary and mandibular posterior periapicals are not typically included in a basic four-film survey, and a panoramic and lateral jaw view would be part of a more extensive examination. \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 143,
+          "output_tokens": 157
+        },
+        {
+          "id": "train:401",
+          "raw_output": "Intensity Modulated Radiotherapy (IMRT) is most suitable for malignancies that require precise radiation delivery to a well-defined target while sparing surrounding healthy tissues. Among the options, prostate cancer (B) is a localized malignancy that benefits significantly from IMRT. The prostate is a small, well-demarcated organ located near critical structures such as the rectum and bladder, making IMRT ideal for delivering high doses of radiation with minimal damage to surrounding tissues. IMRT allows for customized dose distributions, which is crucial for treating prostate cancer effectively. In contrast, lung (A) and stomach (D) cancers involve larger, more diffuse tumor volumes and are often treated with other modalities like stereotactic body radiotherapy or conventional radiotherapy. Leukemias (C) are hematologic malignancies typically managed with chemotherapy and targeted therapies rather than radiotherapy. Therefore, IMRT is most suitable for prostate cancer.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 123,
+          "output_tokens": 191
+        },
+        {
+          "id": "train:409",
+          "raw_output": "Burking is a method of homicide that involves suffocation through the application of pressure to the chest or abdomen, often using a ligature or other means to restrict breathing. While multiple methods can be involved, the act itself primarily involves the restriction of airflow, leading to asphyxia. Among the given options, traumatic asphyxia is most closely associated with burking, as it involves the mechanical compression of the chest or abdomen, leading to respiratory failure. Choking (A) is a form of suffocation but typically involves the airway, not the chest or abdomen. Ligature (B) refers to the use of a rope or cord, which can be part of the method but is not the defining characteristic. Overlaying (C) refers to suffocation by lying on top of a victim, which is not the primary method of burking. Therefore, the most accurate description of burking is traumatic asphyxia.  \n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 108,
+          "output_tokens": 194
+        },
+        {
+          "id": "train:424",
+          "raw_output": "Rigor mortis typically begins in the small, voluntary muscles closest to the body's core, such as those in the eyelids and jaw. However, the earliest and most noticeable onset is generally observed in the eyelids. This is due to the rapid depletion of ATP in these muscles, which leads to the stiffening effect of rigor mortis. While other areas like the limbs and heart may also experience rigor mortis, the eyelids are the first to show signs. \n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 110,
+          "output_tokens": 103
+        },
+        {
+          "id": "train:432",
+          "raw_output": "The retention of dentures is influenced by the quality and quantity of saliva, which provides a moist environment and helps in the formation of a seal between the denture and the underlying tissues. Both serous and mucous components of saliva play a role in this process. Serous saliva contributes to a thin, watery layer, while mucous saliva adds a thicker, more adhesive component. Therefore, the overall quality and quantity of both types of saliva are important for effective denture retention. \n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 128,
+          "output_tokens": 105
+        },
+        {
+          "id": "train:455",
+          "raw_output": "The type of anchorage in which two groups of teeth move in equal and opposite direction is called reciprocal anchorage. In this system, one group of teeth serves as an anchor, while the other group moves in the opposite direction. This movement is achieved by applying forces to one group, which in turn exerts an equal and opposite force on the other group. Reciprocal anchorage is commonly used in orthodontic treatment to achieve controlled tooth movement without the need for external anchorage devices. It is particularly useful when the anchorage requirements are moderate and the teeth can be grouped effectively. This method allows for efficient and stable tooth movement by utilizing the natural forces within the dental arch.\n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 121,
+          "output_tokens": 144
+        },
+        {
+          "id": "train:456",
+          "raw_output": "The imaging study of choice for evaluating the para-nasal sinuses is CT scan. It provides detailed cross-sectional images of the sinuses, allowing for accurate assessment of anatomy, inflammation, polyps, fractures, and other abnormalities. While X-ray of the paranasal sinuses (XrayPNS) can provide initial information, it lacks the detailed resolution of CT. Ultrasound (USG) is not effective for evaluating the sinuses due to their air-filled nature. FDG PET scan is used for detecting malignancies and is not the first-line imaging modality for routine sinus evaluation.  \n\nThe answer is (B)",
+          "answer": "B",
+          "finish_reason": "stop",
+          "prompt_tokens": 117,
+          "output_tokens": 129
+        },
+        {
+          "id": "train:464",
+          "raw_output": "Assessing vestibular function involves various tests that evaluate the balance and inner ear function. The fistula test (A) is used to detect a perilymphatic fistula by applying pressure to the ear and observing nystagmus. The galvanic test (B) assesses the function of the vestibular system by measuring the electrical response to current. The Lombard test (C) evaluates the vestibulo-ocular reflex by measuring eye movements during head movements. VEMP (D), or Vestibulo-Eye Movement Potential, assesses the function of the saccule and utricle, which are parts of the vestibular system. However, VEMP is not used to assess vestibular function directly but rather specific parts of it. Therefore, the correct answer is (D).  \n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 113,
+          "output_tokens": 170
+        },
+        {
+          "id": "train:465",
+          "raw_output": "The stapedius muscle is a small muscle in the middle ear that stabilizes the stapes bone. It is innervated by the facial nerve, which is the 7th cranial nerve. The facial nerve exits the brainstem and travels through the facial canal to supply various muscles of facial expression, including the stapedius. This nerve also provides taste sensation from the anterior two-thirds of the tongue and controls the secretion of saliva from the submandibular and sublingual glands. The 5th, 6th, and 8th nerves are not involved in the innervation of the stapedius muscle. \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 118,
+          "output_tokens": 136
+        },
+        {
+          "id": "train:470",
+          "raw_output": "Unilateral past-pointing nystagmus is typically associated with lesions in the cerebellar hemisphere. This condition involves a slow, inaccurate eye movement (past pointing) that occurs when the patient attempts to fixate on an object, often accompanied by nystagmus. The cerebellar hemisphere plays a critical role in coordinating eye movements and maintaining balance. Lesions in this area can disrupt the neural pathways responsible for accurate visual tracking and fixation, leading to the characteristic past-pointing behavior. The flocculonodular node is involved in vestibulo-ocular reflexes, while the posterior and superior semicircular canals are related to vestibular function. Therefore, the lesion site in unilateral past-pointing nystagmus is most likely in the cerebellar hemisphere.\n\nThe answer is (D)",
+          "answer": "D",
+          "finish_reason": "stop",
+          "prompt_tokens": 131,
+          "output_tokens": 165
+        },
+        {
+          "id": "train:494",
+          "raw_output": "Langerhans cell histiocytosis (LCH) is characterized by the presence of Langerhans cells, which express the marker CD1a. This marker is specific for Langerhans cells and is used to diagnose LCH. CD3 is a marker for T-cells, CD68 is a marker for macrophages and histiocytes, and CD57 is associated with natural killer cells and some T-cells. Therefore, CD1a is the correct marker for Langerhans cells in LCH.  \n\nThe answer is (A)",
+          "answer": "A",
+          "finish_reason": "stop",
+          "prompt_tokens": 140,
+          "output_tokens": 119
+        },
+        {
+          "id": "train:495",
+          "raw_output": "A grossly pigmented liver is seen in Dubin-Johnson syndrome. This condition is characterized by the accumulation of a dark pigment in the liver cells, leading to a blue-black discoloration of the liver. It is a rare genetic disorder that affects the excretion of bilirubin. Unlike other types of hyperbilirubinemia, Dubin-Johnson syndrome is typically associated with normal liver function tests and is not associated with jaundice. The pigment in this syndrome is a conjugated bilirubin derivative that accumulates in the liver cells. This syndrome is autosomal recessive and is often diagnosed in adulthood. The other options, such as Gilbert's syndrome, Crigler-Najjar syndrome, and Rotor's syndrome, do not present with a grossly pigmented liver. \n\nThe answer is (C)",
+          "answer": "C",
+          "finish_reason": "stop",
+          "prompt_tokens": 119,
+          "output_tokens": 174
+        }
+      ]
+    },
+    {
+      "name": "keyword_timing",
+      "seconds": 1.6124869473278522,
+      "count": 160,
+      "max_tokens": 128,
+      "records": [
+        {
+          "id": "train:20:annotation-0",
+          "raw_output": "Keywords: Anesthesia, Vaporizers, Inhalational Agents, Desflurane, Equipment Use",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:48:annotation-0",
+          "raw_output": "Keywords: DNA replication, primer, polymerase, RNA polymerase, DNA polymerase",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:71:annotation-0",
+          "raw_output": "Keywords: cellulose, glycosidic bonds, digestion, polysaccharides, enzymes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 86,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:111:annotation-0",
+          "raw_output": "Keywords: miliary tuberculosis, chest X-ray findings, radiographic features, tuberculous miliary nodules, pulmonary involvement",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 99,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:128:annotation-0",
+          "raw_output": "Keywords: Pelvis anatomy, Skeletal development, Rickets, Osteomalacia, Pelvic morphology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:132:annotation-0",
+          "raw_output": "Keywords: hypotension, pregnancy, supine position, placenta, vascular changes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:144:annotation-0",
+          "raw_output": "Keywords: Hemobilia, Jaundice, Biliary colic, Melaena, Fever",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:155:annotation-0",
+          "raw_output": "Keywords: Glasgow Coma Scale, Eye Opening, Verbal Response, Motor Response, Score Interpretation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:183:annotation-0",
+          "raw_output": "Keywords: Neural crest, Developmental biology, Embryology, Anatomy, Differentiation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:197:annotation-0",
+          "raw_output": "Keywords: enteric nervous system, intrinsic nerve plexus, smooth muscle contraction, gastrointestinal motility, neuromuscular control",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:207:annotation-0",
+          "raw_output": "Keywords: CO2 transport, hemoglobin, bicarbonate, blood chemistry, physiological processes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:215:annotation-0",
+          "raw_output": "Keywords: JVP, cardiac cycle, atrial contraction, tricuspid valve, venous return",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:244:annotation-0",
+          "raw_output": "Keywords: delirium, confusion, disorientation, memory loss, hyperactivity",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 76,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:248:annotation-0",
+          "raw_output": "Keywords: mood stabilization, bipolar disorder, lithium, psychopharmacology, treatment guidelines",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:258:annotation-0",
+          "raw_output": "Keywords: personality disorders, cluster A, diagnostic criteria, DSM-5, classification",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-0",
+          "raw_output": "Keywords: reinforcement, behavior, punishment, negative reinforcement, avoidance",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 13
+        },
+        {
+          "id": "train:272:annotation-0",
+          "raw_output": "Keywords: Parasitology, Salmonella, Helminths, Infection, Pathogens",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 91,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:298:annotation-0",
+          "raw_output": "Keywords: mortality rates, standardization, epidemiology, demographic indicators, adjustment methods",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:316:annotation-0",
+          "raw_output": "Keywords: insulin administration, injection sites, absorption, subcutaneous, site rotation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:386:annotation-0",
+          "raw_output": "Keywords: MRI, acoustic neuroma, neuroimaging, contrast, imaging modalities",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 78,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:388:annotation-0",
+          "raw_output": "Keywords: dental radiography, pediatric dentistry, occlusal radiographs, periapical radiographs, bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:401:annotation-0",
+          "raw_output": "Keywords: Radiotherapy, Target Volume, Dose Distribution, Prostate Cancer, IMRT",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:409:annotation-0",
+          "raw_output": "Keywords: Asphyxia, Strangulation, Ligature, Choking, Trauma",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 72,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:424:annotation-0",
+          "raw_output": "Keywords: physiology, postmortem changes, muscle function, forensic science, body systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 74,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:432:annotation-0",
+          "raw_output": "Keywords: saliva, denture, retention, mucous, serous",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:455:annotation-0",
+          "raw_output": "Keywords: orthodontic mechanics, anchorage, reciprocal, tooth movement, force systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:456:annotation-0",
+          "raw_output": "Keywords: imaging modalities, paranasal sinuses, CT scan, diagnostic accuracy, radiology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:464:annotation-0",
+          "raw_output": "Keywords: Vestibular system, Hearing tests, Auditory testing, Balance assessment, Diagnostic tests",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:465:annotation-0",
+          "raw_output": "Keywords: cranial nerves, facial nerve, auditory system, muscle innervation, anatomy",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 82,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:470:annotation-0",
+          "raw_output": "Keywords: Nystagmus, Vestibular system, Cerebellum, Lesion localization, Semicircular canals",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:494:annotation-0",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, skin biopsy",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:495:annotation-0",
+          "raw_output": "Keywords: Liver disease, Pigmentation, Bilirubin, Syndromes, Hepatic dysfunction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:20:annotation-1",
+          "raw_output": "Keywords: Anesthesia, Vaporizers, Inhalational agents, Halogenated agents, Equipment use",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:48:annotation-1",
+          "raw_output": "Keywords: DNA replication, primer, polymerase, RNA polymerase, DNA polymerase",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:71:annotation-1",
+          "raw_output": "Keywords: glycosidic bonds, cellulose structure, enzyme digestion, polysaccharides, microbial digestion",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 86,
+          "output_tokens": 23
+        },
+        {
+          "id": "train:111:annotation-1",
+          "raw_output": "Keywords: Tuberculosis, Miliary, Chest X-ray, Radiology, Pathognomonic",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 99,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:128:annotation-1",
+          "raw_output": "Keywords: Pelvis, Anatomy, Developmental, Rickets, Osteomalacia",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:132:annotation-1",
+          "raw_output": "Keywords: Pregnancy, Hypotension, Placenta, Vena Cava, Uterine Compression",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:144:annotation-1",
+          "raw_output": "Keywords: Hemobilia, Jaundice, Biliary colic, Melaena, Fever",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:155:annotation-1",
+          "raw_output": "Keywords: Glasgow Coma Scale, Eye Opening, Verbal Response, Motor Response, Score Interpretation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:183:annotation-1",
+          "raw_output": "Keywords: Neural crest, Developmental biology, Embryology, Anatomy, Differentiation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:197:annotation-1",
+          "raw_output": "Keywords: peristalsis, enteric nervous system, intrinsic nerves, gastrointestinal motility, autonomic nervous system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:207:annotation-1",
+          "raw_output": "Keywords: carbon dioxide transport, hemoglobin, bicarbonate, blood chemistry, physiological processes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:215:annotation-1",
+          "raw_output": "Keywords: JVP, cardiac cycle, atrial contraction, tricuspid valve, venous return",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:244:annotation-1",
+          "raw_output": "Keywords: Delirium, Cognitive impairment, Consciousness disorder, Attention deficit, Memory disturbance",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 76,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:248:annotation-1",
+          "raw_output": "Keywords: bipolar disorder, mood stabilizer, lithium, pharmacotherapy, psychiatric medications",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:258:annotation-1",
+          "raw_output": "Keywords: personality disorders, cluster a, DSM-5, diagnostic criteria, borderline",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-1",
+          "raw_output": "Keywords: reinforcement, negative, behavior, punishment, extinction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:272:annotation-1",
+          "raw_output": "Keywords: Parasitology, Salmonella, Helminths, Infection, Pathogens",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 91,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:298:annotation-1",
+          "raw_output": "Keywords: epidemiology, mortality, standardization, rates, demographic",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 14
+        },
+        {
+          "id": "train:316:annotation-1",
+          "raw_output": "Keywords: insulin administration, injection sites, subcutaneous, absorption, site rotation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:386:annotation-1",
+          "raw_output": "Keywords: MRI, acoustic neuroma, neuroimaging, contrast, imaging modalities",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 78,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:388:annotation-1",
+          "raw_output": "Keywords: pediatric dentistry, radiographic techniques, occlusal radiographs, periapical radiographs, bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:401:annotation-1",
+          "raw_output": "Keywords: Radiotherapy, Prostate, Targeting, Precision, Dose distribution",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:409:annotation-1",
+          "raw_output": "Keywords: Asphyxia, Smothering, Strangulation, Ligature, Trauma",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 72,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:424:annotation-1",
+          "raw_output": "Keywords: physiology, postmortem changes, muscle function, forensic science, body temperature",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 74,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:432:annotation-1",
+          "raw_output": "Keywords: saliva, denture retention, mucous, serous, saliva composition",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:455:annotation-1",
+          "raw_output": "Keywords: anchorage, reciprocal, teeth movement, orthodontics, force systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:456:annotation-1",
+          "raw_output": "Keywords: imaging modalities, sinus anatomy, CT scan, diagnostic accuracy, radiology techniques",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:464:annotation-1",
+          "raw_output": "Keywords: Vestibular function, VEMP, Galvanic test, Fistula test, Lombard test",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 23
+        },
+        {
+          "id": "train:465:annotation-1",
+          "raw_output": "Keywords: cranial nerves, facial nerve, anatomy, musculature, auditory system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 82,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:470:annotation-1",
+          "raw_output": "Keywords: Nystagmus, Vestibular system, Cerebellum, Lesion localization, Clinical neurology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:494:annotation-1",
+          "raw_output": "Keywords: Langerhans cells, histiocytosis, CD1a, immunohistochemistry, skin biopsy",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:495:annotation-1",
+          "raw_output": "Keywords: liver diseases, bilirubin metabolism, conjugated bilirubin, pigment deposition, hepatic dysfunction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:20:annotation-2",
+          "raw_output": "Keywords: Anesthesia, Vaporizers, Volatile Anesthetics, Desflurane, Equipment",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:48:annotation-2",
+          "raw_output": "Keywords: DNA replication, primer, polymerase, RNA polymerase, DNA polymerase",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:71:annotation-2",
+          "raw_output": "Keywords: glycosidic bonds, cellulose structure, digestion resistance, polysaccharides, enzymes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 86,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:111:annotation-2",
+          "raw_output": "Keywords: miliary tuberculosis, chest X-ray findings, radiographic features, tuberculous miliary pattern, diagnostic imaging",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 99,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:128:annotation-2",
+          "raw_output": "Keywords: Pelvis, Anatomy, Developmental, Rickets, Osteomalacia",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:132:annotation-2",
+          "raw_output": "Keywords: hypotension, pregnancy, physiology, trimester, cardiovascular",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:144:annotation-2",
+          "raw_output": "Keywords: Hemobilia, Jaundice, Biliary colic, Melaena, Fever",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:155:annotation-2",
+          "raw_output": "Keywords: Glasgow Coma Scale, Eye Opening, Verbal Response, Motor Response, Score Interpretation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:183:annotation-2",
+          "raw_output": "Keywords: Neural crest, Derivatives, Developmental anatomy, Embryology, Autonomic nervous system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:197:annotation-2",
+          "raw_output": "Keywords: gastrointestinal physiology, autonomic nervous system, enteric nervous system, peristalsis, smooth muscle control",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:207:annotation-2",
+          "raw_output": "Keywords: carbon dioxide transport, hemoglobin, bicarbonate, blood chemistry, respiratory physiology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:215:annotation-2",
+          "raw_output": "Keywords: JVP, atrial contraction, tricuspid valve, cardiac cycle, venous return",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:244:annotation-2",
+          "raw_output": "Keywords: delirium, confusion, disorientation, memory loss, hyperactivity",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 76,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:248:annotation-2",
+          "raw_output": "Keywords: mood stabilizers, bipolar disorder, lithium, psychopharmacology, treatment guidelines",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:258:annotation-2",
+          "raw_output": "Keywords: personality disorders, cluster A, DSM-5, diagnostic criteria, classification",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-2",
+          "raw_output": "Keywords: reinforcement, behavior modification, operant conditioning, punishment, avoidance",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:272:annotation-2",
+          "raw_output": "Keywords: Parasitology, Salmonella, Helminths, Infectious Diseases, Pathogens",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 91,
+          "output_tokens": 20
+        },
+        {
+          "id": "train:298:annotation-2",
+          "raw_output": "Keywords: epidemiology, mortality, standardization, rates, statistics",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 14
+        },
+        {
+          "id": "train:316:annotation-2",
+          "raw_output": "Keywords: insulin, injection sites, absorption, subcutaneous, rotation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:386:annotation-2",
+          "raw_output": "Keywords: MRI, acoustic neuroma, neuroimaging, contrast, CT",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 78,
+          "output_tokens": 16
+        },
+        {
+          "id": "train:388:annotation-2",
+          "raw_output": "Keywords: dental imaging, pediatric dentistry, radiographic techniques, occlusal radiography, periapical radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:401:annotation-2",
+          "raw_output": "Keywords: Radiotherapy, Target definition, Dose precision, Prostate cancer, IMRT",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:409:annotation-2",
+          "raw_output": "Keywords: asphyxia, method, homicide, suffocation, restraint",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 72,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:424:annotation-2",
+          "raw_output": "Keywords: physiology, body functions, muscle structure, postmortem changes, forensic science",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 74,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:432:annotation-2",
+          "raw_output": "Keywords: saliva, denture, retention, mucous, serous",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 15
+        },
+        {
+          "id": "train:455:annotation-2",
+          "raw_output": "Keywords: orthodontic mechanics, anchorage, reciprocal, tooth movement, force application",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:456:annotation-2",
+          "raw_output": "Keywords: imaging modalities, paranasal sinuses, CT scan, diagnostic accuracy, radiology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:464:annotation-2",
+          "raw_output": "Keywords: Vestibular function, VEMP, Fistula test, Galvanic test, Lombard test",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 23
+        },
+        {
+          "id": "train:465:annotation-2",
+          "raw_output": "Keywords: cranial nerves, facial nerve, anatomy, muscular supply, auditory system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 82,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:470:annotation-2",
+          "raw_output": "Keywords: Nystagmus, Vestibular system, Cerebellum, Lesion localization, Semicircular canals",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:494:annotation-2",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, pediatric dermatology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:495:annotation-2",
+          "raw_output": "Keywords: Liver disease, Pigmentation, Bilirubin, Syndromes, Hepatic dysfunction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:20:annotation-3",
+          "raw_output": "Keywords: Anesthetic agents, Vaporization, Inhalation anesthesia, Volatility, Delivery systems",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:48:annotation-3",
+          "raw_output": "Keywords: DNA replication, primer, polymerase, RNA polymerase, DNA polymerase",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:71:annotation-3",
+          "raw_output": "Keywords: glycosidic bonds, cellulose structure, enzyme resistance, glucose linkage, dietary fiber",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 86,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:111:annotation-3",
+          "raw_output": "Keywords: TB, chest X-ray, miliary tuberculosis, radiology, diagnostic imaging",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 99,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:128:annotation-3",
+          "raw_output": "Keywords: Pelvis, Anatomy, Developmental, Osteomalacia, Rickets",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:132:annotation-3",
+          "raw_output": "Keywords: Hypotension, Pregnancy, Placenta, Vena Cava, Uterus",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:144:annotation-3",
+          "raw_output": "Keywords: Hemobilia, Jaundice, Biliary colic, Melaena, Fever",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:155:annotation-3",
+          "raw_output": "Keywords: Glasgow Coma Scale, Eye Opening, Verbal Response, Motor Response, Score Interpretation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:183:annotation-3",
+          "raw_output": "Keywords: Neural crest, Developmental biology, Embryology, Anatomy, Differentiation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:197:annotation-3",
+          "raw_output": "Keywords: peristalsis, enteric nervous system, intrinsic neurons, gastrointestinal motility, autonomic nervous system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:207:annotation-3",
+          "raw_output": "Keywords: carbon dioxide transport, hemoglobin, bicarbonate, blood chemistry, physiological processes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:215:annotation-3",
+          "raw_output": "Keywords: JVP, venous return, atrial contraction, cardiac cycle, heart valves",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:244:annotation-3",
+          "raw_output": "Keywords: Delirium, Cognitive dysfunction, Consciousness disturbance, Attention, Memory impairment",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 76,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:248:annotation-3",
+          "raw_output": "Keywords: mood disorders, bipolar disorder, mood stabilizers, lithium, pharmacotherapy",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:258:annotation-3",
+          "raw_output": "Keywords: Cluster A, personality disorders, DSM-5, diagnostic criteria, paranoid",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-3",
+          "raw_output": "Keywords: reinforcement, behavior, punishment, avoidance, conditioning",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:272:annotation-3",
+          "raw_output": "Keywords: Parasitology, Salmonella, Helminths, Transmission, Diagnosis",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 91,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:298:annotation-3",
+          "raw_output": "Keywords: epidemiology, standardization, mortality, rates, demographic",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 14
+        },
+        {
+          "id": "train:316:annotation-3",
+          "raw_output": "Keywords: insulin administration, injection sites, subcutaneous, absorption, site rotation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:386:annotation-3",
+          "raw_output": "Keywords: MRI, acoustic neuroma, neuroimaging, contrast, imaging modalities",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 78,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:388:annotation-3",
+          "raw_output": "Keywords: Dental imaging, Pediatric dentistry, Occlusal radiographs, Periapical radiographs, Bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:401:annotation-3",
+          "raw_output": "Keywords: Radiotherapy, Prostate, IMRT, Tumor targeting, Dose distribution",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:409:annotation-3",
+          "raw_output": "Keywords: Asphyxia, Strangulation, Trauma, Ligature, Choking",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 72,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:424:annotation-3",
+          "raw_output": "Keywords: physiology, postmortem changes, muscle function, forensic science, body temperature",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 74,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:432:annotation-3",
+          "raw_output": "Keywords: saliva, denture retention, mucous, serous, saliva composition",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:455:annotation-3",
+          "raw_output": "Keywords: anchorage, reciprocal, dental mechanics, orthodontics, tooth movement",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:456:annotation-3",
+          "raw_output": "Keywords: CT scan, paranasal sinuses, imaging modalities, radiology, diagnostic imaging",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:464:annotation-3",
+          "raw_output": "Keywords: Vestibular function, Tests, Otology, Audiology, Balance",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:465:annotation-3",
+          "raw_output": "Keywords: cranial nerves, facial nerve, anatomy, muscle innervation, auditory system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 82,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:470:annotation-3",
+          "raw_output": "Keywords: nystagmus, cerebellum, vestibular system, brainstem, vestibulo-ocular reflex",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:494:annotation-3",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, skin biopsy",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:495:annotation-3",
+          "raw_output": "Keywords: Liver disease, Pigmentation, Bilirubin, Syndromes, Hepatic function",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:20:annotation-4",
+          "raw_output": "Keywords: Anesthetic agents, Vaporization, Inhalation anesthesia, Gas delivery, MAC values",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:48:annotation-4",
+          "raw_output": "Keywords: DNA replication, primase, polymerase, primer, RNA polymerase",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:71:annotation-4",
+          "raw_output": "Keywords: glycosidic bonds, cellulose structure, enzyme digestion, polysaccharides, dietary fiber",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 86,
+          "output_tokens": 23
+        },
+        {
+          "id": "train:111:annotation-4",
+          "raw_output": "Keywords: Tuberculosis, Radiology, Pathognomonic, Chest X-ray, Miliary TB",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 99,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:128:annotation-4",
+          "raw_output": "Keywords: Pelvis anatomy, Skeletal development, Rickets, Osteomalacia, Pelvic morphology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 22
+        },
+        {
+          "id": "train:132:annotation-4",
+          "raw_output": "Keywords: pregnancy, hypotension, supine position, cardiovascular changes, trimester",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 84,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:144:annotation-4",
+          "raw_output": "Keywords: Hemobilia, Jaundice, Biliary colic, Melaena, Fever",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:155:annotation-4",
+          "raw_output": "Keywords: Glasgow Coma Scale, Eye Opening, Verbal Response, Motor Response, Neurological Assessment",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:183:annotation-4",
+          "raw_output": "Keywords: Neural crest, Odontoblasts, Sympathetic ganglia, Iris muscles, C cells of thyroid gland",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:197:annotation-4",
+          "raw_output": "Keywords: gastrointestinal physiology, enteric nervous system, peristalsis, autonomic nervous system, smooth muscle contraction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:207:annotation-4",
+          "raw_output": "Keywords: carbon dioxide transport, hemoglobin, bicarbonate, blood chemistry, physiological processes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 101,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:215:annotation-4",
+          "raw_output": "Keywords: Jugular Venous Pulse, Cardiac Cycle, Right Atrium, Valvular Function, Diastole",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 88,
+          "output_tokens": 26
+        },
+        {
+          "id": "train:244:annotation-4",
+          "raw_output": "Keywords: delirium, confusion, disorientation, memory loss, hyperactivity",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 76,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:248:annotation-4",
+          "raw_output": "Keywords: mood stabilization, bipolar disorder, lithium, psychiatric pharmacology, psychopharmacology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 93,
+          "output_tokens": 19
+        },
+        {
+          "id": "train:258:annotation-4",
+          "raw_output": "Keywords: personality disorders, cluster A, diagnostic criteria, DSM-5, classification",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:261:annotation-4",
+          "raw_output": "Keywords: reinforcement, behavior, punishment, avoidance, conditioning",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 12
+        },
+        {
+          "id": "train:272:annotation-4",
+          "raw_output": "Keywords: Parasitology, Salmonella, Helminths, Cross-infection, Zoonosis",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 91,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:298:annotation-4",
+          "raw_output": "Keywords: mortality rate, standardization, age adjustment, ratio, public health",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 16
+        },
+        {
+          "id": "train:316:annotation-4",
+          "raw_output": "Keywords: insulin administration, injection sites, subcutaneous, absorption, rotation",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 79,
+          "output_tokens": 16
+        },
+        {
+          "id": "train:386:annotation-4",
+          "raw_output": "Keywords: MRI, acoustic neuroma, neuroimaging, contrast, brain imaging",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 78,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:388:annotation-4",
+          "raw_output": "Keywords: Dental radiography, Pediatric dentistry, Occlusal radiographs, Periapical radiographs, Bitewing radiographs",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 107,
+          "output_tokens": 27
+        },
+        {
+          "id": "train:401:annotation-4",
+          "raw_output": "Keywords: Radiotherapy, Prostate, Targeting, Precision, Dose distribution",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 87,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:409:annotation-4",
+          "raw_output": "Keywords: asphyxia, suffocation, mechanical, ligature, trauma",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 72,
+          "output_tokens": 16
+        },
+        {
+          "id": "train:424:annotation-4",
+          "raw_output": "Keywords: anatomy, physiology, forensic science, muscle function, postmortem changes",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 74,
+          "output_tokens": 17
+        },
+        {
+          "id": "train:432:annotation-4",
+          "raw_output": "Keywords: saliva, denture retention, mucous, serous, quantity",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 92,
+          "output_tokens": 16
+        },
+        {
+          "id": "train:455:annotation-4",
+          "raw_output": "Keywords: anchorage, reciprocal, orthodontics, tooth movement, forces",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 85,
+          "output_tokens": 16
+        },
+        {
+          "id": "train:456:annotation-4",
+          "raw_output": "Keywords: Imaging modalities, Sinus anatomy, Diagnostic radiology, Contrast imaging, Cross-sectional imaging",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 81,
+          "output_tokens": 21
+        },
+        {
+          "id": "train:464:annotation-4",
+          "raw_output": "Keywords: Vestibular system, Hearing tests, Auditory testing, Balance assessment, Otolaryngology",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 77,
+          "output_tokens": 23
+        },
+        {
+          "id": "train:465:annotation-4",
+          "raw_output": "Keywords: cranial nerves, facial nerve, anatomy, muscle innervation, auditory system",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 82,
+          "output_tokens": 18
+        },
+        {
+          "id": "train:470:annotation-4",
+          "raw_output": "Keywords: nystagmus, cerebellum, semicircular canals, vestibular system, brainstem",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 95,
+          "output_tokens": 24
+        },
+        {
+          "id": "train:494:annotation-4",
+          "raw_output": "Keywords: Langerhans cells, CD1a, histiocytosis, immunohistochemistry, skin lesions",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 104,
+          "output_tokens": 25
+        },
+        {
+          "id": "train:495:annotation-4",
+          "raw_output": "Keywords: liver disease, bilirubin metabolism, conjugated bilirubin, liver enzymes, hepatic dysfunction",
+          "answer": null,
+          "finish_reason": "stop",
+          "prompt_tokens": 83,
+          "output_tokens": 25
+        }
+      ]
+    }
+  ],
+  "load_seconds": 105.80597790330648,
+  "status": "completed",
+  "memory": {
+    "device_uuid": "GPU-300772ec-03e0-7b42-4973-e928ee460064",
+    "sampling_interval_seconds": 0.5,
+    "baseline_mib": 4.0,
+    "peak_device_memory_mib": 68179.0,
+    "samples": 218,
+    "errors": [],
+    "measurement": "Sampled total GPU memory on allocated device, including engine subprocesses; not torch main-process allocation."
+  },
+  "worker_seconds": 137.90255764313042
+}

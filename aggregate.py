@@ -68,19 +68,19 @@ def get_model_responses(agent_name, prompts, num_gpu):
 
     if agent_name in ["Phi", "Mistral"]:
         llm = LLM(model = model_id,
-                  download_dir = "/nas-ssd2/cychen/saved_models",
+                  download_dir = os.environ.get("SKILL_MOE_MODEL_CACHE"),
                   max_model_len = 16000,
                   tensor_parallel_size = num_gpu,
                   trust_remote_code = True)
     elif agent_name in ["DeepSeekMath"]:
         llm = LLM(model = model_id,
-                  download_dir = "/nas-ssd2/cychen/saved_models",
+                  download_dir = os.environ.get("SKILL_MOE_MODEL_CACHE"),
                   max_model_len = 4096,
                   tensor_parallel_size = num_gpu,
                   trust_remote_code = True)        
     else:
         llm = LLM(model = model_id,
-                  download_dir = "/nas-ssd2/cychen/saved_models",
+                  download_dir = os.environ.get("SKILL_MOE_MODEL_CACHE"),
                   tensor_parallel_size = num_gpu,
                   trust_remote_code = True)
     tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True, use_fast=True)

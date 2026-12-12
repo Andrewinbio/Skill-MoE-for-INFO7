@@ -1,0 +1,207 @@
+{
+  "seed": 0,
+  "models": {
+    "qwen": [
+      "Qwen/Qwen3-8B",
+      "b968826d9c46dd6066d109eabc6255188de91218"
+    ],
+    "biodecision": [
+      "lighteternal/biodecision-v2-4b",
+      "181a2148dd6e8b815f220b2a090c27b6f69b4b9c"
+    ],
+    "coder": [
+      "QuantTrio/Qwen3-Coder-30B-A3B-Instruct-AWQ",
+      "c58857a7f41c0920f73d1b56678640f9c02017d7"
+    ]
+  },
+  "pool": "replacement",
+  "train_sha256": "dcc23c9d819d0dfe8d92dc7f146e201c43a102afa51e98c3acabd31c5d6b61b0",
+  "test_sha256": "1c7a0851b37f37c60bbb70af289bf95b52158c74a4bb2d81750085c211481807",
+  "script_sha256": "5c4d87b517b8946f2cbabe610750a82defc9a5466b8c54f07ded5115773215e3",
+  "training_indices": [
+    20,
+    48,
+    71,
+    111,
+    128,
+    132,
+    144,
+    155,
+    183,
+    197,
+    207,
+    215,
+    244,
+    248,
+    258,
+    261,
+    272,
+    298,
+    316,
+    386,
+    388,
+    401,
+    409,
+    424,
+    432,
+    455,
+    456,
+    464,
+    465,
+    470,
+    494,
+    495
+  ],
+  "training_timing": [
+    {
+      "id": "train:20",
+      "question": "Tec 6 vaporizer is used with......... The options are: (A) Halothane (B) Desflurane (C) Isoflurane (D) Trielene"
+    },
+    {
+      "id": "train:48",
+      "question": "Which of the following does not need a primer ? The options are: (A) DNA Polymerase I (B) RNA Polymerase (C) DNA Polymerase II (D) DNA Polymerase III"
+    },
+    {
+      "id": "train:71",
+      "question": "Bonds in cellulose that make it resistant to digestion is: The options are: (A) b1-4 (B) a1-6 (C) b1-6 (D) a1-6"
+    },
+    {
+      "id": "train:111",
+      "question": "The pathognomonic finding in miliary TB is which of the following? The options are: (A) Bone marrow infiltrations (B) Choroid tubercles (C) Miliary mottling in chest X-Ray (D) Histological finding in liver biopsy"
+    },
+    {
+      "id": "train:128",
+      "question": "Single pelvic ala is present in: The options are: (A) Robert's pelvis (B) Naegele' s pelvis (C) Osteomalacia pelvis (D) Rickets pelvis"
+    },
+    {
+      "id": "train:132",
+      "question": "Supine hypotension is characteristic of : The options are: (A) 1st trimester (B) 2nd trimester (C) 3rd trimester (D) Twin pregnancy"
+    },
+    {
+      "id": "train:144",
+      "question": "Haemobilia is charactericed by all except The options are: (A) Jaundice (B) Biliary colic (C) Melaena (D) Fever"
+    },
+    {
+      "id": "train:155",
+      "question": "Glasgow coma scale E3M4V5 represents: The options are: (A) Spontaneous eye opening (B) Eye opening with pain stimulus (C) Incomprehensible sound (D) Oriented conversation"
+    },
+    {
+      "id": "train:183",
+      "question": "All are Neural crest derivatives EXCEPT The options are: (A) Odontoblasts (B) Sympathetic ganglia (C) Iris muscles (D) C cells of thyroid gland"
+    },
+    {
+      "id": "train:197",
+      "question": "Small intestinal peristalsis is controlled by : The options are: (A) Myentric plexus (B) Meissners plexus (C) Vagus nerve (D) Para sympathetic system"
+    },
+    {
+      "id": "train:207",
+      "question": "Most impoant from of carbon-dioxide transpo in the blood The options are: (A) It is mostly transpoed as carboxy hemoglobin (B) As dissolved CO2 (C) As bicarbonates (D) Due to CO2 molecules attached to hemoglobin"
+    },
+    {
+      "id": "train:215",
+      "question": "'V' Wave in JVP is due to- The options are: (A) Right atrial contraction (B) Right atrial relaxation (C) Closure of tricuspid valve (D) Isovolumetric relaxation"
+    },
+    {
+      "id": "train:244",
+      "question": "All are features of delirium except - The options are: (A) Confusion (B) Disorientation (C) Hyperactivity (D) Loss of memory"
+    },
+    {
+      "id": "train:248",
+      "question": "Manic-depressive illness.Which is the the most appropriate pharmacotherapeutic agent? The options are: (A) Triazolam (B) Tranylcypromine (C) Methylphenidate (D) Lithium carbonate"
+    },
+    {
+      "id": "train:258",
+      "question": "All are cluster A personality disorders except ? The options are: (A) Paranoid (B) Borderline (C) Schizoid (D) Schizotypal"
+    },
+    {
+      "id": "train:261",
+      "question": "A 14 year old boy stas cleaning his room regularly because he wants to avoid the scolding of mother. This is called as- The options are: (A) Positive reinforcement (B) Negative reinforcement (C) Punishment (D) Extinction"
+    },
+    {
+      "id": "train:272",
+      "question": "Salmonella is associated with which of the following parasitic infection The options are: (A) Schistosoma hematobium (B) Paragonimus (C) Taenia solium (D) Hymenolepis nana"
+    },
+    {
+      "id": "train:298",
+      "question": "All are true of standardised moality ratio except ? The options are: (A) Expressed as rate per year (B) Can be adjusted for age (C) Can be used for events other than death (D) Ratio of observed deaths to expected deaths"
+    },
+    {
+      "id": "train:316",
+      "question": "All are preferred sites of insulin administration except? The options are: (A) Buttocks (B) Thigh (C) Around the umbilicus (D) Upper arm"
+    },
+    {
+      "id": "train:386",
+      "question": "Investigation of choice for acoustic neuroina : The options are: (A) CT without contrast (B) CT with contrast (C) MR without contrast (D) MR with contrast"
+    },
+    {
+      "id": "train:388",
+      "question": "Four film survey (series) for children consists of maxillary and mandibular occlusals along with: The options are: (A) Two maxillary posterior periapicals (B) Two mandibular posterior periapicals (C) Two posterior bitewings (D) One panoramic and one lateral jaw views"
+    },
+    {
+      "id": "train:401",
+      "question": "For which malignancy, Intensity Modulated Radiotherapy (IM) is the most suitable: The options are: (A) Lung (B) Prostate (C) Leukemias (D) Stomach"
+    },
+    {
+      "id": "train:409",
+      "question": "Burking includes The options are: (A) Choking (B) Ligature (C) Overlaying (D) Traumatic asphysia"
+    },
+    {
+      "id": "train:424",
+      "question": "Rigor mortis start in - The options are: (A) Eyelids (B) Heart (C) Voluntary muscles (D) Limbs"
+    },
+    {
+      "id": "train:432",
+      "question": "The following property of saliva affect denture retention? The options are: (A) Quality & Quantity of serous & mucous saliva (B) Quantity of mixed saliva (C) Quantity of only serous saliva (D) None of the above"
+    },
+    {
+      "id": "train:455",
+      "question": "The type of anchorage in which two groups of teeth move in equal and opposite direction is called as The options are: (A) Stationary (B) Reciprocal (C) Simple (D) Compound"
+    },
+    {
+      "id": "train:456",
+      "question": "Imaging study of choice for para nasal sinuses is? The options are: (A) USG (B) CT Scan (C) XrayPNS (D) FDG PET scan"
+    },
+    {
+      "id": "train:464",
+      "question": "All Assess vestibular function, except The options are: (A) Fistula test (B) Galvanic test (C) Lombard test (D) VEMP"
+    },
+    {
+      "id": "train:465",
+      "question": "Stapedius muscle is supplied by: The options are: (A) 5th nerve (B) 6th nerve (C) 7th nerve (D) 8th nerve"
+    },
+    {
+      "id": "train:470",
+      "question": "The site of lesion in unilateral past pointing nystagmus is- The options are: (A) Posterior semicircular canal (B) Superior semicircular canal (C) Flocculonodular node (D) Cerebellar hemisphere"
+    },
+    {
+      "id": "train:494",
+      "question": "A 3 year old female child presented with skin papules. Which of the following is a marker of Langerhan's cell histiocytosis? The options are: (A) CD 1a (B) CD 3 (C) CD 68 (D) CD 57"
+    },
+    {
+      "id": "train:495",
+      "question": "Grossly pigmented liver is seen in .... syndrome The options are: (A) Crigler-Najjar (B) Gilberts (C) Dubin johnson (D) Rotor's"
+    }
+  ],
+  "development": [
+    {
+      "id": "development:0",
+      "question": "Which of the following is not true for myelinated nerve fibers: The options are: (A) Impulse through myelinated fibers is slower than non-myelinated fibers (B) Membrane currents are generated at nodes of Ranvier (C) Saltatory conduction of impulses is seen (D) Local anesthesia is effective only when the nerve is not covered by myelin sheath"
+    },
+    {
+      "id": "development:1",
+      "question": "Which of the following is not true about glomerular capillaries') The options are: (A) The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it (B) Glucose concentration in the capillaries is the same as that in glomerular filtrate (C) Constriction of afferent aeriole decreases the blood flow to the glomerulas (D) Hematocrit of the fluid leaving the capillaries is less than that of the fluid entering it"
+    },
+    {
+      "id": "development:2",
+      "question": "A 29 yrs old woman with a pregnancy of 17 week has a 10 years old boy with down syndrome. She does not want another down syndrome kid; best advice to her is The options are: (A) No test is required now as her age is below 35 years (B) Ultra sound at this point of time will definitely tell her that next baby will be down syndromic or not (C) Amniotic fluid samples plus chromosomal analysis will definitely tell her that next baby will be down syndromic or not (D) blood screening at this point of time will clear the exact picture"
+    },
+    {
+      "id": "development:3",
+      "question": "Axonal transport is: The options are: (A) Antegrade (B) Retrograde (C) Antegrade and retrograde (D) None"
+    },
+    {
+      "id": "development:4",
+      "question": "Low insulin to glucagon ratio is seen in all of these except: The options are: (A) Glycogen synthesis (B) Glycogen breakdown (C) Gluconeogenesis (D) Ketogenesis"
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "calibration": {
+    "draw/aggregation_failure/router": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.31889290012033694,
+      "auroc": 0.5246816454430295,
+      "auprc_average_precision": 0.351120240186869,
+      "brier": 0.21663299919978632,
+      "reliability": [
+        {
+          "bin": 3,
+          "count": 831,
+          "mean_probability": 0.33471785522482644,
+          "event_fraction": 0.31889290012033694
+        }
+      ]
+    },
+    "draw/aggregation_failure/disagreement": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.31889290012033694,
+      "auroc": 0.6716547769851323,
+      "auprc_average_precision": 0.44355792063778543,
+      "brier": 0.1952199497619506,
+      "reliability": [
+        {
+          "bin": 2,
+          "count": 494,
+          "mean_probability": 0.2109319008571465,
+          "event_fraction": 0.19838056680161945
+        },
+        {
+          "bin": 3,
+          "count": 4,
+          "mean_probability": 0.39870919470562366,
+          "event_fraction": 0.25
+        },
+        {
+          "bin": 4,
+          "count": 283,
+          "mean_probability": 0.49142226547678797,
+          "event_fraction": 0.48056537102473496
+        },
+        {
+          "bin": 6,
+          "count": 50,
+          "mean_probability": 0.6390706953879579,
+          "event_fraction": 0.6
+        }
+      ]
+    },
+    "draw/aggregation_failure/combined": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.31889290012033694,
+      "auroc": 0.6818821254750318,
+      "auprc_average_precision": 0.48407508556796364,
+      "brier": 0.19500591301245493,
+      "reliability": [
+        {
+          "bin": 1,
+          "count": 181,
+          "mean_probability": 0.19284852740142103,
+          "event_fraction": 0.17679558011049723
+        },
+        {
+          "bin": 2,
+          "count": 313,
+          "mean_probability": 0.21947386721335055,
+          "event_fraction": 0.2108626198083067
+        },
+        {
+          "bin": 3,
+          "count": 2,
+          "mean_probability": 0.38001078694535795,
+          "event_fraction": 0.0
+        },
+        {
+          "bin": 4,
+          "count": 202,
+          "mean_probability": 0.475952695539966,
+          "event_fraction": 0.49504950495049505
+        },
+        {
+          "bin": 5,
+          "count": 83,
+          "mean_probability": 0.5329959965585689,
+          "event_fraction": 0.4457831325301205
+        },
+        {
+          "bin": 6,
+          "count": 50,
+          "mean_probability": 0.6393685281793732,
+          "event_fraction": 0.6
+        }
+      ]
+    },
+    "draw/helpful/router": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.04693140794223827,
+      "auroc": 0.5856967106967107,
+      "auprc_average_precision": 0.05942825488883001,
+      "brier": 0.044728787562707,
+      "reliability": [
+        {
+          "bin": 0,
+          "count": 831,
+          "mean_probability": 0.03821750700794736,
+          "event_fraction": 0.04693140794223827
+        }
+      ]
+    },
+    "draw/helpful/disagreement": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.04693140794223827,
+      "auroc": 0.8581649831649831,
+      "auprc_average_precision": 0.2012743267951858,
+      "brier": 0.038943465139118505,
+      "reliability": [
+        {
+          "bin": 0,
+          "count": 781,
+          "mean_probability": 0.022129148129814136,
+          "event_fraction": 0.029449423815621
+        },
+        {
+          "bin": 2,
+          "count": 50,
+          "mean_probability": 0.29142066498662084,
+          "event_fraction": 0.32
+        }
+      ]
+    },
+    "draw/helpful/combined": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.04693140794223827,
+      "auroc": 0.8713092463092462,
+      "auprc_average_precision": 0.2468048492210128,
+      "brier": 0.038887263665524224,
+      "reliability": [
+        {
+          "bin": 0,
+          "count": 781,
+          "mean_probability": 0.022225868140302276,
+          "event_fraction": 0.029449423815621
+        },
+        {
+          "bin": 2,
+          "count": 37,
+          "mean_probability": 0.2811945223477033,
+          "event_fraction": 0.2972972972972973
+        },
+        {
+          "bin": 3,
+          "count": 13,
+          "mean_probability": 0.3180382066499102,
+          "event_fraction": 0.38461538461538464
+        }
+      ]
+    },
+    "distinct/aggregation_failure/router": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.31889290012033694,
+      "auroc": 0.5246816454430295,
+      "auprc_average_precision": 0.351120240186869,
+      "brier": 0.21663299919978632,
+      "reliability": [
+        {
+          "bin": 3,
+          "count": 831,
+          "mean_probability": 0.33471785522482644,
+          "event_fraction": 0.31889290012033694
+        }
+      ]
+    },
+    "distinct/aggregation_failure/disagreement": {
+      "scored": 827,
+      "paired_rows": 831,
+      "coverage": 0.9951865222623345,
+      "event_prevalence": 0.3192261185006046,
+      "auroc": 0.6207512514128855,
+      "auprc_average_precision": 0.41504813136462765,
+      "brier": 0.20423903700119656,
+      "reliability": [
+        {
+          "bin": 2,
+          "count": 609,
+          "mean_probability": 0.27075030543001655,
+          "event_fraction": 0.2512315270935961
+        },
+        {
+          "bin": 4,
+          "count": 52,
+          "mean_probability": 0.47603895841361094,
+          "event_fraction": 0.36538461538461536
+        },
+        {
+          "bin": 5,
+          "count": 159,
+          "mean_probability": 0.5049368280883173,
+          "event_fraction": 0.5534591194968553
+        },
+        {
+          "bin": 6,
+          "count": 7,
+          "mean_probability": 0.6405595979694468,
+          "event_fraction": 0.5714285714285714
+        }
+      ]
+    },
+    "distinct/aggregation_failure/combined": {
+      "scored": 827,
+      "paired_rows": 831,
+      "coverage": 0.9951865222623345,
+      "event_prevalence": 0.3192261185006046,
+      "auroc": 0.6572709779858981,
+      "auprc_average_precision": 0.45859976452129536,
+      "brier": 0.20221267901080747,
+      "reliability": [
+        {
+          "bin": 2,
+          "count": 478,
+          "mean_probability": 0.25114934608067147,
+          "event_fraction": 0.2175732217573222
+        },
+        {
+          "bin": 3,
+          "count": 131,
+          "mean_probability": 0.3427450895615865,
+          "event_fraction": 0.37404580152671757
+        },
+        {
+          "bin": 4,
+          "count": 124,
+          "mean_probability": 0.4703374074061458,
+          "event_fraction": 0.5
+        },
+        {
+          "bin": 5,
+          "count": 86,
+          "mean_probability": 0.5293502045139541,
+          "event_fraction": 0.5116279069767442
+        },
+        {
+          "bin": 6,
+          "count": 7,
+          "mean_probability": 0.6331683669536093,
+          "event_fraction": 0.5714285714285714
+        },
+        {
+          "bin": 7,
+          "count": 1,
+          "mean_probability": 0.7133670957102861,
+          "event_fraction": 1.0
+        }
+      ]
+    },
+    "distinct/helpful/router": {
+      "scored": 831,
+      "paired_rows": 831,
+      "coverage": 1.0,
+      "event_prevalence": 0.08303249097472924,
+      "auroc": 0.5427460154437216,
+      "auprc_average_precision": 0.09202739660873575,
+      "brier": 0.07610152153239236,
+      "reliability": [
+        {
+          "bin": 0,
+          "count": 831,
+          "mean_probability": 0.08372596661208354,
+          "event_fraction": 0.08303249097472924
+        }
+      ]
+    },
+    "distinct/helpful/disagreement": {
+      "scored": 827,
+      "paired_rows": 831,
+      "coverage": 0.9951865222623345,
+      "event_prevalence": 0.07980652962515115,
+      "auroc": 0.72001552980528,
+      "auprc_average_precision": 0.18076882004808087,
+      "brier": 0.06661963797294054,
+      "reliability": [
+        {
+          "bin": 0,
+          "count": 661,
+          "mean_probability": 0.031571810509246456,
+          "event_fraction": 0.037821482602118005
+        },
+        {
+          "bin": 2,
+          "count": 166,
+          "mean_probability": 0.2555109809899973,
+          "event_fraction": 0.2469879518072289
+        }
+      ]
+    },
+    "distinct/helpful/combined": {
+      "scored": 827,
+      "paired_rows": 831,
+      "coverage": 0.9951865222623345,
+      "event_prevalence": 0.07980652962515115,
+      "auroc": 0.7607215386453231,
+      "auprc_average_precision": 0.23477960731465233,
+      "brier": 0.06599335744124814,
+      "reliability": [
+        {
+          "bin": 0,
+          "count": 661,
+          "mean_probability": 0.03126441051766147,
+          "event_fraction": 0.037821482602118005
+        },
+        {
+          "bin": 2,
+          "count": 149,
+          "mean_probability": 0.24508147719984538,
+          "event_fraction": 0.2483221476510067
+        },
+        {
+          "bin": 3,
+          "count": 17,
+          "mean_probability": 0.32874659054031197,
+          "event_fraction": 0.23529411764705882
+        }
+      ]
+    }
+  },
+  "policies": {
+    "draw": {
+      "always_aggregate": {
+        "accuracy": 0.681107099879663,
+        "accuracy_difference": 0.0,
+        "aggregator_calls": 831,
+        "skip_rate": 0.0,
+        "meets_tolerance": true,
+        "helpful_aggregation_skipped": 0,
+        "harmful_aggregation_skipped": 0,
+        "paired_bootstrap_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "always_vote": {
+        "accuracy": 0.6594464500601684,
+        "accuracy_difference": -0.021660649819494584,
+        "aggregator_calls": 0,
+        "skip_rate": 1.0,
+        "meets_tolerance": false,
+        "helpful_aggregation_skipped": 39,
+        "harmful_aggregation_skipped": 21,
+        "paired_bootstrap_95_ci": [
+          -0.039711191335740074,
+          -0.0036101083032490976
+        ]
+      },
+      "raw_disagreement": {
+        "accuracy": 0.6726835138387485,
+        "accuracy_difference": -0.00842358604091456,
+        "aggregator_calls": 50,
+        "skip_rate": 0.9398315282791817,
+        "meets_tolerance": true,
+        "helpful_aggregation_skipped": 23,
+        "harmful_aggregation_skipped": 16,
+        "paired_bootstrap_95_ci": [
+          -0.02286401925391095,
+          0.006016847172081829
+        ]
+      },
+      "calibrated": {
+        "accuracy": 0.6618531889290012,
+        "accuracy_difference": -0.019253910950661854,
+        "aggregator_calls": 5,
+        "skip_rate": 0.9939831528279182,
+        "meets_tolerance": true,
+        "helpful_aggregation_skipped": 37,
+        "harmful_aggregation_skipped": 21,
+        "paired_bootstrap_95_ci": [
+          -0.03730445246690734,
+          -0.0012033694344163659
+        ]
+      },
+      "matched_random": {
+        "accuracy": 0.6595667870036098,
+        "accuracy_difference": -0.021540312876052948,
+        "aggregator_calls": 5,
+        "skip_rate": 0.9939831528279182,
+        "fraction_meeting_tolerance": 0.03,
+        "accuracy_range": [
+          0.6582430806257521,
+          0.6618531889290012
+        ]
+      }
+    },
+    "distinct": {
+      "always_aggregate": {
+        "accuracy": 0.681107099879663,
+        "accuracy_difference": 0.0,
+        "aggregator_calls": 831,
+        "skip_rate": 0.0,
+        "meets_tolerance": true,
+        "helpful_aggregation_skipped": 0,
+        "harmful_aggregation_skipped": 0,
+        "paired_bootstrap_95_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "always_vote": {
+        "accuracy": 0.6474127557160048,
+        "accuracy_difference": -0.03369434416365824,
+        "aggregator_calls": 0,
+        "skip_rate": 1.0,
+        "meets_tolerance": false,
+        "helpful_aggregation_skipped": 69,
+        "harmful_aggregation_skipped": 41,
+        "paired_bootstrap_95_ci": [
+          -0.05776173285198556,
+          -0.009626955475330927
+        ]
+      },
+      "raw_disagreement": {
+        "accuracy": 0.6702767749699158,
+        "accuracy_difference": -0.010830324909747292,
+        "aggregator_calls": 170,
+        "skip_rate": 0.7954271961492179,
+        "meets_tolerance": true,
+        "helpful_aggregation_skipped": 25,
+        "harmful_aggregation_skipped": 16,
+        "paired_bootstrap_95_ci": [
+          -0.026474127557160047,
+          0.0036101083032490976
+        ]
+      },
+      "calibrated": {
+        "accuracy": 0.6618531889290012,
+        "accuracy_difference": -0.019253910950661854,
+        "aggregator_calls": 91,
+        "skip_rate": 0.8904933814681107,
+        "meets_tolerance": true,
+        "helpful_aggregation_skipped": 42,
+        "harmful_aggregation_skipped": 26,
+        "paired_bootstrap_95_ci": [
+          -0.03850782190132371,
+          0.0
+        ]
+      },
+      "matched_random": {
+        "accuracy": 0.6539951865222622,
+        "accuracy_difference": -0.02711191335740073,
+        "aggregator_calls": 91,
+        "skip_rate": 0.8904933814681107,
+        "fraction_meeting_tolerance": 0.01,
+        "accuracy_range": [
+          0.6450060168471721,
+          0.6618531889290012
+        ]
+      }
+    }
+  },
+  "coverage": 1.0
+}
